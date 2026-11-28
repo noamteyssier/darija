@@ -33,6 +33,7 @@ RAW = ROOT / "data/raw/examples/sonnet.json"
 RAW_FULL = ROOT / "data/raw/examples/sonnet-full.json"
 RAW_GEMINI = ROOT / "data/raw/examples/gemini-full.json"
 RAW_REVIEWED = ROOT / "data/raw/examples/gemini-reviewed.json"
+RAW_OPUS = ROOT / "data/raw/examples/opus-reviewed.json"
 OUT = ROOT / "data/examples"
 MODEL = "claude-sonnet-5-5"  # the bare "sonnet" alias gives an older Sonnet
 PRON = ["ana", "nta", "nti", "huwa", "hiya", "7na", "ntuma", "huma"]
@@ -195,6 +196,7 @@ def build(verbs):
     for k, sents in reviewed(read(RAW_GEMINI, {}), read(RAW_REVIEWED, {})).items():
         raw_full.setdefault(k, sents)
     out, dropped, spelling = {}, [], load()
+    opus = read(RAW_OPUS, {})  # second review (scripts/agent_batches.py review-*): fixes and drops, any source
     for v in verbs:
         full = v["id"] in raw_full
         by_slot = {x["slot"]: x for x in (raw_full if full else raw).get(v["id"], [])}
@@ -204,6 +206,11 @@ def build(verbs):
             if not r:
                 continue
             what = f"{v['id']}/{s['tense']}{'/neg' if s['neg'] else ''}/{PRON[s['p']]}"
+            verdict = opus.get(v["id"], {}).get(str(s["slot"])) if full else None
+            if verdict and not verdict["ok"]:
+                if not verdict.get("lat"):
+                    continue
+                r = {**r, "lat": verdict["lat"], "ar": verdict["ar"], "en": verdict["en"]}
             r = {**r, "lat": canon(r["lat"], spelling, keep=s["lat"].split()), "ar": clean_ar(r["ar"])}
             if not has_form(r, s):
                 dropped.append(f"{what}: {r['lat']} (needs {s['lat']})")
