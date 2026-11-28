@@ -425,6 +425,14 @@
     "blayes": 0
    }
   },
+  "bnadm": {
+   "by": "corpus",
+   "counts": {
+    "bnadm": 106,
+    "bnadem": 65,
+    "benadm": 3
+   }
+  },
   "bni": {
    "by": "corpus",
    "counts": {
@@ -1122,6 +1130,13 @@
     "jedida": 5
    }
   },
+  "jiran": {
+   "by": "corpus",
+   "counts": {
+    "jiran": 46,
+    "jirane": 0
+   }
+  },
   "jellaba": {
    "by": "schwa",
    "counts": {
@@ -1692,6 +1707,13 @@
     "m3tl": 3
    }
   },
+  "me7taj": {
+   "by": "schwa",
+   "counts": {
+    "m7taj": 15,
+    "me7taj": 10
+   }
+  },
   "ma": {
    "by": "corpus",
    "counts": {
@@ -1733,6 +1755,13 @@
    "counts": {
     "match": 214,
     "matche": 0
+   }
+  },
+  "matchat": {
+   "by": "corpus",
+   "counts": {
+    "matchat": 27,
+    "matchate": 3
    }
   },
   "maw3id": {
@@ -2614,6 +2643,13 @@
     "thlla": 0
    }
   },
+  "tilifunek": {
+   "by": "schwa",
+   "counts": {
+    "tilifunek": 16,
+    "tilifunk": 11
+   }
+  },
   "tjmme3": {
    "by": "schwa",
    "counts": {
@@ -2674,7 +2710,8 @@
    "counts": {
     "telj": 15,
     "tlj": 10,
-    "tellej": 0
+    "tellej": 0,
+    "tlej": 0
    }
   },
   "tmak": {
@@ -2976,6 +3013,14 @@
    "counts": {
     "weqt": 141,
     "wqt": 119
+   }
+  },
+  "weqtek": {
+   "by": "schwa",
+   "counts": {
+    "weqtek": 19,
+    "wqtk": 4,
+    "wqtek": 3
    }
   },
   "werd": {
