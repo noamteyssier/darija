@@ -18,7 +18,7 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
     + '<div class="chips"><span class="chip" data-q="chip"></span><span class="gloss" data-q="gloss"></span></div>'
     + '<div class="word" data-q="word"></div><p class="ask" data-q="ask"></p>'
     + '<div class="opts" data-q="opts"></div>'
-    + '<form class="type" data-q="form" autocomplete="off" hidden><label>Type it in arabizi or Arabic script</label>'
+    + '<form class="type" data-q="form" autocomplete="off" hidden><label data-q="typelbl">Type it in arabizi or Arabic script</label>'
     + '<input type="text" data-q="answer" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'
     + '<button class="btn" type="submit" data-q="check">Check</button></form>'
     + '<div class="fb" data-q="fb" hidden></div><div data-q="after" hidden></div>'
@@ -121,6 +121,7 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
     } else {
       opts.hidden = true; form.hidden = false;
       const inp = q('answer');
+      q('typelbl').textContent = view.typeLabel || 'Type it in arabizi or Arabic script';
       inp.value = ''; inp.disabled = false; q('check').hidden = false;
     }
     stats();
