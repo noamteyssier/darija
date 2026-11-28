@@ -136588,5 +136588,295 @@
    "ar": "ما غاديش يتفوهو اليوم",
    "en": "They're not going to yawn today."
   }
+ ],
+ "staslem": [
+  {
+   "slot": 0,
+   "lat": "ana staslemt l bolis",
+   "ar": "انا ستاسلمت للبوليس",
+   "en": "I surrendered to the police."
+  },
+  {
+   "slot": 1,
+   "lat": "ana ma staslemtch f l-mdina",
+   "ar": "انا ما ستاسلمتش فالمدينة",
+   "en": "I didn't surrender in the city."
+  },
+  {
+   "slot": 2,
+   "lat": "nta staslemti l l-nawm bkri",
+   "ar": "نتا ستاسلمتي للنوم بكري",
+   "en": "You gave in to sleep early."
+  },
+  {
+   "slot": 3,
+   "lat": "nta ma staslemtich f l-match",
+   "ar": "نتا ما ستاسلمتيش فالماتش",
+   "en": "You didn't surrender in the match."
+  },
+  {
+   "slot": 4,
+   "lat": "nti staslemti l l-khdma bezzaf",
+   "ar": "نتي ستاسلمتي للخدمة بزاف",
+   "en": "You gave yourself up to work too much."
+  },
+  {
+   "slot": 5,
+   "lat": "nti ma staslemtich l l-7err",
+   "ar": "نتي ما ستاسلمتيش للحر",
+   "en": "You didn't give in to the heat."
+  },
+  {
+   "slot": 6,
+   "lat": "huwa staslem l-nawm had l-lila",
+   "ar": "هو ستاسلم للنوم هاد الليلة",
+   "en": "He gave in to sleep this night."
+  },
+  {
+   "slot": 7,
+   "lat": "huwa ma staslemch f d-dar",
+   "ar": "هو ما ستاسلمش فالدار",
+   "en": "He didn't surrender at home."
+  },
+  {
+   "slot": 8,
+   "lat": "hiya staslmat l-tbib",
+   "ar": "هي ستاسلمات للطبيب",
+   "en": "She surrendered to the doctor."
+  },
+  {
+   "slot": 9,
+   "lat": "hiya ma staslmatch l-sukar",
+   "ar": "هي ما ستاسلماتش للسكر",
+   "en": "She didn't give in to sugar."
+  },
+  {
+   "slot": 10,
+   "lat": "7na staslemna l-weqt",
+   "ar": "حنا ستاسلمنا للوقت",
+   "en": "We gave in to time."
+  },
+  {
+   "slot": 11,
+   "lat": "7na ma staslemnach l-jiran",
+   "ar": "حنا ما ستاسلمناش للجيران",
+   "en": "We didn't give in to the neighbors."
+  },
+  {
+   "slot": 12,
+   "lat": "ntuma staslemtu f l-qism",
+   "ar": "نتوما ستاسلمتو فالقسم",
+   "en": "You (pl.) surrendered at the police station."
+  },
+  {
+   "slot": 13,
+   "lat": "ntuma ma staslemtuch bezzaf",
+   "ar": "نتوما ما ستاسلمتوش بزاف",
+   "en": "You (pl.) didn't give in much."
+  },
+  {
+   "slot": 14,
+   "lat": "huma staslmu f l-kora",
+   "ar": "هوما ستاسلمو فالكورة",
+   "en": "They surrendered in the football game."
+  },
+  {
+   "slot": 15,
+   "lat": "huma ma staslmuch l-bard",
+   "ar": "هوما ما ستاسلموش للبرد",
+   "en": "They didn't give in to the cold."
+  },
+  {
+   "slot": 16,
+   "lat": "ana kanstaslem l-nawm kul lila",
+   "ar": "انا كنستاسلم للنوم كل ليلة",
+   "en": "I give in to sleep every night."
+  },
+  {
+   "slot": 17,
+   "lat": "ana ma kanstaslemch l-bolis",
+   "ar": "انا ما كنستاسلمش للبوليس",
+   "en": "I don't surrender to the police."
+  },
+  {
+   "slot": 18,
+   "lat": "nta katstaslem l-7err f s-sif",
+   "ar": "نتا كتستاسلم للحر فالصيف",
+   "en": "You give in to the heat in summer."
+  },
+  {
+   "slot": 19,
+   "lat": "nta ma katstaslemch l-khbar",
+   "ar": "نتا ما كتستاسلمش للخبار",
+   "en": "You don't give in to the rumors."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katstaslmi l weldek daba",
+   "ar": "نتي كتستاسلمي لولدك دابا",
+   "en": "You (f.) give in to your son now."
+  },
+  {
+   "slot": 21,
+   "lat": "nti ma katstaslmich l-jiran",
+   "ar": "نتي ما كتستاسلميش للجيران",
+   "en": "You (f.) don't give in to the neighbors."
+  },
+  {
+   "slot": 22,
+   "lat": "huwa kaystaslem l-qehwa kul nhar",
+   "ar": "هو كيستاسلم للقهوة كل نهار",
+   "en": "He gives in to coffee every day."
+  },
+  {
+   "slot": 23,
+   "lat": "huwa ma kaystaslemch l-sukar",
+   "ar": "هو ما كيستاسلمش للسكر",
+   "en": "He doesn't give in to sugar."
+  },
+  {
+   "slot": 24,
+   "lat": "hiya katstaslem l-khdma kul nhar",
+   "ar": "هي كتستاسلم للخدمة كل نهار",
+   "en": "She gives in to work every day."
+  },
+  {
+   "slot": 25,
+   "lat": "hiya ma katstaslemch l weldha",
+   "ar": "هي ما كتستاسلمش لولدها",
+   "en": "She doesn't give in to her son."
+  },
+  {
+   "slot": 26,
+   "lat": "7na kanstaslmu l-jiran kul weqt",
+   "ar": "حنا كنستاسلمو للجيران كل وقت",
+   "en": "We give in to the neighbors all the time."
+  },
+  {
+   "slot": 27,
+   "lat": "7na ma kanstaslmuch l-sukar",
+   "ar": "حنا ما كنستاسلموش للسكر",
+   "en": "We don't give in to sugar."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma katstaslmu l bentek",
+   "ar": "نتوما كتستاسلمو لبنتك",
+   "en": "You (pl.) give in to your daughter."
+  },
+  {
+   "slot": 29,
+   "lat": "ntuma ma katstaslmuch l-tilifun",
+   "ar": "نتوما ما كتستاسلموش للتيليفون",
+   "en": "You (pl.) don't give in to the phone."
+  },
+  {
+   "slot": 30,
+   "lat": "huma kaystaslmu f s-suq kul nhar",
+   "ar": "هوما كيستاسلمو فالسوق كل نهار",
+   "en": "They give in at the market every day."
+  },
+  {
+   "slot": 31,
+   "lat": "huma ma kaystaslmuch l-tbib",
+   "ar": "هوما ما كيستاسلموش للطبيب",
+   "en": "They don't give in to the doctor."
+  },
+  {
+   "slot": 32,
+   "lat": "ana ghadi nstaslem l-tbib ghedda",
+   "ar": "انا غادي نستاسلم للطبيب غدا",
+   "en": "I'm going to give in to the doctor tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ana ma ghadich nstaslem l-bard",
+   "ar": "انا ما غاديش نستاسلم للبرد",
+   "en": "I'm not going to give in to the cold."
+  },
+  {
+   "slot": 34,
+   "lat": "nta ghadi tstaslem l-jiran ghedda",
+   "ar": "نتا غادي تستاسلم للجيران غدا",
+   "en": "You're going to give in to the neighbors tomorrow."
+  },
+  {
+   "slot": 35,
+   "lat": "nta ma ghadich tstaslem f l-kora",
+   "ar": "نتا ما غاديش تستاسلم فالكورة",
+   "en": "You're not going to surrender in the football game."
+  },
+  {
+   "slot": 36,
+   "lat": "nti ghadi tstaslmi l-nawm bkri",
+   "ar": "نتي غادي تستاسلمي للنوم بكري",
+   "en": "You (f.) are going to give in to sleep early."
+  },
+  {
+   "slot": 37,
+   "lat": "nti ma ghadich tstaslmi l-sukar",
+   "ar": "نتي ما غاديش تستاسلمي للسكر",
+   "en": "You (f.) aren't going to give in to sugar."
+  },
+  {
+   "slot": 38,
+   "lat": "huwa ghadi ystaslem l weldi",
+   "ar": "هو غادي يستاسلم لولدي",
+   "en": "He's going to give in to my son."
+  },
+  {
+   "slot": 39,
+   "lat": "huwa ma ghadich ystaslem f l-mdrasa",
+   "ar": "هو ما غاديش يستاسلم فالمدرسة",
+   "en": "He's not going to give up at school."
+  },
+  {
+   "slot": 40,
+   "lat": "hiya ghadi tstaslem l-qehwa",
+   "ar": "هي غادي تستاسلم للقهوة",
+   "en": "She's going to give in to coffee."
+  },
+  {
+   "slot": 41,
+   "lat": "hiya ma ghadich tstaslem l-nawm",
+   "ar": "هي ما غاديش تستاسلم للنوم",
+   "en": "She's not going to give in to sleep."
+  },
+  {
+   "slot": 42,
+   "lat": "7na ghadi nstaslmu l-weqt",
+   "ar": "حنا غادي نستاسلمو للوقت",
+   "en": "We're going to give in to time."
+  },
+  {
+   "slot": 43,
+   "lat": "7na ma ghadich nstaslmu l-bolis",
+   "ar": "حنا ما غاديش نستاسلمو للبوليس",
+   "en": "We're not going to surrender to the police."
+  },
+  {
+   "slot": 44,
+   "lat": "ntuma ghadi tstaslmu l-khdma",
+   "ar": "نتوما غادي تستاسلمو للخدمة",
+   "en": "You (pl.) are going to give in to work."
+  },
+  {
+   "slot": 45,
+   "lat": "ntuma ma ghadich tstaslmu l-bard",
+   "ar": "نتوما ما غاديش تستاسلمو للبرد",
+   "en": "You (pl.) aren't going to give in to the cold."
+  },
+  {
+   "slot": 46,
+   "lat": "huma ghadi ystaslmu l-tilifun",
+   "ar": "هوما غادي يستاسلمو للتيليفون",
+   "en": "They're going to give in to the phone."
+  },
+  {
+   "slot": 47,
+   "lat": "huma ma ghadich ystaslmu f l-match",
+   "ar": "هوما ما غاديش يستاسلمو فالماتش",
+   "en": "They're not going to surrender in the match."
+  }
  ]
 }
