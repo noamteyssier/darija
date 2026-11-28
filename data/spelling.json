@@ -245,7 +245,15 @@
    "by": "schwa",
    "counts": {
     "7elwa": 23,
-    "7lwa": 20
+    "7lwa": 20,
+    "7lewa": 0
+   }
+  },
+  "7em": {
+   "by": "corpus",
+   "counts": {
+    "7em": 26,
+    "7m": 4
    }
   },
   "7sen": {
@@ -1718,6 +1726,14 @@
     "lebsa": 17
    }
   },
+  "lhem": {
+   "by": "corpus",
+   "counts": {
+    "lhem": 22,
+    "lhemm": 6,
+    "lhm": 3
+   }
+  },
   "limun": {
    "by": "corpus",
    "counts": {
@@ -1917,7 +1933,8 @@
    "by": "corpus",
    "counts": {
     "merd": 33,
-    "merde": 3
+    "merde": 3,
+    "mrd": 0
    }
   },
   "mrid": {
@@ -2113,6 +2130,13 @@
    "counts": {
     "nhdr": 21,
     "nehder": 10
+   }
+  },
+  "nher": {
+   "by": "schwa",
+   "counts": {
+    "nher": 17,
+    "nhr": 15
    }
   },
   "nekhdem": {
@@ -2375,6 +2399,14 @@
     "raah": 10
    }
   },
+  "raj3": {
+   "by": "schwa",
+   "counts": {
+    "raj3": 15,
+    "raaj3": 14,
+    "raaje3": 6
+   }
+  },
   "reb3a": {
    "by": "schwa",
    "counts": {
@@ -2410,6 +2442,13 @@
    "counts": {
     "rjal": 54,
     "rejal": 4
+   }
+  },
+  "rjlik": {
+   "by": "corpus",
+   "counts": {
+    "rjlik": 23,
+    "rejlik": 9
    }
   },
   "rjliya": {
@@ -2529,6 +2568,13 @@
    "counts": {
     "sghir": 170,
     "seghir": 0
+   }
+  },
+  "sif": {
+   "by": "corpus",
+   "counts": {
+    "sif": 37,
+    "seif": 0
    }
   },
   "sift": {
@@ -3115,6 +3161,13 @@
     "wqtek": 3
    }
   },
+  "wraq": {
+   "by": "corpus",
+   "counts": {
+    "wraq": 94,
+    "weraq": 0
+   }
+  },
   "werd": {
    "by": "corpus",
    "counts": {
@@ -3161,6 +3214,13 @@
     "yerje3": 7,
     "yrjje3": 4,
     "yreje3": 3
+   }
+  },
+  "yser": {
+   "by": "schwa",
+   "counts": {
+    "yser": 13,
+    "yeser": 7
    }
   },
   "zbel": {
