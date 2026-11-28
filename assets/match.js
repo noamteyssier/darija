@@ -31,12 +31,14 @@ function render({ v, dir }) {
     plain: !toAr,
     answer: toAr ? { lat: v.lat, ar: v.ar } : { lat: gloss, ar: '' },
     options: others.map(o => (toAr ? { lat: o.lat, ar: o.ar } : { lat: glossOf(o), ar: '' })),
+    accept: toAr ? [] : [v.en, gloss.replace(/ \(\+.*\)$/, ''), 'to ' + v.en],
+    typeLabel: toAr ? 'Type it in arabizi or Arabic script' : 'Type the English meaning',
     max: Number(set.choices),
     after: () => exampleTable(v, { script: prefs.script, max: 3 }),
   };
 }
 
-const q = quiz($('quiz'), { name: 'match', pool, render, noMode: true });
+const q = quiz($('quiz'), { name: 'match', pool, render });
 
 function chip(label, n, on, onClick) {
   const b = document.createElement('button');
