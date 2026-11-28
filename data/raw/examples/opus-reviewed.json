@@ -1,0 +1,12113 @@
+{
+ "ghab": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "khuya ghab 3la d-ders l-bare7",
+   "ar": "خويا غاب على الدرس البارح",
+   "en": "My brother was absent from the lesson yesterday."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "mubarat is MSA; use match",
+   "lat": "ma ghbtuch 3la l-match dyal l-bare7",
+   "ar": "ما غبتوش على الماتش ديال البارح",
+   "en": "You (pl.) weren't absent from yesterday's match."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "ma katghibich 3la d-ders dyal l-3rbiya",
+   "ar": "ما كتغيبيش على الدرس ديال العربية",
+   "en": "You (f.) aren't absent from the Arabic lesson."
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "capital letter in arabizi",
+   "lat": "salma katghib 3la j-jam3a mnin katkun mrida",
+   "ar": "سلمى كتغيب على الجامعة منين كتكون مريضة",
+   "en": "Salma is absent from university when she is sick."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": false,
+   "why": "tlamid/dars should be tlamed/ders",
+   "lat": "t-tlamed ma kayghibuch 3la d-ders dyal r-riyadiyat",
+   "ar": "التلاميذ ما كيغيبوش على الدرس ديال الرياضيات",
+   "en": "The students aren't absent from math class."
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "capital letter in arabizi",
+   "lat": "salma ghadi tghib 3la j-jam3a b3d ghedda",
+   "ar": "سلمى غادي تغيب على الجامعة بعد غدا",
+   "en": "Salma will be absent from university the day after tomorrow."
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "wach ghadi tghibu 3la d-ders ghedda",
+   "ar": "واش غادي تغيبو على الدرس غدا",
+   "en": "Are you (pl.) going to be absent from the lesson tomorrow?"
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "qder": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "qderti tfehmi d-ders b wa7dek",
+   "ar": "قدرتي تفهمي الدرس بوحدك",
+   "en": "You (f.) were able to understand the lesson by yourself."
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "b sri3 does not match بسرعة",
+   "lat": "mama qedrat tteyeb l-3cha bzerba",
+   "ar": "ماما قدرات تطيب العشاء بزربة",
+   "en": "Mom was able to cook dinner quickly."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "waqt should be spelled weqt",
+   "lat": "qderna nwslu f l-weqt",
+   "ar": "قدرنا نوصلو فالوقت",
+   "en": "We were able to arrive on time."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "capital letter in arabizi",
+   "lat": "salma katqder tghenni mzyan",
+   "ar": "سلمى كتقدر تغني مزيان",
+   "en": "Salma can sing well."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "had nhar lacks article vs النهار",
+   "lat": "ma ghadich tqder tnsa had n-nhar",
+   "ar": "ما غاديش تقدر تنسى هاد النهار",
+   "en": "You won't be able to forget this day."
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "capital letter in arabizi",
+   "lat": "salma ghadi tqder tkhdem mn d-dar",
+   "ar": "سلمى غادي تقدر تخدم من الدار",
+   "en": "Salma will be able to work from home."
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": false,
+   "why": "ysaliw does not match يسالو",
+   "lat": "l-3mal ghadi yqedru ysaliw l-khdma qbel l-3id",
+   "ar": "العمال غادي يقدرو يساليو الخدمة قبل العيد",
+   "en": "The workers will be able to finish the work before Eid."
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "chreb": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "capital letter in arabizi",
+   "lat": "salma katchreb l-qehwa b l-7lib",
+   "ar": "سلمى كتشرب القهوة بالحليب",
+   "en": "Salma drinks coffee with milk."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "capital letter in arabizi",
+   "lat": "salma ghadi tchreb l-3asir f dar sa7btha",
+   "ar": "سلمى غادي تشرب العصير فدار صاحبتها",
+   "en": "Salma will drink juice at her friend's house."
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi ncherbu l-qehwa mn b3d l-ghda",
+   "ar": "غادي نشربو القهوة من بعد الغدا",
+   "en": "We're going to drink coffee after lunch."
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "seqqet": {
+  "0": {
+   "ok": false,
+   "why": "bare7 lacks article vs البارح",
+   "lat": "seqqett f s-sbitar l-bare7",
+   "ar": "سقطت فالسبيطار البارح",
+   "en": "I had an abortion at the hospital yesterday."
+  },
+  "1": {
+   "ok": false,
+   "why": "bare7 lacks article vs البارح",
+   "lat": "ma seqqettch l-bare7",
+   "ar": "ما سقطتش البارح",
+   "en": "I didn't have an abortion yesterday."
+  },
+  "2": {
+   "ok": false,
+   "why": "a man cannot have an abortion",
+   "lat": "wach seqqetti f l-mghrib",
+   "ar": "واش سقطتي فالمغرب",
+   "en": "Did you (m.) perform abortions in Morocco?"
+  },
+  "3": {
+   "ok": false,
+   "why": "a man cannot have an abortion",
+   "lat": "ma seqqettich f d-dar dyalk",
+   "ar": "ما سقطتيش فالدار ديالك",
+   "en": "You (m.) didn't perform an abortion at your house."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "meaning odd ('even today')",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "'we had an abortion' unnatural",
+   "lat": "seqqetna f l-mdina j-jdida",
+   "ar": "سقطنا فالمدينة الجديدة",
+   "en": "We performed an abortion in the new city."
+  },
+  "11": {
+   "ok": false,
+   "why": "meaning unclear/unnatural",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "12": {
+   "ok": false,
+   "why": "meaning unclear/unnatural",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "13": {
+   "ok": false,
+   "why": "had chher vs الشهر; plural abortion odd",
+   "lat": "ma seqqettuch f had ch-chher",
+   "ar": "ما سقطتوش فهاد الشهر",
+   "en": "You (pl.) didn't perform any abortions this month."
+  },
+  "14": {
+   "ok": false,
+   "why": "'they had an abortion' unnatural",
+   "lat": "seqqtu f s-sbitar l-kbir",
+   "ar": "سقطو فالسبيطار الكبير",
+   "en": "They performed an abortion at the big hospital."
+  },
+  "15": {
+   "ok": false,
+   "why": "plural patients at doctor's, unnatural",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": false,
+   "why": "contradictory meaning",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": false,
+   "why": "meaning odd ('after a month')",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "34": {
+   "ok": false,
+   "why": "a man cannot have an abortion",
+   "lat": "ghadi tseqqet f r-rbat",
+   "ar": "غادي تسقط فالرباط",
+   "en": "You (m.) are going to perform an abortion in Rabat."
+  },
+  "35": {
+   "ok": false,
+   "why": "a man cannot have an abortion",
+   "lat": "ma ghadich tseqqet f d-dar",
+   "ar": "ما غاديش تسقط فالدار",
+   "en": "You (m.) are not going to perform an abortion at home."
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "a man cannot have an abortion",
+   "lat": "ma ghadich yseqqet l-yum",
+   "ar": "ما غاديش يسقط اليوم",
+   "en": "He is not going to perform an abortion today."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": false,
+   "why": "'we have an abortion' unnatural",
+   "lat": "ghadi nseqqtu f r-rbat ghedda",
+   "ar": "غادي نسقطو فالرباط غدا",
+   "en": "We are going to perform an abortion in Rabat tomorrow."
+  },
+  "43": {
+   "ok": false,
+   "why": "meaning odd ('early')",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "44": {
+   "ok": false,
+   "why": "'you (pl.) have an abortion' unnatural",
+   "lat": "ghadi tseqqtu f s-sbitar l-kbir",
+   "ar": "غادي تسقطو فالسبيطار الكبير",
+   "en": "You (pl.) are going to perform an abortion at the big hospital."
+  },
+  "45": {
+   "ok": false,
+   "why": "'you (pl.) have an abortion' unnatural",
+   "lat": "ma ghadich tseqqtu l-yum",
+   "ar": "ما غاديش تسقطو اليوم",
+   "en": "You (pl.) are not going to perform an abortion today."
+  },
+  "46": {
+   "ok": false,
+   "why": "plural patients at doctor's, unnatural",
+   "lat": "",
+   "ar": "",
+   "en": ""
+  },
+  "47": {
+   "ok": false,
+   "why": "had chher vs الشهر; plural abortion odd",
+   "lat": "ma ghadich yseqqtu f had ch-chher",
+   "ar": "ما غاديش يسقطو فهاد الشهر",
+   "en": "They are not going to perform any abortions this month."
+  }
+ },
+ "qbel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": false,
+   "why": "3andhum should be spelled 3ndhum",
+   "lat": "ma qbeltch l-flus mn 3ndhum",
+   "ar": "ما قبلتش الفلوس من عندهم",
+   "en": "I didn't accept the money from them."
+  },
+  "2": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "qbelti l-hdiya mn 3nd sa7bek",
+   "ar": "قبلتي الهدية من عند صاحبك",
+   "en": "You accepted the gift from your friend."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "hamza in أتاي",
+   "lat": "ghadi tqbel kas dyal atay m3ana",
+   "ar": "غادي تقبل كاس ديال اتاي معانا",
+   "en": "You're going to accept a glass of tea with us."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "hamza in الأستاذ",
+   "lat": "ghadi yqbel l-ustad l-wajib dyali",
+   "ar": "غادي يقبل الاستاذ الواجب ديالي",
+   "en": "The teacher is going to accept my homework."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "khalatha does not match خالتها",
+   "lat": "ghadi tqbel tzur khaltha ghedda",
+   "ar": "غادي تقبل تزور خالتها غدا",
+   "en": "She's going to accept to visit her aunt tomorrow."
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "7eqqeq": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "English mistranslates 7tta l-yum",
+   "lat": "ma 7eqqeqtich kulchi 7tta l-yum",
+   "ar": "ما حققتيش كلشي حتى اليوم",
+   "en": "You (m.) haven't accomplished everything up to today."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "had chher vs الشهر",
+   "lat": "ma 7eqqeqnach kulchi f had ch-chher",
+   "ar": "ما حققناش كلشي فهاد الشهر",
+   "en": "We didn't accomplish everything this month."
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "ttahem": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "t3uwed": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "wellef": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "English adds 'more', not in Darija",
+   "lat": "kanwellfu l-mghrib kul nhar",
+   "ar": "كنولفو المغرب كل نهار",
+   "en": "We are getting used to Morocco day by day."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "wje3": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "'kenti' misspelled, should be kunti",
+   "lat": "wje3ti mlli kunti f l-mdrasa",
+   "ar": "وجعتي ملي كنتي فالمدرسة",
+   "en": "You (m.) were in pain when you were at school."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "hnaya vs هنا mismatch",
+   "lat": "ma wje3tuch hna",
+   "ar": "ما وجعتوش هنا",
+   "en": "You (pl.) weren't in pain here."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "derr": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "kaykhddem means employ, not work",
+   "lat": "kayderr yeddu mlli kaykhdem",
+   "ar": "كيضر يدو ملي كيخدم",
+   "en": "He hurts his hand when he works."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "hnaya vs هنا mismatch",
+   "lat": "ma ghadich tderr 7edd hna",
+   "ar": "ما غاديش تضر حد هنا",
+   "en": "You (m.) won't hurt anyone here."
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "3taref": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "bba vs بابا mismatch; 'bba' is not 'his dad'",
+   "lat": "kay3taref b l-ghalat dyalu 3nd bbah",
+   "ar": "كيعتارف بالغلط ديالو عند باه",
+   "en": "He admits his mistake to his dad."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "ghadi y3taref b kulchi l baba dyalu",
+   "ar": "غادي يعتارف بكلشي لبابا ديالو",
+   "en": "He will admit everything to his dad."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "t3aref": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "qahwa must be spelled qehwa",
+   "lat": "t3arefti m3a sa7bi f l-qehwa",
+   "ar": "تعارفتي مع صاحبي فالقهوة",
+   "en": "You got to know my friend at the café."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": false,
+   "why": "jirana vs جيراننا mismatch; plural vs singular English",
+   "lat": "t3aref m3a bent jarna f l-3ers",
+   "ar": "تعارف مع بنت جارنا فالعرس",
+   "en": "He got to know our neighbor's daughter at the wedding."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "safar must be spelled sfer",
+   "lat": "t3arefna m3ahum f s-sfer",
+   "ar": "تعارفنا معاهم فالسفر",
+   "en": "We got to know them on the trip."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "sw7abi has stray w, not in صحابي",
+   "lat": "ma t3areftuch m3a s7abi",
+   "ar": "ما تعارفتوش مع صحابي",
+   "en": "You (pl.) didn't get to know my friends."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "3ayla vs العيلة mismatch",
+   "lat": "ma t3arfuch m3a l-3ayla dyalha",
+   "ar": "ما تعارفوش مع العايلة ديالها",
+   "en": "They didn't get to know her family."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "safar must be spelled sfer",
+   "lat": "katt3aref m3a nas jdad f kul sfer",
+   "ar": "كتتعارف مع ناس جداد فكل سفر",
+   "en": "You get to know new people on every trip."
+  },
+  "19": {
+   "ok": false,
+   "why": "7ed must be spelled 7edd",
+   "lat": "ma katt3arefch m3a chi 7edd f l-khdma",
+   "ar": "ما كتتعارفش مع شي حد فالخدمة",
+   "en": "You don't get to know anyone at work."
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "sw7ab has stray w, not in الصحاب",
+   "lat": "kant3arfu m3a s-s7ab dyal wladna",
+   "ar": "كنتعارفو مع الصحاب ديال ولادنا",
+   "en": "We get to know our kids' friends."
+  },
+  "27": {
+   "ok": false,
+   "why": "l-qtar is MSA; site word is tran",
+   "lat": "ma kant3arfuch m3a l-msafrin f t-tran",
+   "ar": "ما كنتعارفوش مع المسافرين فالتران",
+   "en": "We don't get to know the travelers on the train."
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": false,
+   "why": "3ayla vs العيلة mismatch",
+   "lat": "kayt3arfu m3a l-3ayla j-jdida f l-7ay",
+   "ar": "كيتعارفو مع العايلة الجديدة فالحي",
+   "en": "They get to know the new family in the neighborhood."
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": false,
+   "why": "7ed must be spelled 7edd",
+   "lat": "ma ghadich tt3arfi m3a 7edd ila bqiti sakta",
+   "ar": "ما غاديش تتعارفي مع حد إلا بقيتي ساكتة",
+   "en": "You (f.) won't get to know anyone if you stay quiet."
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": false,
+   "why": "3ayla vs العيلة mismatch",
+   "lat": "ghadi nt3arfu m3a l-3ayla dyal sa7bi ghedda",
+   "ar": "غادي نتعارفو مع العايلة ديال صاحبي غدا",
+   "en": "We're going to get to know my friend's family tomorrow."
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": false,
+   "why": "7ed must be spelled 7edd",
+   "lat": "ma ghadich tt3arfu m3a ta 7edd hna",
+   "ar": "ما غاديش تتعارفو مع تا حد هنا",
+   "en": "You (pl.) are not going to get to know anyone here."
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": false,
+   "why": "wald must be spelled weld",
+   "lat": "ma ghadich yt3arfu m3a had l-weld f l-qism",
+   "ar": "ما غاديش يتعارفو مع هاد الولد فالقسم",
+   "en": "They're not going to get to know this boy in class."
+  }
+ },
+ "t3erref": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "hnaya vs هنا mismatch",
+   "lat": "t3errefti m3a wa7ed mzyan hnaya",
+   "ar": "تعرفتي مع واحد مزيان هنايا",
+   "en": "You (f.) got to know a nice guy here."
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "adjective lacks article (l-mdir jdid)",
+   "lat": "ma t3errefnach m3a l-mdir j-jdid",
+   "ar": "ما تعرفناش مع المدير الجديد",
+   "en": "We didn't get to know the new manager."
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "t3errfu m3a mama w baba",
+   "ar": "تعرفو مع ماما وبابا",
+   "en": "They got to know mom and dad."
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": false,
+   "why": "hnaya vs هنا mismatch",
+   "lat": "ma katt3errfuch m3a 7edd hnaya",
+   "ar": "ما كتتعرفوش مع حد هنايا",
+   "en": "You (pl.) don't get to know anyone here."
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": false,
+   "why": "adjective lacks article (jari jdid)",
+   "lat": "ghadi nt3erref m3a jari j-jdid ghedda",
+   "ar": "غادي نتعرف مع جاري الجديد غدا",
+   "en": "I'm going to get to know my new neighbor tomorrow."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "hnaya vs هنا mismatch",
+   "lat": "ghadi tt3erref m3a nas mzyanin hnaya",
+   "ar": "غادي تتعرف مع ناس مزيانين هنايا",
+   "en": "You (m.) will get to know nice people here."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "zad": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija says bit",
+   "lat": "zedna bit jdid f d-dar",
+   "ar": "زدنا بيت جديد فالدار",
+   "en": "We added a new room to the house."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "tabla must be spelled tbla",
+   "lat": "zdtu kursi akhur l t-tbla",
+   "ar": "زدتو كرسي آخر للطبلة",
+   "en": "You (pl.) added another chair to the table."
+  },
+  "13": {
+   "ok": false,
+   "why": "qahwa must be spelled qehwa",
+   "lat": "ma zdtuch l-7lib f l-qehwa",
+   "ar": "ما زدتوش الحليب فالقهوة",
+   "en": "You (pl.) didn't add milk to the coffee."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "kraci uses c; should be krasi",
+   "lat": "ma zaduch krasi f l-qism",
+   "ar": "ما زادوش كراسي فالقسم",
+   "en": "They didn't add chairs to the classroom."
+  },
+  "16": {
+   "ok": false,
+   "why": "lham writes ح as h; should be l7em",
+   "lat": "kanzid l-kamun f l-l7em",
+   "ar": "كنزيد الكمون فاللحم",
+   "en": "I add cumin to the meat."
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": false,
+   "why": "qahwa must be spelled qehwa",
+   "lat": "ma kayzidch s-sukar f l-qehwa",
+   "ar": "ما كيزيدش السكر فالقهوة",
+   "en": "He doesn't add sugar to the coffee."
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "sw7abha has stray w, not in صحابها",
+   "lat": "ma katzidch t-taman 3la s7abha",
+   "ar": "ما كتزيدش التمن على صحابها",
+   "en": "She doesn't raise the price for her friends."
+  },
+  "26": {
+   "ok": false,
+   "why": "lwz lacks vowel; should be luz",
+   "lat": "kanzidu l-luz f l-7elwa",
+   "ar": "كنزيدو اللوز فالحلوة",
+   "en": "We add almonds to the sweets."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": false,
+   "why": "kutub is MSA form; Darija ktub",
+   "lat": "kayzidu ktub jdad f l-maktaba",
+   "ar": "كيزيدو كتب جداد فالمكتبة",
+   "en": "They add new books to the library."
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "qahwa must be spelled qehwa",
+   "lat": "ghadi tzidi l-qerfa f l-qehwa",
+   "ar": "غادي تزيدي القرفة فالقهوة",
+   "en": "You (f.) are going to add cinnamon to the coffee."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "7ed must be spelled 7edd",
+   "lat": "ma ghadich nzidu ta 7edd f l-ferqa",
+   "ar": "ما غاديش نزيدو تا حد فالفرقة",
+   "en": "We're not going to add anyone to the team."
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tbenna": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tqeddem": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": false,
+   "why": "sewaqa vs السياقة mismatch",
+   "lat": "ma tqeddemtch f s-siyaqa had ch-chhar",
+   "ar": "ما تقدمتش فالسياقة هاد الشهر",
+   "en": "I didn't make progress in driving this month."
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": false,
+   "why": "li3b must be spelled le3b",
+   "lat": "ma tqeddemch f l-le3b l-bare7",
+   "ar": "ما تقدمش فاللعب البارح",
+   "en": "He didn't make progress in the game yesterday."
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "waqt must be spelled weqt",
+   "lat": "ma tqeddemnach 7it ma kan 3ndna weqt",
+   "ar": "ما تقدمناش حيت ما كان عندنا وقت",
+   "en": "We didn't make progress because we had no time."
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "mubara is MSA and mismatches مباراة; site word is match",
+   "lat": "ma tqeddmuch f l-match 7it kanu 3yanin",
+   "ar": "ما تقدموش فالماتش حيت كانو عيانين",
+   "en": "They didn't advance in the match because they were tired."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "ustadh uses dh; inconsistent spelling",
+   "lat": "kantqeddmu m3a l-ustad dyalna",
+   "ar": "كنتقدمو مع الاستاذ ديالنا",
+   "en": "We progress with our teacher."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "nse7": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "baba ma nse7ch khuya ychri t-tumubil",
+   "ar": "بابا ما نصحش خويا يشري الطوموبيل",
+   "en": "Dad didn't advise my brother to buy the car."
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "jirani nes7u baba ybqa f had l-7ayy",
+   "ar": "جيراني نصحو بابا يبقى فهاد الحي",
+   "en": "My neighbors advised my dad to stay in this neighborhood."
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": false,
+   "why": "bnti is my daughter, English says your",
+   "lat": "katnes7i bnti tji bkri",
+   "ar": "كتنصحي بنتي تجي بكري",
+   "en": "You (f.) advise my daughter to come early."
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "baba ma kaynse7ch bezzaf, kaybqa sakit",
+   "ar": "بابا ما كينصحش بزاف كيبقى ساكت",
+   "en": "Dad doesn't advise much; he stays quiet."
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "ma kaynes7uch baba 7it kaykhafu mnu",
+   "ar": "ما كينصحوش بابا حيت كيخافو منو",
+   "en": "They don't advise Dad because they're afraid of him."
+  },
+  "32": {
+   "ok": false,
+   "why": "maghrib must be spelled mghrib",
+   "lat": "ghadi nnse7 khuya ybqa f l-mghrib",
+   "ar": "غادي ننصح خويا يبقى فالمغرب",
+   "en": "I'm going to advise my brother to stay in Morocco."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "bba vs بابا mismatch; faransa must be fransa",
+   "lat": "baba ghadi ynse7 khuya ysafer l fransa",
+   "ar": "بابا غادي ينصح خويا يسافر لفرنسا",
+   "en": "Dad is going to advise my brother to travel to France."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": false,
+   "why": "waqt must be spelled weqt",
+   "lat": "ma ghadich tnse7 khuya 7it ma 3ndha weqt",
+   "ar": "ما غاديش تنصح خويا حيت ما عندها وقت",
+   "en": "She won't advise my brother because she has no time."
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "7ed must be spelled 7edd",
+   "lat": "ma ghadich nnes7u 7edd ghedda",
+   "ar": "ما غاديش ننصحو حد غدا",
+   "en": "We won't advise anyone tomorrow."
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "atter": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "khaf": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "bhar must be b7er (7 = ح)",
+   "lat": "ma khftich mn l-b7er",
+   "ar": "ما خفتيش من البحر",
+   "en": "You (f.) weren't afraid of the sea."
+  },
+  "6": {
+   "ok": false,
+   "why": "bba does not match بابا",
+   "lat": "khuya khaf mn baba",
+   "ar": "خويا خاف من بابا",
+   "en": "My brother was afraid of Dad."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": false,
+   "why": "7ed must be spelled 7edd",
+   "lat": "ma katkhafch mn 7edd, nta qwi",
+   "ar": "ما كتخافش من حد نتا قوي",
+   "en": "You (m.) aren't afraid of anyone, you're strong."
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "sewaqa does not match السياقة",
+   "lat": "mama katkhaf mn s-siyaqa f l-lil",
+   "ar": "ماما كتخاف من السياقة فالليل",
+   "en": "Mom is afraid of driving at night."
+  },
+  "25": {
+   "ok": false,
+   "why": "mu3allim is MSA",
+   "lat": "bnti ma katkhafch mn l-ustad",
+   "ar": "بنتي ما كتخافش من الاستاد",
+   "en": "My daughter isn't afraid of the teacher."
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": false,
+   "why": "mustachfa is MSA, use sbitar",
+   "lat": "l-wlad ma kaykhafuch mn s-sbitar",
+   "ar": "الولاد ما كيخافوش من السبيطار",
+   "en": "The kids aren't afraid of the hospital."
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "3asifa is MSA",
+   "lat": "ghadi tkhafi mn r-ri7 f l-lil",
+   "ar": "غادي تخافي من الريح فالليل",
+   "en": "You (f.) will be afraid of the wind at night."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "bba vs بابا mismatch; safar not site spelling sfer",
+   "lat": "baba ma ghadich ykhaf mn s-sfer wa7du",
+   "ar": "بابا ما غاديش يخاف من السفر وحدو",
+   "en": "Dad won't be afraid of traveling alone."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "j-jbal does not match فالجبل",
+   "lat": "ghadi tkhafu mn l-bard f j-jbel",
+   "ar": "غادي تخافو من البرد فالجبل",
+   "en": "You (pl.) will be afraid of the cold in the mountains."
+  },
+  "45": {
+   "ok": false,
+   "why": "mu3allim is MSA",
+   "lat": "ma ghadich tkhafu mn l-ustad j-jdid",
+   "ar": "ما غاديش تخافو من الاستاد الجديد",
+   "en": "You (pl.) won't be afraid of the new teacher."
+  },
+  "46": {
+   "ok": false,
+   "why": "bhar must be b7er (7 = ح)",
+   "lat": "l-wlad ghadi ykhafu mn l-b7er f l-bidaya",
+   "ar": "الولاد غادي يخافو من البحر فالبداية",
+   "en": "The kids will be afraid of the sea at first."
+  },
+  "47": {
+   "ok": false,
+   "why": "kayqrau misspelled, should be kayqraw",
+   "lat": "ma ghadich ykhafu mn l-imti7anat 7it kayqraw bezzaf",
+   "ar": "ما غاديش يخافو من الامتحانات حيت كيقراو بزاف",
+   "en": "They won't be afraid of the exams because they study a lot."
+  }
+ },
+ "chref": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "aging a lot since yesterday is nonsensical",
+   "lat": "chrefti bezzaf had l-3am",
+   "ar": "شرفتي بزاف هاد العام",
+   "en": "You (f.) aged a lot this year."
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "aging after a month is odd",
+   "lat": "ghadi tcherfi bzerba f had l-khdma",
+   "ar": "غادي تشرفي بزربة فهاد الخدمة",
+   "en": "You (f.) will age quickly in this job."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "not aging much tomorrow is nonsensical",
+   "lat": "ma ghadich ncherfu bzerba",
+   "ar": "ما غاديش نشرفو بزربة",
+   "en": "We won't age quickly."
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "ttafeq": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "agreed a lot is unnatural",
+   "lat": "ttafeqna m3a mul d-dar bare7",
+   "ar": "تافقنا مع مول الدار بارح",
+   "en": "We agreed with the landlord yesterday."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "nechchet": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "de77ek": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "English adds 'his' not in Darija",
+   "lat": "kayde77ek 3la l-wlad b l-hdra",
+   "ar": "كيضحك على الولاد بالهدرة",
+   "en": "He makes fun of the children by talking."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "7ellel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "analyzing 7wayj (stuff/clothes) is unnatural",
+   "lat": "7ellelti n-natija mzyan",
+   "ar": "حللتي النتيجة مزيان",
+   "en": "You (m.) analyzed the result well."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": false,
+   "why": "English 'until today' contradicts Darija meaning",
+   "lat": "ma 7ellelatch n-natija l-yum",
+   "ar": "ما حللاتش النتيجة اليوم",
+   "en": "She didn't analyze the result today."
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": false,
+   "why": "analyzing 7wayj (stuff/clothes) is unnatural",
+   "lat": "kat7elleli d-ders kul sba7",
+   "ar": "كتحللي الدرس كل صباح",
+   "en": "You (f.) analyze the lesson every morning."
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": false,
+   "why": "analyzing 7wayj (stuff/clothes) is unnatural",
+   "lat": "ma kat7elleluch l-match b3d l-khdma",
+   "ar": "ما كتحللوش الماتش بعد الخدمة",
+   "en": "You (pl.) don't analyze the match after work."
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "analyzing 7wayj (stuff/clothes) is unnatural",
+   "lat": "ghadi t7elleli l-qisa m3a khuya",
+   "ar": "غادي تحللي القصة مع خويا",
+   "en": "You (f.) are going to analyze the story with my brother."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tqelleq": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "'khbar bare7' ungrammatical, mismatches خبر البارح",
+   "lat": "ma tqelleqtuch mn l-khbar bare7",
+   "ar": "ما تقلقتوش من الخبر البارح",
+   "en": "You (pl.) didn't get upset about the news yesterday."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "nmra means number, not grade (nqta)",
+   "lat": "ghadi ytqelleq mlli ychuf n-nqta",
+   "ar": "غادي يتقلق ملي يشوف النقطة",
+   "en": "He is going to get upset when he sees the grade."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "nmra means number, not grade (nqta)",
+   "lat": "ghadi ttqellqu mn n-nqta",
+   "ar": "غادي تتقلقو من النقطة",
+   "en": "You (pl.) are going to get upset about the grade."
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "sedde3": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "jaweb": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "spelling: l-bare7 should be bare7",
+   "lat": "ma jawebtich khtek bare7",
+   "ar": "ما جاوبتيش ختك البارح",
+   "en": "You (f.) didn't answer your sister yesterday."
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "spelling: klian should be klyan",
+   "lat": "jawebtu l-klyan dyalna",
+   "ar": "جاوبتو الكليان ديالنا",
+   "en": "You (pl.) answered our customers."
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "MSA spelling الرسائل for rsayl",
+   "lat": "ma jawbuch 3la r-rsayl dyalna",
+   "ar": "ما جاوبوش على الرسايل ديالنا",
+   "en": "They didn't answer our messages."
+  },
+  "16": {
+   "ok": false,
+   "why": "spelling: klian should be klyan",
+   "lat": "kanjaweb l-klyan f l-khdma",
+   "ar": "كنجاوب الكليان فالخدمة",
+   "en": "I answer customers at work."
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "English plural 'emails' vs singular imeyl",
+   "lat": "katjaweb 3la l-imeyl kul sba7",
+   "ar": "كتجاوب على الإيميل كل صباح",
+   "en": "You (m.) answer the email every morning."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "MSA spelling الرسائل for rsayl",
+   "lat": "kayjaweb 3la kul r-rsayl dyalu",
+   "ar": "كيجاوب على كل الرسايل ديالو",
+   "en": "He answers all his messages."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": false,
+   "why": "spelling: klian should be klyan",
+   "lat": "kayjawbu l-klyan dyalhum mzyan",
+   "ar": "كيجاوبو الكليان ديالهم مزيان",
+   "en": "They answer their customers well."
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": false,
+   "why": "MSA spelling الرسائل for rsayl",
+   "lat": "ma ghadich tjawbi 3la r-rsayl dyal khtek",
+   "ar": "ما غاديش تجاوبي على الرسايل ديال ختك",
+   "en": "You (f.) aren't going to answer your sister's messages."
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "ban": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "spelling: l-bare7 should be bare7",
+   "lat": "ma bntich 7zina bare7",
+   "ar": "ما بنتيش حزينة البارح",
+   "en": "You (f.) didn't look sad yesterday."
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "spelling: ba3d should be b3d",
+   "lat": "benna 3ayyanin b3d l-khdma",
+   "ar": "بنا عيانين بعد الخدمة",
+   "en": "We looked tired after work."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": false,
+   "why": "'mn l-ba3id' unnatural, should be mn b3id",
+   "lat": "banu mn b3id f t-triq",
+   "ar": "بانو من بعيد فالطريق",
+   "en": "They appeared from far away on the road."
+  },
+  "15": {
+   "ok": false,
+   "why": "spelling: l-bare7 should be bare7",
+   "lat": "ma banuch f l-khdma bare7",
+   "ar": "ما بانوش فالخدمة البارح",
+   "en": "They didn't show up at work yesterday."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "seffeq": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tebbeq": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "lat 'bare7' lacks article of البارح",
+   "lat": "ma tebbeqtich d-ders l-bare7",
+   "ar": "ما طبقتيش الدرس البارح",
+   "en": "You (m.) didn't apply the lesson yesterday."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tkhasem": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "spelling: klyan, not klian",
+   "lat": "ma tkhasemtuch m3a l-klyan",
+   "ar": "ما تخاصمتوش مع الكليان",
+   "en": "You (pl.) didn't argue with the customers."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "spelling: klyan, not klian",
+   "lat": "ma kattkhasemch m3a l-klyan dyalha",
+   "ar": "ما كتتخاصمش مع الكليان ديالها",
+   "en": "She doesn't argue with her customers."
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "MSA spelling الزملاء in Arabic",
+   "lat": "ghadi ttkhasmu m3a z-zmala dyalkum",
+   "ar": "غادي تتخاصمو مع الزملا ديالكم",
+   "en": "You (pl.) are going to argue with your colleagues."
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "retteb": {
+  "0": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "rettebt l-bit dyali l-bare7",
+   "ar": "رتبت البيت ديالي البارح",
+   "en": "I arranged my room yesterday."
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija bit",
+   "lat": "ma rettebtich l-bit dyalk l-yum",
+   "ar": "ما رتبتيش البيت ديالك اليوم",
+   "en": "You didn't arrange your room today."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "spelling: 7wayj, not hwayj",
+   "lat": "ma rettebtich l-7wayj dyalk f l-khzana",
+   "ar": "ما رتبتيش الحوايج ديالك فالخزانة",
+   "en": "You didn't arrange your clothes in the wardrobe."
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "matbakh is MSA; Darija kuzina",
+   "lat": "rettbat mart khuya l-kuzina kaml",
+   "ar": "رتبات مرت خويا الكوزينة كامل",
+   "en": "My brother's wife arranged the whole kitchen."
+  },
+  "9": {
+   "ok": false,
+   "why": "misspelling 'sriir'",
+   "lat": "ma rettbatch s-srir s-sba7",
+   "ar": "ما رتباتش السرير الصباح",
+   "en": "She didn't arrange the bed this morning."
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "spelling: tbla, not tabla",
+   "lat": "ma rettebnach t-tbla qbel l-ghda",
+   "ar": "ما رتبناش الطبلة قبل الغدا",
+   "en": "We didn't arrange the table before lunch."
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija bit",
+   "lat": "kanretteb biti kul nhar",
+   "ar": "كنرتب بيتي كل نهار",
+   "en": "I arrange my room every day."
+  },
+  "17": {
+   "ok": false,
+   "why": "spelling: 7wayj, not hwayj",
+   "lat": "ma kanrettebch l-7wayj dyali dima",
+   "ar": "ما كنرتبش الحوايج ديالي ديما",
+   "en": "I don't always arrange my clothes."
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": false,
+   "why": "misspelling 'sriirek'",
+   "lat": "ma katrettebch srirek kul sba7",
+   "ar": "ما كترتبش سريرك كل صباح",
+   "en": "You don't arrange your bed every morning."
+  },
+  "20": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "katrettbi l-bit dyalk bkri",
+   "ar": "كترتبي البيت ديالك بكري",
+   "en": "You arrange your room early."
+  },
+  "21": {
+   "ok": false,
+   "why": "matbakh is MSA; Darija kuzina",
+   "lat": "ma katrettbich l-kisan f l-kuzina",
+   "ar": "ما كترتبيش الكيسان فالكوزينة",
+   "en": "You don't arrange the glasses in the kitchen."
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "ma kayrettebch l-bit dyalu dima",
+   "ar": "ما كيرتبش البيت ديالو ديما",
+   "en": "He doesn't always arrange his room."
+  },
+  "24": {
+   "ok": false,
+   "why": "spelling: 7wayj, not hwayj",
+   "lat": "katretteb 7wayj weldha kul lila",
+   "ar": "كترتب حوايج ولدها كل ليلة",
+   "en": "She arranges her son's clothes every night."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "kanrettbu l-bit kaml nhar j-jem3a",
+   "ar": "كنرتبو البيت كامل نهار الجمعة",
+   "en": "We arrange the whole room on Friday."
+  },
+  "27": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija bit",
+   "lat": "ma kanrettbuch l-bit dyalna dima",
+   "ar": "ما كنرتبوش البيت ديالنا ديما",
+   "en": "We don't always arrange our room."
+  },
+  "28": {
+   "ok": false,
+   "why": "spelling: qism, not qsem",
+   "lat": "katrettbu l-qism dyalkum kul sba7",
+   "ar": "كترتبو القسم ديالكم كل صباح",
+   "en": "You arrange your classroom every morning."
+  },
+  "29": {
+   "ok": false,
+   "why": "spelling: b3d, not ba3d",
+   "lat": "ma katrettbuch l-kuzina mn b3d l-ghda",
+   "ar": "ما كترتبوش الكوزينة من بعد الغدا",
+   "en": "You don't arrange the kitchen after lunch."
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija bit",
+   "lat": "ma ghadich nretteb l-bit l-yum",
+   "ar": "ما غاديش نرتب البيت اليوم",
+   "en": "I'm not going to arrange the room today."
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "ma ghadich tretteb l-bit wa7dek",
+   "ar": "ما غاديش ترتب البيت وحدك",
+   "en": "You're not going to arrange the room by yourself."
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": false,
+   "why": "matbakh is MSA; Darija kuzina",
+   "lat": "ma ghadich trettbi l-kuzina l-3achiya",
+   "ar": "ما غاديش ترتبي الكوزينة العشية",
+   "en": "You're not going to arrange the kitchen this afternoon."
+  },
+  "38": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "ghadi yretteb l-bit m3a mratu",
+   "ar": "غادي يرتب البيت مع مراتو",
+   "en": "He's going to arrange the room with his wife."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "ma ghadich nrettbu l-bit bla mama",
+   "ar": "ما غاديش نرتبو البيت بلا ماما",
+   "en": "We're not going to arrange the room without Mom."
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": false,
+   "why": "bit means room, not house",
+   "lat": "ma ghadich yrettbu l-bit dyalhum ghedda",
+   "ar": "ما غاديش يرتبو البيت ديالهم غدا",
+   "en": "They're not going to arrange their room tomorrow."
+  }
+ },
+ "chedd": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": false,
+   "why": "spelling: tran, not tren",
+   "lat": "ma cheddatch t-tran f l-weqt",
+   "ar": "ما شداتش الطران فالوقت",
+   "en": "She didn't catch the train on time."
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": false,
+   "why": "7afila is MSA; Darija tobis",
+   "lat": "ma katcheddch t-tobis dima f l-weqt",
+   "ar": "ما كتشدش الطوبيس ديما فالوقت",
+   "en": "You don't always catch the bus on time."
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "MSA 'tariq'; Darija triq",
+   "lat": "kaychedd weldu mn yeddu f t-triq",
+   "ar": "كيشد ولدو من يدو فالطريق",
+   "en": "He holds his son by the hand on the road."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": false,
+   "why": "spelling: tran, not tren",
+   "lat": "katcheddu t-tran dyal tmenya kul nhar",
+   "ar": "كتشدو الطران ديال تمنية كل نهار",
+   "en": "You catch the eight o'clock train every day."
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "'chedd l-bab 3la' means shut door on",
+   "lat": "ma ghadich ychedd l-bab l khuh",
+   "ar": "ما غاديش يشد الباب لخوه",
+   "en": "He's not going to hold the door for his brother."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": false,
+   "why": "spelling: 3nd, not 3and",
+   "lat": "ma ghadich tchedd l-flus mn 3nd khtha",
+   "ar": "ما غاديش تشد الفلوس من عند ختها",
+   "en": "She's not going to get the money from her sister."
+  },
+  "42": {
+   "ok": false,
+   "why": "spelling: tran, not tren",
+   "lat": "ghadi ncheddu t-tran dyal tlata",
+   "ar": "غادي نشدو الطران ديال تلاتة",
+   "en": "We're going to catch the three o'clock train."
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "wsel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "spelling: tran, not tren",
+   "lat": "wselna kaza b t-tran",
+   "ar": "وصلنا كازا بالطران",
+   "en": "We arrived in Casablanca by train."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "spelling: b3d, not ba3d",
+   "lat": "katwsel d-dar mn b3d l-khdma",
+   "ar": "كتوصل الدار من بعد الخدمة",
+   "en": "You arrive home after work."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": false,
+   "why": "spelling: 3nd, not 3and",
+   "lat": "ma katwesluch 3nd jeddkum bkri",
+   "ar": "ما كتوصلوش عند جدكم بكري",
+   "en": "You don't arrive at your grandfather's early."
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "spelling: 3nd, not 3and",
+   "lat": "ghadi twesli 3nd khaltek ghedda",
+   "ar": "غادي توصلي عند خالتك غدا",
+   "en": "You're going to arrive at your aunt's tomorrow."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "spelling: 3ndna, not 3andna",
+   "lat": "ma ghadich ywsel 3ndna l-yum",
+   "ar": "ما غاديش يوصل عندنا اليوم",
+   "en": "He's not going to arrive at our place today."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "spelling: tran, not tren",
+   "lat": "ma ghadich nweslu b t-tran ghedda",
+   "ar": "ما غاديش نوصلو بالطران غدا",
+   "en": "We're not going to arrive by train tomorrow."
+  },
+  "44": {
+   "ok": false,
+   "why": "bit is a room, not house",
+   "lat": "ghadi tweslu d-dar dyalna ghedda",
+   "ar": "غادي توصلو الدار ديالنا غدا",
+   "en": "You're going to arrive at our house tomorrow."
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "wessel": {
+  "0": {
+   "ok": false,
+   "why": "Arabic لبارح should be البارح",
+   "lat": "wesselt khuya l j-jam3a l-bare7",
+   "ar": "وصلت خويا للجامعة البارح",
+   "en": "I dropped my brother off at the university yesterday."
+  },
+  "1": {
+   "ok": false,
+   "why": "lat 'bba' vs ar بابا",
+   "lat": "ma wesseltch baba l s-suq",
+   "ar": "ما وصلتش بابا للسوق",
+   "en": "I didn't take my dad to the market."
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "spelling: mdrasa, not mderssa",
+   "lat": "wesselti l-weld l l-mdrasa",
+   "ar": "وصلتي الولد للمدرسة",
+   "en": "You (f.) dropped the boy off at school."
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "spelling: 3emmi, not 3ammi",
+   "lat": "ma wesselnach 3emmi l l-matar",
+   "ar": "ما وصلناش عمي للمطار",
+   "en": "We didn't take my uncle to the airport."
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": false,
+   "why": "lat l-kafe vs ar الكافي",
+   "lat": "wesslu sa7bi l l-qehwa",
+   "ar": "وصلو صاحبي للقهوة",
+   "en": "They dropped my friend off at the café."
+  },
+  "15": {
+   "ok": false,
+   "why": "ma3lem means boss, not teacher",
+   "lat": "ma wessluch l-ma3lem l l-bank",
+   "ar": "ما وصلوش المعلم للبنك",
+   "en": "They didn't take the boss to the bank."
+  },
+  "16": {
+   "ok": false,
+   "why": "lat wlidi vs ar ولدي; mderssa spelling",
+   "lat": "kanwessel weldi l l-mdrasa kul sba7",
+   "ar": "كنوصل ولدي للمدرسة كل صباح",
+   "en": "I take my son to school every morning."
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "lat wlidha vs ar ولدها",
+   "lat": "ma katwesselch weldha b t-tobis",
+   "ar": "ما كتوصلش ولدها بالطوبيس",
+   "en": "She doesn't take her son by bus."
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "ma3lem means boss, not teacher",
+   "lat": "ghadi twesslu l-ma3lem l d-dar",
+   "ar": "غادي توصلو المعلم للدار",
+   "en": "You all are going to take the boss home."
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tle3": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": false,
+   "why": "Arabic article missing: لبارح should be البارح",
+   "lat": "ma tle3tch 3la s-sellum l-bare7",
+   "ar": "ما طلعتش على السلم البارح",
+   "en": "I didn't climb the ladder yesterday."
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "t-tren should be t-tran; البيضاء is MSA spelling",
+   "lat": "tel3at f t-tran mn d-dar l-bida",
+   "ar": "طلعات فالتران من الدار البيضا",
+   "en": "She got on the train in Casablanca."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "3ammkum should be spelled 3emmkum",
+   "lat": "tle3tu f t-tumubil m3a 3emmkum",
+   "ar": "طلعتو فالطوموبيل مع عمكم",
+   "en": "You all got in the car with your uncle."
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "t-tren should be t-tran",
+   "lat": "kattle3 f t-tran m3a bentha kul simana",
+   "ar": "كتطلع فالتران مع بنتها كل سيمانة",
+   "en": "She takes the train with her daughter every week."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "t-tren should be t-tran",
+   "lat": "ma ghadich ytle3 f t-tran m3ana",
+   "ar": "ما غاديش يطلع فالتران معانا",
+   "en": "He isn't going to get on the train with us."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": false,
+   "why": "t-tren should be t-tran",
+   "lat": "ghadi ntel3u f t-tran mn r-rbat",
+   "ar": "غادي نطلعو فالتران من الرباط",
+   "en": "We're going to take the train from Rabat."
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "suwel": {
+  "0": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "suwelt l-ustad 3la d-ders",
+   "ar": "سولت الأستاذ على الدرس",
+   "en": "I asked the teacher about the lesson."
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "bbak does not match بابك",
+   "lat": "ma suweltich bbak 3la l-khdma",
+   "ar": "ما سولتيش باك على الخدمة",
+   "en": "You (m.) didn't ask your dad about work."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": false,
+   "why": "Arabic article missing: لبارح should be البارح",
+   "lat": "ma suwelch 3liya l-bare7",
+   "ar": "ما سولش عليا البارح",
+   "en": "He didn't ask about me yesterday."
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "bba does not match بابا",
+   "lat": "ma suwluch baba 3la s-sa3a",
+   "ar": "ما سولوش بابا على الساعة",
+   "en": "They didn't ask my dad about the time."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "l-akhbar should be site spelling l-khbar",
+   "lat": "katsuwel dima 3la l-khbar",
+   "ar": "كتسول ديما على الخبار",
+   "en": "You (m.) always ask about the news."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "3ammek should be spelled 3emmek",
+   "lat": "ghadi tsuwel 3emmek 3la d-dar ghedda",
+   "ar": "غادي تسول عمك على الدار غدا",
+   "en": "You (m.) are going to ask your uncle about the house tomorrow."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "ghadi tsuwli l-ma3lma 3la d-ders ghedda",
+   "ar": "غادي تسولي المعلمة على الدرس غدا",
+   "en": "You (f.) are going to ask the teacher about the lesson tomorrow."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "rekkeb": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "t-tabla should be site spelling t-tbla",
+   "lat": "ma rekkebtich t-tbla mzyan",
+   "ar": "ما ركبتيش الطبلة مزيان",
+   "en": "You (m.) didn't assemble the table well."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": false,
+   "why": "t-tabla should be site spelling t-tbla",
+   "lat": "rekkeb t-tbla j-jdida f d-dar",
+   "ar": "ركب الطبلة الجديدة فالدار",
+   "en": "He assembled the new table at home."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija uses bit",
+   "lat": "rekkbat l-khizana f bitha",
+   "ar": "ركبات الخزانة فبيتها",
+   "en": "She assembled the cupboard in her room."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija uses bit",
+   "lat": "rekkebna l-merwa7a f l-bit",
+   "ar": "ركبنا المروحة فالبيت",
+   "en": "We installed the fan in the room."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "siyarat is MSA; Darija uses tumubilat",
+   "lat": "kayrekkeb t-tumubilat f l-ma3mal",
+   "ar": "كيركب الطوموبيلات فالمعمل",
+   "en": "He assembles cars at the factory."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "tabla should be tbla; 7diqa is MSA (jerda)",
+   "lat": "kanrekkbu l-krasi w t-tbla f l-jerda",
+   "ar": "كنركبو الكراسي والطبلة فالجردة",
+   "en": "We set up the chairs and the table in the garden."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "t-tabla should be site spelling t-tbla",
+   "lat": "ma ghadich trekkeb t-tbla wa7dek",
+   "ar": "ما غاديش تركب الطبلة وحدك",
+   "en": "You (m.) are not going to assemble the table by yourself."
+  },
+  "36": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija uses bit",
+   "lat": "ghadi trekkbi l-merwa7a f l-bit ghedda",
+   "ar": "غادي تركبي المروحة فالبيت غدا",
+   "en": "You (f.) are going to install the fan in the room tomorrow."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "khutha (her brothers) does not match ختها",
+   "lat": "ghadi trekkeb l-khayma m3a khtha",
+   "ar": "غادي تركب الخيمة مع ختها",
+   "en": "She's going to set up the tent with her sister."
+  },
+  "41": {
+   "ok": false,
+   "why": "ghurfa is MSA; Darija uses bit",
+   "lat": "ma ghadich trekkeb s-serir f had l-bit",
+   "ar": "ما غاديش تركب السرير فهاد البيت",
+   "en": "She's not going to assemble the bed in this room."
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "7awel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "7awelti tfhem d-ders wa7dek",
+   "ar": "حاولتي تفهم الدرس وحدك",
+   "en": "You (m.) tried to understand the lesson by yourself."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "tsewwli misspelled; site spelling tsuwli",
+   "lat": "ma 7aweltich tsuwli l-ustad",
+   "ar": "ما حاولتيش تسولي الاستاذ",
+   "en": "You (f.) didn't try to ask the teacher."
+  },
+  "6": {
+   "ok": false,
+   "why": "mfta7 is MSA; Darija uses sarut",
+   "lat": "7awel yfta7 l-bab b s-sarut",
+   "ar": "حاول يفتح الباب بالساروت",
+   "en": "He tried to open the door with the key."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "3andna should be spelled 3ndna",
+   "lat": "ma 7aweltuch tjiwu 3ndna l-bare7",
+   "ar": "ما حاولتوش تجيو عندنا البارح",
+   "en": "You (pl.) didn't try to come to our place yesterday."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": false,
+   "why": "f l-bra means 'in the letter'; eat out is berra",
+   "lat": "ma kan7awluch nakulu berra bezzaf",
+   "ar": "ما كنحاولوش ناكلو برا بزاف",
+   "en": "We don't try to eat out much."
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "tdwi misspelled; tdewwi",
+   "lat": "ghadi t7awel tdewwi b l-ingliziya m3a d-duyuf",
+   "ar": "غادي تحاول تدوي بالانجليزية مع الضيوف",
+   "en": "You (m.) are going to try to speak English with the guests."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "j-jam3a does not match الجامعة (jami3a)",
+   "lat": "ghadi t7awel tdkhel l j-jami3a s-sna j-jaya",
+   "ar": "غادي تحاول تدخل للجامعة السنة الجاية",
+   "en": "She's going to try to enter university next year."
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": false,
+   "why": "3andna should be spelled 3ndna",
+   "lat": "ma ghadich y7awlu yakhdu l-flus mn 3ndna",
+   "ar": "ما غاديش يحاولو ياخدو الفلوس من عندنا",
+   "en": "They're not going to try to take the money from us."
+  }
+ },
+ "7der": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "ma 7dertich f d-ders dyal l-ingliziya",
+   "ar": "ما حضرتيش فالدرس ديال الانجليزية",
+   "en": "You (m.) didn't attend the English class."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "7edrat f d-ders l-lewel",
+   "ar": "حضرات فالدرس اللول",
+   "en": "She attended the first class."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "kay7der f ders t-tarikh kul nhar",
+   "ar": "كيحضر فدرس التاريخ كل نهار",
+   "en": "He attends the history class every day."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "kat7der f ders r-rsm kul jem3a",
+   "ar": "كتحضر فدرس الرسم كل جمعة",
+   "en": "She attends the drawing class every Friday."
+  },
+  "25": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "ma kat7derch f ders l-fizya dima",
+   "ar": "ما كتحضرش فدرس الفيزيا ديما",
+   "en": "She doesn't always attend the physics class."
+  },
+  "26": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "kan7edru f ders l-3arbiya kul simana",
+   "ar": "كنحضرو فدرس العربية كل سيمانة",
+   "en": "We attend the Arabic class every week."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "kat7edru f ders l-ingliziya kul 3chiya",
+   "ar": "كتحضرو فدرس الانجليزية كل عشية",
+   "en": "You (pl.) attend the English class every evening."
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "ma ghadich t7der f d-ders l-yum",
+   "ar": "ما غاديش تحضر فالدرس اليوم",
+   "en": "You (m.) are not going to attend the class today."
+  },
+  "36": {
+   "ok": false,
+   "why": "d-dars should be spelled d-ders",
+   "lat": "ghadi t7edri f d-ders j-jdid ghedda",
+   "ar": "غادي تحضري فالدرس الجديد غدا",
+   "en": "You (f.) are going to attend the new class tomorrow."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": false,
+   "why": "khutkum (your brothers) does not match ختكم",
+   "lat": "ma ghadich t7edru f l-3ers dyal khtkum",
+   "ar": "ما غاديش تحضرو فالعرس ديال ختكم",
+   "en": "You (pl.) are not going to attend your sister's wedding."
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "ma ghadich y7edru f ders l-fizya ghedda",
+   "ar": "ما غاديش يحضرو فدرس الفيزيا غدا",
+   "en": "They're not going to attend the physics class tomorrow."
+  }
+ },
+ "tchetter": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": false,
+   "why": "l-7ed should be spelled l-7edd",
+   "lat": "kantchetter f s-suq nhar l-7edd",
+   "ar": "كنتشطر فالسوق نهار الحد",
+   "en": "I bargain at the market on Sundays."
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": false,
+   "why": "bba does not match بابا",
+   "lat": "baba ma kaytchetterch m3a l-bayya3in",
+   "ar": "بابا ما كيتشطرش مع البياعين",
+   "en": "Dad doesn't bargain with the sellers."
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "bba does not match بابا",
+   "lat": "baba ghadi ytchetter 3la t-tilfaza j-jdida",
+   "ar": "بابا غادي يتشطر على التلفازة الجديدة",
+   "en": "Dad is going to bargain over the new TV."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "ghsel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": false,
+   "why": "7mmam is hammam, not bathroom",
+   "lat": "l-wlad gheslu f l-7mmam bkri",
+   "ar": "الولاد غسلو فالحمام بكري",
+   "en": "The kids bathed at the hammam early."
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": false,
+   "why": "tteyyebha wrong person, needs nti form",
+   "lat": "katghesli l-khudra qbel ma tteyybiha",
+   "ar": "كتغسلي الخضرة قبل ما تطيبيها",
+   "en": "You (f.) wash the vegetables before you cook them."
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": false,
+   "why": "ghurfa is MSA; washing a room odd",
+   "lat": "katgheslu t-tumubil dyalkum kul simana",
+   "ar": "كتغسلو الطوموبيل ديالكم كل سيمانة",
+   "en": "You (pl.) wash your car every week."
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi nghsel t-tumubil mn b3d l-ghda",
+   "ar": "غادي نغسل الطوموبيل من بعد الغدا",
+   "en": "I'm going to wash the car after lunch."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "adjective bard lacks article",
+   "lat": "ghadi tghsel wejhek b l-ma l-bard",
+   "ar": "غادي تغسل وجهك بالما البارد",
+   "en": "You (m.) are going to wash your face with cold water."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "baba ma ghadich yghsel l-mwa3en l-lila",
+   "ar": "بابا ما غاديش يغسل المواعن الليلة",
+   "en": "Dad isn't going to wash the dishes tonight."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "kan": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "katkun 3ayyan mn b3d l-khdma",
+   "ar": "كتكون عيان من بعد الخدمة",
+   "en": "You (m.) are tired after work."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "baba ma kaykunch f d-dar f n-nhar",
+   "ar": "بابا ما كيكونش فالدار فالنهار",
+   "en": "Dad isn't at home during the day."
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "ghleb": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "capital letter in Fas",
+   "lat": "ghlebtu l-fariq dyal fas",
+   "ar": "غلبتو الفريق ديال فاس",
+   "en": "You (pl.) beat the Fes team."
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "ma kanghlebch baba bezzaf",
+   "ar": "ما كنغلبش بابا بزاف",
+   "en": "I don't beat my dad much."
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": false,
+   "why": "capital letter in Meknas",
+   "lat": "ma kanghelbuch l-fariq dyal meknas bezzaf",
+   "ar": "ما كنغلبوش الفريق ديال مكناس بزاف",
+   "en": "We don't often beat the Meknes team."
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "ma ghadich tghleb baba f d-dama",
+   "ar": "ما غاديش تغلب بابا فالضاما",
+   "en": "You (m.) are not going to beat Dad at checkers."
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "MSA hamza spelling البيضاء",
+   "lat": "ghadi yghleb l-fariq dyal l-bida",
+   "ar": "غادي يغلب الفريق ديال البيضا",
+   "en": "He's going to beat the Casablanca team."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": false,
+   "why": "capital letter in Agadir",
+   "lat": "ghadi yghelbu l-fariq dyal agadir l-yum",
+   "ar": "غادي يغلبو الفريق ديال اكادير اليوم",
+   "en": "They're going to beat the Agadir team today."
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "wella": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": false,
+   "why": "b3d does not mean yet in Darija",
+   "lat": "ma wellatch m3rufa bezzaf",
+   "ar": "ما ولاتش معروفة بزاف",
+   "en": "She didn't become very famous."
+  },
+  "10": {
+   "ok": false,
+   "why": "sghar vs صغر mismatch",
+   "lat": "wellina sa7ab mn sghrna",
+   "ar": "ولينا صحاب من صغرنا",
+   "en": "We became friends when we were little."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "tlamid should be spelled tlamed",
+   "lat": "ma wellituch tlamed mzyanin",
+   "ar": "ما وليتوش تلاميذ مزيانين",
+   "en": "You (pl.) didn't become good students."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": false,
+   "why": "maghrib should be spelled mghrib",
+   "lat": "ghadi ywelliw mchhurin f l-mghrib",
+   "ar": "غادي يوليو مشهورين فالمغرب",
+   "en": "They're going to become famous in Morocco."
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tleb": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "qahwa should be spelled qehwa",
+   "lat": "tlebti qehwa mn l-garson",
+   "ar": "طلبتي قهوة من الكارسون",
+   "en": "You (m.) ordered a coffee from the waiter."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "waqt should be spelled weqt",
+   "lat": "ma tlebtuch mn l-ustad weqt ziyada",
+   "ar": "ما طلبتوش من الاستاذ وقت زيادة",
+   "en": "You (pl.) didn't ask the teacher for more time."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "kantleb mn baba flus kul chhar",
+   "ar": "كنطلب من بابا فلوس كل شهر",
+   "en": "I ask my dad for money every month."
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": false,
+   "why": "jiranna vs جيرانا mismatch",
+   "lat": "ma kantelbuch mn jiranna flus",
+   "ar": "ما كنطلبوش من جيراننا فلوس",
+   "en": "We don't ask our neighbors for money."
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": false,
+   "why": "bba vs بابا mismatch",
+   "lat": "ma ghadich ntleb mn baba flus had ch-chhar",
+   "ar": "ما غاديش نطلب من بابا فلوس هاد الشهر",
+   "en": "I'm not going to ask my dad for money this month."
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "bda": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "English implies started now; means not yet",
+   "lat": "ma bditich tteyyebi l-ghda 7tta daba",
+   "ar": "ما بديتيش تطيبي الغدا حتى دابا",
+   "en": "You (f.) haven't started cooking lunch yet."
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "English implies started now; means not yet",
+   "lat": "ma bdinach nkhdmu 7tta daba",
+   "ar": "ما بديناش نخدمو حتى دابا",
+   "en": "We haven't started working yet."
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "start traveling early is odd",
+   "lat": "ma bdituch l-khdma bkri",
+   "ar": "ما بديتوش الخدمة بكري",
+   "en": "You (pl.) didn't start work early."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "ykulu vs يكلو mismatch; English wrong sense",
+   "lat": "l-wlad ma bdawch ykulu 7tta daba",
+   "ar": "الولاد ما بداوش ياكلو حتى دابا",
+   "en": "The kids haven't started eating yet."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "l-mu3allim kaybda d-ders b s-salam",
+   "ar": "المعلم كيبدا الدرس بالسلام",
+   "en": "The teacher starts the lesson with a greeting."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "sab3a is MSA ordinal",
+   "lat": "kanbdaw l-ftur f s-sb3a",
+   "ar": "كنبداو الفطور فالسبعة",
+   "en": "We start breakfast at seven."
+  },
+  "27": {
+   "ok": false,
+   "why": "dars should be spelled ders",
+   "lat": "ma kanbdawch d-ders qbel l-3achra",
+   "ar": "ما كنبداوش الدرس قبل العشرة",
+   "en": "We don't start class before ten."
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "bla ana ungrammatical, needs bla bia",
+   "lat": "ma ghadich tbda l-3cha bla bia",
+   "ar": "ما غاديش تبدا العشا بلا بيا",
+   "en": "You (m.) aren't going to start dinner without me."
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": false,
+   "why": "3achiya should be spelled 3chiya",
+   "lat": "mama ma ghadich tbda t-tbikh 7tta l-3chiya",
+   "ar": "ماما ما غاديش تبدا الطبيخ حتى العشية",
+   "en": "Mom isn't going to start cooking until the afternoon."
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": false,
+   "why": "tqes is MSA; Darija uses jaw",
+   "lat": "ma ghadich tbdaw l-match f had j-jaw",
+   "ar": "ما غاديش تبداو الماتش فهاد الجو",
+   "en": "You (pl.) aren't going to start the match in this weather."
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tzad": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": false,
+   "why": "j-jbal (plural) vs الجبل",
+   "lat": "f l-qisa kattzadi f j-jbel",
+   "ar": "فالقصة كتتزادي فالجبل",
+   "en": "In the story you (f.) are born in the mountains."
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "3ayla vs عيلة mismatch",
+   "lat": "l-batal kaytzad f 3ayla fqira",
+   "ar": "البطل كيتزاد فعايلة فقيرة",
+   "en": "The hero is born into a poor family."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": false,
+   "why": "l-bled vs البلاد mismatch",
+   "lat": "f l-musalsal ma kantzaduch f nafs l-blad",
+   "ar": "فالمسلسل ما كنتزادوش فنفس البلاد",
+   "en": "In the series we aren't born in the same country."
+  },
+  "28": {
+   "ok": false,
+   "why": "j-jbal (plural) vs الجبل",
+   "lat": "f l-ktab kattzadu kamlin f j-jbel",
+   "ar": "فالكتاب كتتزادو كاملين فالجبل",
+   "en": "In the book you (pl.) are all born in the mountains."
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "3ayla vs عيلة mismatch",
+   "lat": "f dak l-film ghadi ttzad f 3ayla ghniya",
+   "ar": "فداك الفيلم غادي تتزاد فعايلة غنية",
+   "en": "In that film you (m.) are going to be born into a rich family."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "t-tifl is MSA",
+   "lat": "l-wlid dyal khti ghadi ytzad f yanayer",
+   "ar": "الوليد ديال ختي غادي يتزاد فيناير",
+   "en": "My sister's baby is going to be born in January."
+  },
+  "39": {
+   "ok": false,
+   "why": "t-tifl is MSA",
+   "lat": "l-wlid ma ghadich ytzad f had ch-chher",
+   "ar": "الوليد ما غاديش يتزاد فهاد الشهر",
+   "en": "The baby isn't going to be born this month."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "3ayla vs العيلة mismatch",
+   "lat": "ma ghadich ntzadu f nafs l-3ayla",
+   "ar": "ما غاديش نتزادو فنفس العايلة",
+   "en": "We aren't going to be born into the same family."
+  },
+  "44": {
+   "ok": false,
+   "why": "l-bled vs البلاد; blad is feminine (zwina)",
+   "lat": "ghadi ttzadu f wa7ed l-blad zwina",
+   "ar": "غادي تتزادو فواحد البلاد زوينة",
+   "en": "You (pl.) are going to be born in a beautiful country."
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tsellef": {
+  "0": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "tselleft flus mn 3nd khuya",
+   "ar": "تسلفت فلوس من عند خويا",
+   "en": "I borrowed money from my brother."
+  },
+  "1": {
+   "ok": false,
+   "why": "abbreviated ta, 3and spelling",
+   "lat": "ma tselleftch l-flus mn 3nd 7tta wa7ed",
+   "ar": "ما تسلفتش الفلوس من عند حتى واحد",
+   "en": "I didn't borrow the money from anyone."
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "tsellefti l-fustan mn 3nd khtek",
+   "ar": "تسلفتي الفستان من عند ختك",
+   "en": "You (f.) borrowed the dress from your sister."
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "khuya tsellef t-tumubil mn 3nd sa7bu",
+   "ar": "خويا تسلف الطوموبيل من عند صاحبو",
+   "en": "My brother borrowed the car from his friend."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "mama tsellfat s-sukar mn 3nd jarti",
+   "ar": "ماما تسلفات السكر من عند جارتي",
+   "en": "Mom borrowed sugar from my neighbor."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "ma tsellefnach mn 3nd 7ed",
+   "ar": "ما تسلفناش من عند حد",
+   "en": "We didn't borrow from anyone."
+  },
+  "12": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "tselleftu l-meqla mn 3nd jarna",
+   "ar": "تسلفتو المقلة من عند جارنا",
+   "en": "You (pl.) borrowed the frying pan from our neighbor."
+  },
+  "13": {
+   "ok": false,
+   "why": "3andi should be spelled 3ndi",
+   "lat": "ma tselleftuch chi 7aja mn 3ndi",
+   "ar": "ما تسلفتوش شي حاجة من عندي",
+   "en": "You (pl.) didn't borrow anything from me."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "3and spelling; 3ayla vs العيلة",
+   "lat": "ma tsellfuch l-flus mn 3nd l-3ayla",
+   "ar": "ما تسلفوش الفلوس من عند العايلة",
+   "en": "They didn't borrow the money from the family."
+  },
+  "16": {
+   "ok": false,
+   "why": "l-kutub is MSA, Darija l-ktub",
+   "lat": "kantsellef l-ktub mn l-maktaba kul chher",
+   "ar": "كنتسلف الكتب من المكتبة كل شهر",
+   "en": "I borrow books from the library every month."
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "kattsellef dima mn 3nd khuk",
+   "ar": "كتتسلف ديما من عند خوك",
+   "en": "You (m.) always borrow from your brother."
+  },
+  "19": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "ma kattsellefch l-flus mn 3nd sa7bek",
+   "ar": "ما كتتسلفش الفلوس من عند صاحبك",
+   "en": "You (m.) don't borrow money from your friend."
+  },
+  "20": {
+   "ok": false,
+   "why": "telifun should be tilifun",
+   "lat": "kattsellfi t-tilifun dyali kul nhar",
+   "ar": "كتتسلفي التلفون ديالي كل نهار",
+   "en": "You (f.) borrow my phone every day."
+  },
+  "21": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "ma kattsellfich chi 7aja mn 3nd n-nas",
+   "ar": "ما كتتسلفيش شي حاجة من عند الناس",
+   "en": "You (f.) don't borrow anything from people."
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "khti kattsellef l-7wayj mn 3nd sa7btha",
+   "ar": "ختي كتتسلف الحوايج من عند صاحبتها",
+   "en": "My sister borrows clothes from her friend."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "l-kutub is MSA; 3and spelling",
+   "lat": "kantsellfu l-ktub mn 3nd ba3dna",
+   "ar": "كنتسلفو الكتب من عند بعضنا",
+   "en": "We borrow books from each other."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "kattsellfu l-qlam mn 3nd ba3dkum",
+   "ar": "كتتسلفو القلم من عند بعضكم",
+   "en": "You (pl.) borrow the pen from each other."
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "l-khddama ma kaytsellfuch l-flus mn 3nd l-mudir",
+   "ar": "الخدامة ما كيتسلفوش الفلوس من عند المدير",
+   "en": "The workers don't borrow money from the manager."
+  },
+  "32": {
+   "ok": false,
+   "why": "3andk should be spelled 3ndk",
+   "lat": "ghadi ntsellef mn 3ndk chwiya dyal l-flus",
+   "ar": "غادي نتسلف من عندك شوية ديال الفلوس",
+   "en": "I'm going to borrow some money from you."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": false,
+   "why": "3andi should be spelled 3ndi",
+   "lat": "ghadi ttsellef had l-ktab mn 3ndi",
+   "ar": "غادي تتسلف هاد الكتاب من عندي",
+   "en": "You (m.) are going to borrow this book from me."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": false,
+   "why": "telifun should be tilifun",
+   "lat": "ma ghadich ttsellfi t-tilifun dyali",
+   "ar": "ما غاديش تتسلفي التلفون ديالي",
+   "en": "You (f.) aren't going to borrow my phone."
+  },
+  "38": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "khuya ghadi ytsellef l-kamira mn 3nd sa7bu",
+   "ar": "خويا غادي يتسلف الكاميرا من عند صاحبو",
+   "en": "My brother is going to borrow the camera from his friend."
+  },
+  "39": {
+   "ok": false,
+   "why": "3andi should be spelled 3ndi",
+   "lat": "sa7bi ma ghadich ytsellef l-flus mn 3ndi",
+   "ar": "صاحبي ما غاديش يتسلف الفلوس من عندي",
+   "en": "My friend isn't going to borrow money from me."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": false,
+   "why": "3andna should be spelled 3ndna",
+   "lat": "jartna ma ghadich ttsellef s-sukar mn 3ndna",
+   "ar": "جارتنا ما غاديش تتسلف السكر من عندنا",
+   "en": "Our neighbor isn't going to borrow sugar from us."
+  },
+  "42": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "ghadi ntsellfu l-krasi mn 3nd 3emmi",
+   "ar": "غادي نتسلفو الكراسي من عند عمي",
+   "en": "We're going to borrow the chairs from my uncle."
+  },
+  "43": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "ma ghadich ntsellfu mn 3nd j-jiran",
+   "ar": "ما غاديش نتسلفو من عند الجيران",
+   "en": "We aren't going to borrow from the neighbors."
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": false,
+   "why": "3and should be spelled 3nd",
+   "lat": "ghadi ytsellfu l-flus mn 3nd khalhum",
+   "ar": "غادي يتسلفو الفلوس من عند خالهم",
+   "en": "They're going to borrow money from their uncle."
+  },
+  "47": {
+   "ok": false,
+   "why": "3andna should be spelled 3ndna",
+   "lat": "j-jiran ma ghadich ytsellfu mn 3ndna",
+   "ar": "الجيران ما غاديش يتسلفو من عندنا",
+   "en": "The neighbors aren't going to borrow from us."
+  }
+ },
+ "tneffes": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "tneffsat chwiya mn b3d j-jri",
+   "ar": "تنفسات شوية من بعد الجري",
+   "en": "She breathed a little after running."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": false,
+   "why": "not breathing at all is nonsensical",
+   "lat": "ma ghadich ntneffes mzyan f had l-bit",
+   "ar": "ما غاديش نتنفس مزيان فهاد البيت",
+   "en": "I'm not going to breathe well in this room."
+  },
+  "34": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi ttneffes mzyan mn b3d chwiya",
+   "ar": "غادي تتنفس مزيان من بعد شوية",
+   "en": "You're going to breathe well in a little while."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi ttneffsi mzyan mn b3d d-dwa",
+   "ar": "غادي تتنفسي مزيان من بعد الدوا",
+   "en": "You (f.) will breathe well after the medicine."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi ytneffes mzyan mn b3d l-3amaliya",
+   "ar": "غادي يتنفس مزيان من بعد العملية",
+   "en": "He's going to breathe well after the operation."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi ytneffsu mzyan mn b3d t-tmarin",
+   "ar": "غادي يتنفسو مزيان من بعد التمارين",
+   "en": "They'll breathe well after the exercises."
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "jab": {
+  "0": {
+   "ok": false,
+   "why": "l-hanut should be l-7anut (ح)",
+   "lat": "jbt l-khubz mn l-7anut",
+   "ar": "جبت الخبز من الحانوت",
+   "en": "I brought bread from the shop."
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "bna": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "English 'didn't build until now' unnatural",
+   "lat": "ma bnituch l-bit j-jdid 7tta daba",
+   "ar": "ما بنيتوش البيت الجديد حتى دابا",
+   "en": "You (pl.) haven't built the new room yet."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "l-wad vs الوادي mismatch",
+   "lat": "ma bnawch j-jesr dyal l-wad",
+   "ar": "ما بناوش الجسر ديال الواد",
+   "en": "They didn't build the bridge over the river."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "l-bit means room, not house",
+   "lat": "katbni d-dar dyalk b ydik",
+   "ar": "كتبني الدار ديالك بيديك",
+   "en": "You're building your house with your own hands."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "l-bida vs البيضاء mismatch",
+   "lat": "kaybni d-dyur f d-dar l-bida",
+   "ar": "كيبني الديور فالدار البيضا",
+   "en": "He builds houses in Casablanca."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "l-bit means room, not house",
+   "lat": "ma katbnich l-bit b wa7dha",
+   "ar": "ما كتبنيش البيت بوحدها",
+   "en": "She doesn't build the room by herself."
+  },
+  "26": {
+   "ok": false,
+   "why": "l-bit means room, not house",
+   "lat": "kanbniw l-bit dyalna m3a khuya",
+   "ar": "كنبنيو البيت ديالنا مع خويا",
+   "en": "We're building our room with my brother."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": false,
+   "why": "ba3d should be spelled b3d",
+   "lat": "ghadi nbni dar jdida b3d sena",
+   "ar": "غادي نبني دار جديدة بعد سنة",
+   "en": "I'm going to build a new house in a year."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "7req": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": false,
+   "why": "l-lham should be l-l7em (ح)",
+   "lat": "ma 7reqtuch l-l7em dyalkum",
+   "ar": "ما حرقتوش اللحم ديالكم",
+   "en": "You (pl.) didn't burn your meat."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": false,
+   "why": "l-lham should be l-l7em (ح)",
+   "lat": "ma kat7reqch l-l7em f l-fran",
+   "ar": "ما كتحرقش اللحم فالفران",
+   "en": "You don't burn the meat in the oven."
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "l-makla vs المكلة mismatch",
+   "lat": "hiya ma kat7reqch l-makla",
+   "ar": "هي ما كتحرقش الماكلة",
+   "en": "She doesn't burn the food."
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "dfen": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "bzar means spices/pepper, not seeds",
+   "lat": "nti dfenti z-zri3a f t-trab",
+   "ar": "نتي دفنتي الزريعة فالتراب",
+   "en": "You (f.) buried the seeds in the soil."
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": false,
+   "why": "keys spelled swart on the site, not srut",
+   "lat": "ma defnatch s-swart dyalha",
+   "ar": "ما دفناتش السوارت ديالها",
+   "en": "She didn't bury her keys."
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "site spelling is chejra, not chajra",
+   "lat": "dfentu l-flus 7da ch-chejra",
+   "ar": "دفنتو الفلوس حدا الشجرة",
+   "en": "You (pl.) buried the money next to the tree."
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": false,
+   "why": "b sur3a is MSA; site word is bzerba",
+   "lat": "kaydefnu l-mayyet bzerba",
+   "ar": "كيدفنو الميت بزربة",
+   "en": "They bury the dead quickly."
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": false,
+   "why": "keys spelled swart on the site, not srut",
+   "lat": "ghadi tdfen s-swart dyalha 7da l-bab",
+   "ar": "غادي تدفن السوارت ديالها حدا الباب",
+   "en": "She's going to bury her keys near the door."
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "bzar means spices/pepper, not seeds",
+   "lat": "ghadi tdefnu z-zri3a j-jdida f j-jnan",
+   "ar": "غادي تدفنو الزريعة الجديدة فالجنان",
+   "en": "You (pl.) are going to bury the new seeds in the garden."
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "chra": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": false,
+   "why": "lham: h for ح, must be l7em",
+   "lat": "ma chrach l-l7em l-yum",
+   "ar": "ما شراش اللحم اليوم",
+   "en": "He didn't buy meat today."
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "Casablanca is d-dar l-bida, not l-bida",
+   "lat": "chrina dar jdida f d-dar l-bida",
+   "ar": "شرينا دار جديدة فالدار البيضا",
+   "en": "We bought a new house in Casablanca."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": false,
+   "why": "lham: h for ح, must be l7em",
+   "lat": "ma kanchrich l-l7em mn hna",
+   "ar": "ما كنشريش اللحم من هنا",
+   "en": "I don't buy meat from here."
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "lham: h for ح; 3and should be 3nd",
+   "lat": "kaychri l-l7em mn 3nd j-jazzar",
+   "ar": "كيشري اللحم من عند الجزار",
+   "en": "He buys meat from the butcher."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": false,
+   "why": "Temara takes no article (tmara)",
+   "lat": "ghadi ychri dar f tmara",
+   "ar": "غادي يشري دار فتمارة",
+   "en": "He's going to buy a house in Temara."
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": false,
+   "why": "lham: h for ح, must be l7em",
+   "lat": "ma ghadich tchriw l-l7em mn hna",
+   "ar": "ما غاديش تشريو اللحم من هنا",
+   "en": "You (pl.) won't buy meat from here."
+  },
+  "46": {
+   "ok": false,
+   "why": "Casablanca is d-dar l-bida, not l-bida",
+   "lat": "ghadi ychriw dar kbira f d-dar l-bida",
+   "ar": "غادي يشريو دار كبيرة فالدار البيضا",
+   "en": "They're going to buy a big house in Casablanca."
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "3iyet": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": false,
+   "why": "site spelling is khdma, not khadma",
+   "lat": "3iyet l walidih mn l-khdma",
+   "ar": "عيط لوالديه من الخدمة",
+   "en": "He called his parents from work."
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": false,
+   "why": "site spelling is khdma, not khadma",
+   "lat": "ma kan3iyetch l l-khdma f l-wekend",
+   "ar": "ما كنعيطش للخدمة فالويكاند",
+   "en": "I don't call work on the weekend."
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "site spelling is khdma, not khadma",
+   "lat": "kay3iyet l babah mn l-khdma",
+   "ar": "كيعيط لباباه من الخدمة",
+   "en": "He calls his father from work."
+  },
+  "23": {
+   "ok": false,
+   "why": "Arabic سمانة does not match simana (سيمانة)",
+   "lat": "ma kay3iyetch l jddatu f s-simana",
+   "ar": "ما كيعيطش لجداتو فالسيمانة",
+   "en": "He doesn't call his grandmother during the week."
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": false,
+   "why": "muraqib is MSA, not everyday Darija",
+   "lat": "ma ghadich t3iyti l ch-chaf l-yum",
+   "ar": "ما غاديش تعيطي للشاف اليوم",
+   "en": "You (f.) are not going to call the boss today."
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": false,
+   "why": "site spelling is khdma, not khadma",
+   "lat": "ma ghadich t3iyet l l-khdma l-yum",
+   "ar": "ما غاديش تعيط للخدمة اليوم",
+   "en": "She is not going to call work today."
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "dreb": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "Latin lacks article; Arabic has للجيران",
+   "lat": "ma derbu t-tilifunch l j-jiran dyalhum",
+   "ar": "ما ضربو التيليفونش للجيران ديالهم",
+   "en": "They didn't call their neighbors."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "Latin lacks article; Arabic has للجيران",
+   "lat": "kanderbu t-tilifun l j-jiran f l-3id",
+   "ar": "كنضربو التيليفون للجيران فالعيد",
+   "en": "We call the neighbors on the holiday."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "serref": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": false,
+   "why": "site spelling is bzerba, not b z-zerba",
+   "lat": "serrfu l-flus dyalhum bzerba",
+   "ar": "صرفو الفلوس ديالهم بزربة",
+   "en": "They changed their money quickly."
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "beddel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": false,
+   "why": "English missing (f.) for nti",
+   "lat": "beddelti l-lun dyal ch-cha3r dyalk",
+   "ar": "بدلتي اللون ديال الشعر ديالك",
+   "en": "You (f.) changed the color of your hair."
+  },
+  "5": {
+   "ok": false,
+   "why": "English missing (f.) for nti",
+   "lat": "nti ma beddeltich l-bab dyal d-dar",
+   "ar": "نتي ما بدلتيش الباب ديال الدار",
+   "en": "You (f.) did not change the door of the house."
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "English missing (pl.) for ntuma",
+   "lat": "ntuma beddeltu l-weld dyalkum l mdrasa jdida",
+   "ar": "نتوما بدلتو الولد ديالكم لمدرسة جديدة",
+   "en": "You (pl.) switched your son to a new school."
+  },
+  "13": {
+   "ok": false,
+   "why": "boat papers is odd; English missing (pl.)",
+   "lat": "ntuma ma beddeltuch l-wraq dyal t-tumubil",
+   "ar": "نتوما ما بدلتوش الوراق ديال الطوموبيل",
+   "en": "You (pl.) did not change the car papers."
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": false,
+   "why": "bzerba spelling; English missing (f.)",
+   "lat": "katbeddli d-dekor dyal l-kuzina bzerba",
+   "ar": "كتبدلي الديكور ديال الكوزينة بزربة",
+   "en": "You (f.) change the kitchen decoration quickly."
+  },
+  "21": {
+   "ok": false,
+   "why": "bzerba spelling; English missing (f.)",
+   "lat": "nti ma katbeddlich s-sebbat dyalk bzerba",
+   "ar": "نتي ما كتبدليش الصباط ديالك بزربة",
+   "en": "You (f.) do not change your shoes quickly."
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "l-ism is MSA; Darija says smiya",
+   "lat": "hiya ma katbeddelch s-smiya dyalha",
+   "ar": "هي ما كتبدلش السمية ديالها",
+   "en": "She does not change her name."
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": false,
+   "why": "English missing (pl.) for ntuma",
+   "lat": "ntuma katbeddlu l-khdma dyalkum dima",
+   "ar": "نتوما كتبدلو الخدمة ديالكم ديما",
+   "en": "You (pl.) always change your job."
+  },
+  "29": {
+   "ok": false,
+   "why": "English missing (pl.) for ntuma",
+   "lat": "ntuma ma katbeddluch l-mubilya dyal d-dar",
+   "ar": "نتوما ما كتبدلوش الموبيليا ديال الدار",
+   "en": "You (pl.) do not change the house furniture."
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": false,
+   "why": "English missing (f.) for nti",
+   "lat": "nti ghadi tbeddli l-kswa l-bida",
+   "ar": "نتي غادي تبدلي الكسوة البيضا",
+   "en": "You (f.) are going to change the white dress."
+  },
+  "37": {
+   "ok": false,
+   "why": "English missing (f.) for nti",
+   "lat": "nti ma ghadich tbeddli l-bernamej dyalk",
+   "ar": "نتي ما غاديش تبدلي البرنامج ديالك",
+   "en": "You (f.) are not going to change your schedule."
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": false,
+   "why": "English missing (pl.) for ntuma",
+   "lat": "ntuma ghadi tbeddlu l-ml3ab dyal l-kura",
+   "ar": "نتوما غادي تبدلو الملعب ديال الكورة",
+   "en": "You (pl.) are going to change the football pitch."
+  },
+  "45": {
+   "ok": false,
+   "why": "English missing (pl.) for ntuma",
+   "lat": "ntuma ma ghadich tbeddlu r-ray dyalkum l-yum",
+   "ar": "نتوما ما غاديش تبدلو الراي ديالكم اليوم",
+   "en": "You (pl.) are not going to change your mind today."
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": false,
+   "why": "l-ijtima3 is MSA, not everyday Darija",
+   "lat": "huma ma ghadich ybeddlu l-mi3ad dyal t-tbib",
+   "ar": "هما ما غاديش يبدلو الميعاد ديال الطبيب",
+   "en": "They are not going to change the doctor's appointment."
+  }
+ },
+ "tbeddel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": false,
+   "why": "spelling: l-maghrib should be l-mghrib",
+   "lat": "s-sa3a ma tbeddlatch l-yum f l-mghrib",
+   "ar": "الساعة ما تبدلاتش اليوم فالمغرب",
+   "en": "The time didn't change today in Morocco."
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": false,
+   "why": "odd meaning: always change in spring",
+   "lat": "kantbeddel dima mlli kanwsel l d-dar",
+   "ar": "كنتبدل ديما ملي كنوصل للدار",
+   "en": "I always get changed when I get home."
+  },
+  "17": {
+   "ok": false,
+   "why": "odd meaning: don't change with the youth",
+   "lat": "ana ma kantbeddelch f l-khdma",
+   "ar": "انا ما كنتبدلش فالخدمة",
+   "en": "I don't get changed at work."
+  },
+  "18": {
+   "ok": false,
+   "why": "MSA word l-mewqif",
+   "lat": "nta dima kattbeddel mlli katghdeb",
+   "ar": "نتا ديما كتتبدل ملي كتغضب",
+   "en": "You always change when you get angry."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": false,
+   "why": "English tense awkward for ongoing this year",
+   "lat": "ntuma kattbeddlu bezzaf f had l-3am",
+   "ar": "نتوما كتتبدلو بزاف فهاد العام",
+   "en": "You are changing a lot this year."
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "khtar": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": false,
+   "why": "lat sehla vs Arabic ساهلة",
+   "lat": "ma khtaritich l-khdma s-sahla",
+   "ar": "ما ختاريتيش الخدمة الساهلة",
+   "en": "You (m.) didn't choose the easy job."
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": false,
+   "why": "spelling: safr should be sfer",
+   "lat": "ma khtarch l-weqt l-mnaseb l s-sfer",
+   "ar": "ما ختارش الوقت المناسب للسفر",
+   "en": "He didn't choose the right time for traveling."
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": false,
+   "why": "spelling: qahwa should be qehwa",
+   "lat": "ntuma khtaritu blasa zwina f l-qehwa",
+   "ar": "نتوما ختاريتو بلاصة زوينة فالقهوة",
+   "en": "You (pl.) chose a nice place in the café."
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "MSA phrase b 3inaya",
+   "lat": "huwa kaykhtar l-ferqa dyalu mzyan",
+   "ar": "هو كيختار الفرقة ديالو مزيان",
+   "en": "He chooses his team well."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "MSA asfer instead of Darija sfer",
+   "lat": "hiya katkhtar l-ward s-sfer kul sba7",
+   "ar": "هي كتختار الورد الصفر كل صباح",
+   "en": "She chooses yellow flowers every morning."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": false,
+   "why": "spelling: waqt should be weqt",
+   "lat": "ma katkhtaruch l-weqt l-mzyan l l-khuruj",
+   "ar": "ما كتختاروش الوقت المزيان للخروج",
+   "en": "You (pl.) don't choose a good time to go out."
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": false,
+   "why": "spelling: tabla should be tbla",
+   "lat": "ghadi nkhtar had t-tbla j-jdida",
+   "ar": "غادي نختار هاد الطبلة الجديدة",
+   "en": "I will choose this new table."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "chre7": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "nta vs انت mismatch; spelling qadiya",
+   "lat": "nta chre7ti l-qadiya l l-mudir",
+   "ar": "نتا شرحتي القضية للمدير",
+   "en": "You explained the case to the director."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": false,
+   "why": "spelling: should be bzerba",
+   "lat": "ma kanchre7ch had d-ders bzerba",
+   "ar": "ما كنشرحش هاد الدرس بزربة",
+   "en": "I don't explain this lesson in a hurry."
+  },
+  "18": {
+   "ok": false,
+   "why": "nta vs انت mismatch",
+   "lat": "nta katchre7 b chwiya f l-qism",
+   "ar": "نتا كتشرح بشوية فالقسم",
+   "en": "You explain slowly in the classroom."
+  },
+  "19": {
+   "ok": false,
+   "why": "MSA phrase b wudu7",
+   "lat": "ma katchre7ch l-fikra dyalk mzyan",
+   "ar": "ما كتشرحش الفكرة ديالك مزيان",
+   "en": "You don't explain your idea well."
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": false,
+   "why": "odd: explaining a secret",
+   "lat": "ma katcher7ich l-muchkil dyalk l 7ed",
+   "ar": "ما كتشرحيش المشكل ديالك لحد",
+   "en": "You don't explain your problem to anyone."
+  },
+  "22": {
+   "ok": false,
+   "why": "spelling: marid should be mrid",
+   "lat": "t-tbib kaychre7 l-merd l l-mrid",
+   "ar": "الطبيب كيشرح المرض للمريض",
+   "en": "The doctor explains the illness to the patient."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": false,
+   "why": "MSA l j-jami3",
+   "lat": "huma ma kaycher7uch l-qarar dyalhum l kulchi",
+   "ar": "هما ما كيشرحوش القرار ديالهم لكلشي",
+   "en": "They don't explain their decision to everyone."
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": false,
+   "why": "MSA l-amr",
+   "lat": "ma ghadich nchre7 had l-7aja l 7ed",
+   "ar": "ما غاديش نشرح هاد الحاجة لحد",
+   "en": "I'm not going to explain this thing to anyone."
+  },
+  "34": {
+   "ok": false,
+   "why": "nta vs انت mismatch",
+   "lat": "nta ghadi tchre7 t-tariqa l khuya",
+   "ar": "نتا غادي تشرح الطريقة لخويا",
+   "en": "You are going to explain the method to my brother."
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": false,
+   "why": "spelling: qadya should be qadiya",
+   "lat": "ma ghadich ncher7u l-qadiya daba",
+   "ar": "ما غاديش نشرحو القضية دابا",
+   "en": "We are not going to explain the case now."
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "neqqa": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": false,
+   "why": "spelling mdrasa; English tense with today",
+   "lat": "d-drari kayneqqiw l-mdrasa l-yum",
+   "ar": "الدراري كينقيو المدرسة اليوم",
+   "en": "The children are cleaning the school today."
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": false,
+   "why": "spelling: mdersa should be mdrasa",
+   "lat": "7na ghadi nneqqiw l-mdrasa ghedda",
+   "ar": "حنا غادي ننقيو المدرسة غدا",
+   "en": "We are going to clean the school tomorrow."
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "sedd": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": false,
+   "why": "past with daba contradictory",
+   "lat": "nti mazal ma sedditich l-ktab",
+   "ar": "نتي مازال ما سديتيش الكتاب",
+   "en": "You still haven't closed the book."
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": false,
+   "why": "spelling: m7al should be ma7al",
+   "lat": "7na kanseddu l-ma7al f l-3etla",
+   "ar": "حنا كنسدو المحل فالعطلة",
+   "en": "We close the shop on holidays."
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "jme3": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": false,
+   "why": "spelling: sruf should be serf",
+   "lat": "huwa ma jme3ch s-serf mn t-tbla",
+   "ar": "هو ما جمعش الصرف من الطبلة",
+   "en": "He didn't collect the change from the table."
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": false,
+   "why": "English drops d-drari subject",
+   "lat": "d-drari ma jem3uch l-le3ab dyalhum",
+   "ar": "الدراري ما جمعوش اللعاب ديالهم",
+   "en": "The children didn't put away their toys."
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "spelling: sruf should be serf",
+   "lat": "huwa dima kayjme3 s-serf f s-senduq",
+   "ar": "هو ديما كيجمع الصرف فالصندوق",
+   "en": "He always collects small change in the box."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": false,
+   "why": "f l-lila means tonight, not at night",
+   "lat": "huma ma kayjem3uch l-le3ab f l-lil",
+   "ar": "هما ما كيجمعوش اللعاب فالليل",
+   "en": "They don't put away the toys at night."
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": false,
+   "why": "spelling: sruf should be serf",
+   "lat": "nta ma ghadich tjme3 s-serf daba",
+   "ar": "نتا ما غاديش تجمع الصرف دابا",
+   "en": "You (m.) are not going to collect the change now."
+  },
+  "36": {
+   "ok": false,
+   "why": "f l-lil is at night, not tonight",
+   "lat": "nti ghadi tjem3i l-7wayj dyalk f l-lil",
+   "ar": "نتي غادي تجمعي الحوايج ديالك فالليل",
+   "en": "You (f.) will pack your clothes at night."
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "ja": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": false,
+   "why": "qahwa misspelled, site spells qehwa",
+   "lat": "nti ma katjich l l-qehwa bezzaf",
+   "ar": "نتي ما كتجيش للقهوة بزاف",
+   "en": "You (f.) don't come to the cafe much."
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": false,
+   "why": "maghrib misspelled, site spells mghrib",
+   "lat": "hiya katji l l-mghrib kul 3am",
+   "ar": "هي كتجي للمغرب كل عام",
+   "en": "She comes to Morocco every year."
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "3elleq": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": false,
+   "why": "jaketa does not match الجاكيطة",
+   "lat": "kat3elleq j-jakita dyalk hna",
+   "ar": "كتعلق الجاكيطة ديالك هنا",
+   "en": "You (m.) hang your jacket here."
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": false,
+   "why": "duplicates slot 2 sentence",
+   "lat": "ghadi n3elleq l-mraya f l-bit dyali",
+   "ar": "غادي نعلق المراية فالبيت ديالي",
+   "en": "I am going to hang the mirror in my room."
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "tchekka": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "kemmel": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": false,
+   "why": "dars misspelled, site spells ders",
+   "lat": "kemmelna d-ders m3a l-ustad",
+   "ar": "كملنا الدرس مع الاستاذ",
+   "en": "We finished the lesson with the teacher."
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": false,
+   "why": "near-duplicate of slot 17",
+   "lat": "hiya ma katkemmelch l-ktab dyalha",
+   "ar": "هي ما كتكملش الكتاب ديالها",
+   "en": "She does not finish her book."
+  },
+  "26": {
+   "ok": false,
+   "why": "dars misspelled, site spells ders",
+   "lat": "7na kankemmlu d-ders f l-weqt",
+   "ar": "حنا كنكملو الدرس فالوقت",
+   "en": "We finish the lesson on time."
+  },
+  "27": {
+   "ok": false,
+   "why": "English unnatural for ongoing present",
+   "lat": "7na ma kankemmluch l-film daba",
+   "ar": "حنا ما كنكملوش الفيلم دابا",
+   "en": "We are not finishing the movie now."
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": false,
+   "why": "near-duplicate of slot 22",
+   "lat": "huma kaykemmlu l-bni f s-sif",
+   "ar": "هما كيكملو البني فالصيف",
+   "en": "They finish the building in the summer."
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "dars misspelled, site spells ders",
+   "lat": "huwa ma ghadich ykemmel d-ders l-yum",
+   "ar": "هو ما غاديش يكمل الدرس اليوم",
+   "en": "He is not going to finish the lesson today."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": false,
+   "why": "dars misspelled, site spells ders",
+   "lat": "ntuma ma ghadich tkemmlu had d-ders",
+   "ar": "نتوما ما غاديش تكملو هاد الدرس",
+   "en": "You (pl.) are not going to finish this lesson."
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "henna": {
+  "0": {
+   "ok": false,
+   "why": "bermi does not match البيرمي",
+   "lat": "hennit sa7bi 3la l-birmi",
+   "ar": "هنيت صاحبي على البيرمي",
+   "en": "I congratulated my friend on the driving license."
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": false,
+   "why": "bari7 misspelled, site spells bare7",
+   "lat": "henniti weld 3emmi l-bare7",
+   "ar": "هنيتي ولد عمي البارح",
+   "en": "You (m.) congratulated my cousin yesterday."
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": true
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": false,
+   "why": "congratulating neighbors every morning is nonsensical",
+   "lat": "kayhenni j-jiran f ramdan",
+   "ar": "كيهني الجيران فرمضان",
+   "en": "He congratulates the neighbors in Ramadan."
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": true
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": true
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ },
+ "rbet": {
+  "0": {
+   "ok": true
+  },
+  "1": {
+   "ok": true
+  },
+  "2": {
+   "ok": true
+  },
+  "3": {
+   "ok": true
+  },
+  "4": {
+   "ok": true
+  },
+  "5": {
+   "ok": true
+  },
+  "6": {
+   "ok": true
+  },
+  "7": {
+   "ok": true
+  },
+  "8": {
+   "ok": false,
+   "why": "b zerba should be bzerba",
+   "lat": "rebtat s-sberdina dyalha bzerba",
+   "ar": "ربطات السبردينة ديالها بزربة",
+   "en": "She tied her sneakers quickly."
+  },
+  "9": {
+   "ok": true
+  },
+  "10": {
+   "ok": true
+  },
+  "11": {
+   "ok": true
+  },
+  "12": {
+   "ok": true
+  },
+  "13": {
+   "ok": true
+  },
+  "14": {
+   "ok": true
+  },
+  "15": {
+   "ok": true
+  },
+  "16": {
+   "ok": true
+  },
+  "17": {
+   "ok": true
+  },
+  "18": {
+   "ok": true
+  },
+  "19": {
+   "ok": true
+  },
+  "20": {
+   "ok": true
+  },
+  "21": {
+   "ok": true
+  },
+  "22": {
+   "ok": true
+  },
+  "23": {
+   "ok": true
+  },
+  "24": {
+   "ok": true
+  },
+  "25": {
+   "ok": true
+  },
+  "26": {
+   "ok": true
+  },
+  "27": {
+   "ok": true
+  },
+  "28": {
+   "ok": true
+  },
+  "29": {
+   "ok": true
+  },
+  "30": {
+   "ok": true
+  },
+  "31": {
+   "ok": true
+  },
+  "32": {
+   "ok": true
+  },
+  "33": {
+   "ok": true
+  },
+  "34": {
+   "ok": true
+  },
+  "35": {
+   "ok": true
+  },
+  "36": {
+   "ok": true
+  },
+  "37": {
+   "ok": true
+  },
+  "38": {
+   "ok": true
+  },
+  "39": {
+   "ok": false,
+   "why": "l-berra wrongly hyphenated as article; l berra",
+   "lat": "ma ghadich yrbet l-kelb dyalu l berra",
+   "ar": "ما غاديش يربط الكلب ديالو لبرا",
+   "en": "He is not going to tie his dog outside."
+  },
+  "40": {
+   "ok": true
+  },
+  "41": {
+   "ok": false,
+   "why": "b zerba should be bzerba",
+   "lat": "ma ghadich trbet l-khayt bzerba",
+   "ar": "ما غاديش تربط الخيط بزربة",
+   "en": "She is not going to tie the thread quickly."
+  },
+  "42": {
+   "ok": true
+  },
+  "43": {
+   "ok": true
+  },
+  "44": {
+   "ok": true
+  },
+  "45": {
+   "ok": true
+  },
+  "46": {
+   "ok": true
+  },
+  "47": {
+   "ok": true
+  }
+ }
+}
