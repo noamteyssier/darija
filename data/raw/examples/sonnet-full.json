@@ -10728,5 +10728,5805 @@
    "ar": "ما غاديش يشريو صباط جديد",
    "en": "They won't buy new shoes."
   }
+ ],
+ "seqqet": [
+  {
+   "slot": 0,
+   "lat": "seqqett f s-sbitar bare7",
+   "ar": "سقطت فالسبيطار البارح",
+   "en": "I had an abortion at the hospital yesterday."
+  },
+  {
+   "slot": 1,
+   "lat": "ma seqqettch bare7",
+   "ar": "ما سقطتش البارح",
+   "en": "I didn't have an abortion yesterday."
+  },
+  {
+   "slot": 2,
+   "lat": "wach seqqetti f l-mghrib",
+   "ar": "واش سقطتي فالمغرب",
+   "en": "Did you (m.) have an abortion in Morocco?"
+  },
+  {
+   "slot": 3,
+   "lat": "ma seqqettich f d-dar dyalk",
+   "ar": "ما سقطتيش فالدار ديالك",
+   "en": "You (m.) didn't have an abortion at your house."
+  },
+  {
+   "slot": 4,
+   "lat": "nti seqqetti qbel chher",
+   "ar": "نتي سقطتي قبل شهر",
+   "en": "You (f.) had an abortion a month ago."
+  },
+  {
+   "slot": 5,
+   "lat": "ma seqqettich 7tta l-yum",
+   "ar": "ما سقطتيش حتى اليوم",
+   "en": "You (f.) didn't have an abortion even today."
+  },
+  {
+   "slot": 6,
+   "lat": "t-tbib seqqet l-mra l-yum",
+   "ar": "الطبيب سقط المرا اليوم",
+   "en": "The doctor performed the woman's abortion today."
+  },
+  {
+   "slot": 7,
+   "lat": "t-tbib ma seqqetch f had s-sbitar",
+   "ar": "الطبيب ما سقطش فهاد السبيطار",
+   "en": "The doctor didn't perform abortions at this hospital."
+  },
+  {
+   "slot": 8,
+   "lat": "seqqtat 3nd tbib f r-rbat",
+   "ar": "سقطات عند طبيب فالرباط",
+   "en": "She had an abortion at a doctor's in Rabat."
+  },
+  {
+   "slot": 9,
+   "lat": "ma seqqtatch qbel jem3a",
+   "ar": "ما سقطاتش قبل جمعة",
+   "en": "She didn't have an abortion a week ago."
+  },
+  {
+   "slot": 10,
+   "lat": "seqqetna f l-mdina l-jdida",
+   "ar": "سقطنا فالمدينة الجديدة",
+   "en": "We had an abortion in the new city."
+  },
+  {
+   "slot": 11,
+   "lat": "ma seqqetnach b3d chher",
+   "ar": "ما سقطناش بعد شهر",
+   "en": "We didn't have an abortion after a month."
+  },
+  {
+   "slot": 12,
+   "lat": "ntuma seqqettu bkri",
+   "ar": "نتوما سقطتو بكري",
+   "en": "You (pl.) had an abortion early."
+  },
+  {
+   "slot": 13,
+   "lat": "ma seqqettuch f had chher",
+   "ar": "ما سقطتوش فهاد الشهر",
+   "en": "You (pl.) didn't have an abortion this month."
+  },
+  {
+   "slot": 14,
+   "lat": "seqqtu f s-sbitar l-kbir",
+   "ar": "سقطو فالسبيطار الكبير",
+   "en": "They had an abortion at the big hospital."
+  },
+  {
+   "slot": 15,
+   "lat": "ma seqqtuch 3nd t-tbib",
+   "ar": "ما سقطوش عند الطبيب",
+   "en": "They didn't have an abortion at the doctor's."
+  },
+  {
+   "slot": 16,
+   "lat": "kanseqqet f s-sbitar kul chher",
+   "ar": "كنسقط فالسبيطار كل شهر",
+   "en": "I perform abortions at the hospital every month."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanseqqetch bla tbib",
+   "ar": "ما كنسقطش بلا طبيب",
+   "en": "I don't perform abortions without a doctor."
+  },
+  {
+   "slot": 18,
+   "lat": "katseqqet bezzaf f had s-sbitar",
+   "ar": "كتسقط بزاف فهاد السبيطار",
+   "en": "You (m.) perform a lot of abortions at this hospital."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katseqqetch f s-sba7",
+   "ar": "ما كتسقطش فالصباح",
+   "en": "You (m.) don't perform abortions in the morning."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katseqqti f l-mdina kul nhar",
+   "ar": "نتي كتسقطي فالمدينة كل نهار",
+   "en": "You (f.) perform abortions in the city every day."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katseqqtich f had l-weqt",
+   "ar": "ما كتسقطيش فهاد الوقت",
+   "en": "You (f.) don't perform abortions at this time."
+  },
+  {
+   "slot": 22,
+   "lat": "t-tbib kayseqqet f s-sbitar",
+   "ar": "الطبيب كيسقط فالسبيطار",
+   "en": "The doctor performs abortions at the hospital."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayseqqetch f l-khdma dyalu",
+   "ar": "ما كيسقطش فالخدمة ديالو",
+   "en": "He doesn't perform abortions at his work."
+  },
+  {
+   "slot": 24,
+   "lat": "katseqqet f s-sbitar kul jem3a",
+   "ar": "كتسقط فالسبيطار كل جمعة",
+   "en": "She performs abortions at the hospital every week."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katseqqetch f l-mghrib",
+   "ar": "ما كتسقطش فالمغرب",
+   "en": "She doesn't perform abortions in Morocco."
+  },
+  {
+   "slot": 26,
+   "lat": "kanseqqtu f r-rbat kul chher",
+   "ar": "كنسقطو فالرباط كل شهر",
+   "en": "We perform abortions in Rabat every month."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanseqqtuch f l-lil",
+   "ar": "ما كنسقطوش فالليل",
+   "en": "We don't perform abortions at night."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma katseqqtu bezzaf",
+   "ar": "نتوما كتسقطو بزاف",
+   "en": "You (pl.) perform a lot of abortions."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katseqqtuch f had s-sbitar",
+   "ar": "ما كتسقطوش فهاد السبيطار",
+   "en": "You (pl.) don't perform abortions at this hospital."
+  },
+  {
+   "slot": 30,
+   "lat": "kayseqqtu f d-dar dyalhum",
+   "ar": "كيسقطو فالدار ديالهم",
+   "en": "They perform abortions at their house."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayseqqtuch f l-khdma",
+   "ar": "ما كيسقطوش فالخدمة",
+   "en": "They don't perform abortions at work."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nseqqet ghedda f s-sbitar",
+   "ar": "غادي نسقط غدا فالسبيطار",
+   "en": "I'm going to have an abortion tomorrow at the hospital."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nseqqet b3d chher",
+   "ar": "ما غاديش نسقط بعد شهر",
+   "en": "I'm not going to have an abortion after a month."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tseqqet f r-rbat",
+   "ar": "غادي تسقط فالرباط",
+   "en": "You (m.) are going to have an abortion in Rabat."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tseqqet f d-dar",
+   "ar": "ما غاديش تسقط فالدار",
+   "en": "You (m.) are not going to have an abortion at home."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tseqqti l-jem3a l-jaya",
+   "ar": "غادي تسقطي الجمعة الجاية",
+   "en": "You (f.) are going to have an abortion next week."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tseqqti f s-sbitar",
+   "ar": "ما غاديش تسقطي فالسبيطار",
+   "en": "You (f.) are not going to have an abortion at the hospital."
+  },
+  {
+   "slot": 38,
+   "lat": "t-tbib ghadi yseqqet l-mra ghedda",
+   "ar": "الطبيب غادي يسقط المرا غدا",
+   "en": "The doctor is going to perform the woman's abortion tomorrow."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yseqqet l-yum",
+   "ar": "ما غاديش يسقط اليوم",
+   "en": "He is not going to have an abortion today."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tseqqet f s-sba7",
+   "ar": "غادي تسقط فالصباح",
+   "en": "She is going to have an abortion in the morning."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tseqqet f l-mdina",
+   "ar": "ما غاديش تسقط فالمدينة",
+   "en": "She is not going to have an abortion in the city."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nseqqtu f r-rbat ghedda",
+   "ar": "غادي نسقطو فالرباط غدا",
+   "en": "We are going to have an abortion in Rabat tomorrow."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nseqqtu bkri",
+   "ar": "ما غاديش نسقطو بكري",
+   "en": "We are not going to have an abortion early."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tseqqtu f s-sbitar l-kbir",
+   "ar": "غادي تسقطو فالسبيطار الكبير",
+   "en": "You (pl.) are going to have an abortion at the big hospital."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tseqqtu l-yum",
+   "ar": "ما غاديش تسقطو اليوم",
+   "en": "You (pl.) are not going to have an abortion today."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yseqqtu 3nd tbib jdid",
+   "ar": "غادي يسقطو عند طبيب جديد",
+   "en": "They are going to have an abortion at a new doctor's."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yseqqtu f had chher",
+   "ar": "ما غاديش يسقطو فهاد الشهر",
+   "en": "They are not going to have an abortion this month."
+  }
+ ],
+ "7eqqeq": [
+  {
+   "slot": 0,
+   "lat": "7eqqeqt l-7elm dyali",
+   "ar": "حققت الحلم ديالي",
+   "en": "I fulfilled my dream."
+  },
+  {
+   "slot": 1,
+   "lat": "ma 7eqqeqtch l-hadaf dyali",
+   "ar": "ما حققتش الهدف ديالي",
+   "en": "I didn't achieve my goal."
+  },
+  {
+   "slot": 2,
+   "lat": "wach 7eqqeqti l-7elm dyalk",
+   "ar": "واش حققتي الحلم ديالك",
+   "en": "Did you (m.) fulfill your dream?"
+  },
+  {
+   "slot": 3,
+   "lat": "ma 7eqqeqtich kulchi 7tta l-yum",
+   "ar": "ما حققتيش كلشي حتى اليوم",
+   "en": "You (m.) didn't achieve everything even today."
+  },
+  {
+   "slot": 4,
+   "lat": "nti 7eqqeqti l-hadaf dyalk",
+   "ar": "نتي حققتي الهدف ديالك",
+   "en": "You (f.) achieved your goal."
+  },
+  {
+   "slot": 5,
+   "lat": "ma 7eqqeqtich had l-khdma",
+   "ar": "ما حققتيش هاد الخدمة",
+   "en": "You (f.) didn't accomplish this job."
+  },
+  {
+   "slot": 6,
+   "lat": "khuya 7eqqeq l-7elm dyalu",
+   "ar": "خويا حقق الحلم ديالو",
+   "en": "My brother fulfilled his dream."
+  },
+  {
+   "slot": 7,
+   "lat": "khuya ma 7eqqeqch kulchi",
+   "ar": "خويا ما حققش كلشي",
+   "en": "My brother didn't accomplish everything."
+  },
+  {
+   "slot": 8,
+   "lat": "khti 7eqqeqat kulchi bkri",
+   "ar": "ختي حققات كلشي بكري",
+   "en": "My sister accomplished everything early."
+  },
+  {
+   "slot": 9,
+   "lat": "ma 7eqqeqatch l-7elm dyalha",
+   "ar": "ما حققاتش الحلم ديالها",
+   "en": "She didn't fulfill her dream."
+  },
+  {
+   "slot": 10,
+   "lat": "7eqqeqna l-hadaf dyalna",
+   "ar": "حققنا الهدف ديالنا",
+   "en": "We achieved our goal."
+  },
+  {
+   "slot": 11,
+   "lat": "ma 7eqqeqnach kulchi f had chher",
+   "ar": "ما حققناش كلشي فهاد الشهر",
+   "en": "We didn't accomplish everything this month."
+  },
+  {
+   "slot": 12,
+   "lat": "7eqqeqtu l-7elm dyalkum",
+   "ar": "حققتو الحلم ديالكم",
+   "en": "You (pl.) fulfilled your dream."
+  },
+  {
+   "slot": 13,
+   "lat": "ma 7eqqeqtuch l-hadaf dyalkum",
+   "ar": "ما حققتوش الهدف ديالكم",
+   "en": "You (pl.) didn't achieve your goal."
+  },
+  {
+   "slot": 14,
+   "lat": "huma 7eqqequ l-7elm dyalhum",
+   "ar": "هوما حققو الحلم ديالهم",
+   "en": "They fulfilled their dream."
+  },
+  {
+   "slot": 15,
+   "lat": "ma 7eqqequch kulchi f l-weqt",
+   "ar": "ما حققوش كلشي فالوقت",
+   "en": "They didn't accomplish everything on time."
+  },
+  {
+   "slot": 16,
+   "lat": "kan7eqqeq l-hadaf dyali b chwiya",
+   "ar": "كنحقق الهدف ديالي بشوية",
+   "en": "I achieve my goal little by little."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kan7eqqeqch kulchi bla musa3ada",
+   "ar": "ما كنحققش كلشي بلا مساعدة",
+   "en": "I don't accomplish everything without help."
+  },
+  {
+   "slot": 18,
+   "lat": "kat7eqqeq l-7elm dyalk b l-khdma",
+   "ar": "كتحقق الحلم ديالك بالخدمة",
+   "en": "You (m.) fulfill your dream through work."
+  },
+  {
+   "slot": 19,
+   "lat": "ma kat7eqqeqch l-hadaf bla khdma",
+   "ar": "ما كتحققش الهدف بلا خدمة",
+   "en": "You (m.) don't achieve the goal without work."
+  },
+  {
+   "slot": 20,
+   "lat": "nti kat7eqqeqi l-hadaf dyalk kul chher",
+   "ar": "نتي كتحققي الهدف ديالك كل شهر",
+   "en": "You (f.) achieve your goal every month."
+  },
+  {
+   "slot": 21,
+   "lat": "ma kat7eqqeqich kulchi bkri",
+   "ar": "ما كتحققيش كلشي بكري",
+   "en": "You (f.) don't accomplish everything early."
+  },
+  {
+   "slot": 22,
+   "lat": "kay7eqqeq l-7elm dyalu f l-mghrib",
+   "ar": "كيحقق الحلم ديالو فالمغرب",
+   "en": "He fulfills his dream in Morocco."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kay7eqqeqch had l-hadaf",
+   "ar": "ما كيحققش هاد الهدف",
+   "en": "He doesn't achieve this goal."
+  },
+  {
+   "slot": 24,
+   "lat": "kat7eqqeq l-7elm dyalha f r-rbat",
+   "ar": "كتحقق الحلم ديالها فالرباط",
+   "en": "She fulfills her dream in Rabat."
+  },
+  {
+   "slot": 25,
+   "lat": "ma kat7eqqeqch l-hadaf dyalha daba",
+   "ar": "ما كتحققش الهدف ديالها دابا",
+   "en": "She isn't achieving her goal now."
+  },
+  {
+   "slot": 26,
+   "lat": "kan7eqqequ l-hadaf dyalna f l-mdrasa",
+   "ar": "كنحققو الهدف ديالنا فالمدرسة",
+   "en": "We achieve our goal at school."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kan7eqqequch l-7elm dyalna daba",
+   "ar": "ما كنحققوش الحلم ديالنا دابا",
+   "en": "We aren't fulfilling our dream now."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma kat7eqqequ kulchi f l-weqt",
+   "ar": "نتوما كتحققو كلشي فالوقت",
+   "en": "You (pl.) accomplish everything on time."
+  },
+  {
+   "slot": 29,
+   "lat": "ma kat7eqqequch l-hadaf dyalkum",
+   "ar": "ما كتحققوش الهدف ديالكم",
+   "en": "You (pl.) don't achieve your goal."
+  },
+  {
+   "slot": 30,
+   "lat": "huma kay7eqqequ kulchi b l-khdma",
+   "ar": "هوما كيحققو كلشي بالخدمة",
+   "en": "They accomplish everything through work."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kay7eqqequch l-hadaf dyalhum",
+   "ar": "ما كيحققوش الهدف ديالهم",
+   "en": "They don't achieve their goal."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi n7eqqeq l-hadaf dyali f l-mghrib",
+   "ar": "غادي نحقق الهدف ديالي فالمغرب",
+   "en": "I'm going to achieve my goal in Morocco."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich n7eqqeq l-7elm dyali",
+   "ar": "ما غاديش نحقق الحلم ديالي",
+   "en": "I'm not going to fulfill my dream."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi t7eqqeq l-hadaf dyalk",
+   "ar": "غادي تحقق الهدف ديالك",
+   "en": "You (m.) are going to achieve your goal."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich t7eqqeq l-7elm dyalk bla ders",
+   "ar": "ما غاديش تحقق الحلم ديالك بلا درس",
+   "en": "You (m.) are not going to fulfill your dream without lessons."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi t7eqqeqi l-7elm dyalk b chwiya",
+   "ar": "غادي تحققي الحلم ديالك بشوية",
+   "en": "You (f.) are going to fulfill your dream little by little."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich t7eqqeqi l-hadaf dyalk",
+   "ar": "ما غاديش تحققي الهدف ديالك",
+   "en": "You (f.) are not going to achieve your goal."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi y7eqqeq kulchi ghedda",
+   "ar": "غادي يحقق كلشي غدا",
+   "en": "He is going to accomplish everything tomorrow."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich y7eqqeq l-7elm dyalu",
+   "ar": "ما غاديش يحقق الحلم ديالو",
+   "en": "He is not going to fulfill his dream."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi t7eqqeq l-hadaf dyalha b3d chher",
+   "ar": "غادي تحقق الهدف ديالها بعد شهر",
+   "en": "She is going to achieve her goal after a month."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich t7eqqeq l-7elm dyalha",
+   "ar": "ما غاديش تحقق الحلم ديالها",
+   "en": "She is not going to fulfill her dream."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi n7eqqequ l-hadaf dyalna ghedda",
+   "ar": "غادي نحققو الهدف ديالنا غدا",
+   "en": "We are going to achieve our goal tomorrow."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich n7eqqequ kulchi bkri",
+   "ar": "ما غاديش نحققو كلشي بكري",
+   "en": "We are not going to accomplish everything early."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi t7eqqequ l-7elm dyalkum f fransa",
+   "ar": "غادي تحققو الحلم ديالكم ففرنسا",
+   "en": "You (pl.) are going to fulfill your dream in France."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich t7eqqequ had l-khdma",
+   "ar": "ما غاديش تحققو هاد الخدمة",
+   "en": "You (pl.) are not going to accomplish this job."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi y7eqqequ kulchi f l-khdma",
+   "ar": "غادي يحققو كلشي فالخدمة",
+   "en": "They are going to accomplish everything at work."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich y7eqqequ l-hadaf dyalhum",
+   "ar": "ما غاديش يحققو الهدف ديالهم",
+   "en": "They are not going to achieve their goal."
+  }
+ ],
+ "ttahem": [
+  {
+   "slot": 0,
+   "lat": "ttahemt khuya b s-serqa",
+   "ar": "تاهمت خويا بالسرقة",
+   "en": "I accused my brother of theft."
+  },
+  {
+   "slot": 1,
+   "lat": "ma ttahemtch 7edd f l-qadiya",
+   "ar": "ما تاهمتش حد فالقضية",
+   "en": "I didn't accuse anyone in the case."
+  },
+  {
+   "slot": 2,
+   "lat": "wach ttahemti khuk b l-kdeb",
+   "ar": "واش تاهمتي خوك بالكدب",
+   "en": "Did you (m.) accuse your brother of lying?"
+  },
+  {
+   "slot": 3,
+   "lat": "ma ttahemtich weldek bare7",
+   "ar": "ما تاهمتيش ولدك البارح",
+   "en": "You (m.) didn't accuse your son yesterday."
+  },
+  {
+   "slot": 4,
+   "lat": "nti ttahemti l-khddama dyalk",
+   "ar": "نتي تاهمتي الخدامة ديالك",
+   "en": "You (f.) accused your maid."
+  },
+  {
+   "slot": 5,
+   "lat": "ma ttahemtich bentek",
+   "ar": "ما تاهمتيش بنتك",
+   "en": "You (f.) didn't accuse your daughter."
+  },
+  {
+   "slot": 6,
+   "lat": "l-bolis ttahem khuya",
+   "ar": "البوليس تاهم خويا",
+   "en": "The police accused my brother."
+  },
+  {
+   "slot": 7,
+   "lat": "l-bolis ma ttahemch weldi",
+   "ar": "البوليس ما تاهمش ولدي",
+   "en": "The police didn't accuse my son."
+  },
+  {
+   "slot": 8,
+   "lat": "ttahmat weldha b l-kdeb",
+   "ar": "تاهمات ولدها بالكدب",
+   "en": "She accused her son of lying."
+  },
+  {
+   "slot": 9,
+   "lat": "ma ttahmatch khuha",
+   "ar": "ما تاهماتش خوها",
+   "en": "She didn't accuse her brother."
+  },
+  {
+   "slot": 10,
+   "lat": "ttahemna l-khddam dyalna",
+   "ar": "تاهمنا الخدام ديالنا",
+   "en": "We accused our worker."
+  },
+  {
+   "slot": 11,
+   "lat": "ma ttahemnach 7edd f l-mdrasa",
+   "ar": "ما تاهمناش حد فالمدرسة",
+   "en": "We didn't accuse anyone at school."
+  },
+  {
+   "slot": 12,
+   "lat": "ttahemtu 3emmi bare7",
+   "ar": "تاهمتو عمي البارح",
+   "en": "You (pl.) accused my uncle yesterday."
+  },
+  {
+   "slot": 13,
+   "lat": "ma ttahemtuch bentkum",
+   "ar": "ما تاهمتوش بنتكم",
+   "en": "You (pl.) didn't accuse your daughter."
+  },
+  {
+   "slot": 14,
+   "lat": "ttahmu l-weld dyalna",
+   "ar": "تاهمو الولد ديالنا",
+   "en": "They accused our boy."
+  },
+  {
+   "slot": 15,
+   "lat": "ma ttahmuch l-khddama bare7",
+   "ar": "ما تاهموش الخدامة البارح",
+   "en": "They didn't accuse the maid yesterday."
+  },
+  {
+   "slot": 16,
+   "lat": "kanttahem l-bolis b l-kdeb",
+   "ar": "كنتاهم البوليس بالكدب",
+   "en": "I accuse the police of lying."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanttahemch n-nas bla sbab",
+   "ar": "ما كنتاهمش الناس بلا سبب",
+   "en": "I don't accuse people without a reason."
+  },
+  {
+   "slot": 18,
+   "lat": "katttahem n-nas bezzaf",
+   "ar": "كتتاهم الناس بزاف",
+   "en": "You (m.) accuse people a lot."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katttahemch khuk f l-khdma",
+   "ar": "ما كتتاهمش خوك فالخدمة",
+   "en": "You (m.) don't accuse your brother at work."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katttahmi bentek bezzaf",
+   "ar": "نتي كتتاهمي بنتك بزاف",
+   "en": "You (f.) accuse your daughter a lot."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katttahmich l-khddama dyalk",
+   "ar": "ما كتتاهميش الخدامة ديالك",
+   "en": "You (f.) don't accuse your maid."
+  },
+  {
+   "slot": 22,
+   "lat": "kayttahem l-weld dyalu b l-kdeb",
+   "ar": "كيتاهم الولد ديالو بالكدب",
+   "en": "He accuses his boy of lying."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayttahemch weldu",
+   "ar": "ما كيتاهمش ولدو",
+   "en": "He doesn't accuse his son."
+  },
+  {
+   "slot": 24,
+   "lat": "katttahem n-nas kul nhar",
+   "ar": "كتتاهم الناس كل نهار",
+   "en": "She accuses people every day."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katttahemch 7edd f d-dar",
+   "ar": "ما كتتاهمش حد فالدار",
+   "en": "She doesn't accuse anyone at home."
+  },
+  {
+   "slot": 26,
+   "lat": "kanttahmu l-khddam bezzaf",
+   "ar": "كنتاهمو الخدام بزاف",
+   "en": "We accuse the worker a lot."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanttahmuch 7edd b l-kdeb",
+   "ar": "ما كنتاهموش حد بالكدب",
+   "en": "We don't accuse anyone of lying."
+  },
+  {
+   "slot": 28,
+   "lat": "katttahmu l-weld dyalkum kul nhar",
+   "ar": "كتتاهمو الولد ديالكم كل نهار",
+   "en": "You (pl.) accuse your boy every day."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katttahmuch l-bolis f had l-qadiya",
+   "ar": "ما كتتاهموش البوليس فهاد القضية",
+   "en": "You (pl.) don't accuse the police in this case."
+  },
+  {
+   "slot": 30,
+   "lat": "kayttahmu l-khddama b s-serqa",
+   "ar": "كيتاهمو الخدامة بالسرقة",
+   "en": "They accuse the maid of theft."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayttahmuch n-nas",
+   "ar": "ما كيتاهموش الناس",
+   "en": "They don't accuse people."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nttahem khuya ghedda",
+   "ar": "غادي نتاهم خويا غدا",
+   "en": "I'm going to accuse my brother tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nttahem 7edd",
+   "ar": "ما غاديش نتاهم حد",
+   "en": "I'm not going to accuse anyone."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tttahem l-khddam dyalk f l-qadiya",
+   "ar": "غادي تتاهم الخدام ديالك فالقضية",
+   "en": "You (m.) are going to accuse your worker in the case."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tttahem weldek",
+   "ar": "ما غاديش تتاهم ولدك",
+   "en": "You (m.) are not going to accuse your son."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tttahmi 3emmek b s-serqa",
+   "ar": "غادي تتاهمي عمك بالسرقة",
+   "en": "You (f.) are going to accuse your uncle of theft."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tttahmi khtek",
+   "ar": "ما غاديش تتاهمي ختك",
+   "en": "You (f.) are not going to accuse your sister."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yttahem weldu b l-kdeb",
+   "ar": "غادي يتاهم ولدو بالكدب",
+   "en": "He is going to accuse his son of lying."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yttahem 7edd f l-khdma",
+   "ar": "ما غاديش يتاهم حد فالخدمة",
+   "en": "He is not going to accuse anyone at work."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tttahem khuha ghedda",
+   "ar": "غادي تتاهم خوها غدا",
+   "en": "She is going to accuse her brother tomorrow."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tttahem n-nas",
+   "ar": "ما غاديش تتاهم الناس",
+   "en": "She is not going to accuse people."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nttahmu l-bolis ghedda",
+   "ar": "غادي نتاهمو البوليس غدا",
+   "en": "We are going to accuse the police tomorrow."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nttahmu khuna",
+   "ar": "ما غاديش نتاهمو خونا",
+   "en": "We are not going to accuse our brother."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tttahmu bentkum f l-qadiya",
+   "ar": "غادي تتاهمو بنتكم فالقضية",
+   "en": "You (pl.) are going to accuse your daughter in the case."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tttahmu l-khddama",
+   "ar": "ما غاديش تتاهمو الخدامة",
+   "en": "You (pl.) are not going to accuse the maid."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yttahmu l-weld b l-kdeb",
+   "ar": "غادي يتاهمو الولد بالكدب",
+   "en": "They are going to accuse the boy of lying."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yttahmu l-bolis",
+   "ar": "ما غاديش يتاهمو البوليس",
+   "en": "They are not going to accuse the police."
+  }
+ ],
+ "t3uwed": [
+  {
+   "slot": 0,
+   "lat": "t3uwedt 3la l-bard",
+   "ar": "تعودت على البرد",
+   "en": "I got used to the cold."
+  },
+  {
+   "slot": 1,
+   "lat": "ma t3uwedtch 3la l-mghrib",
+   "ar": "ما تعودتش على المغرب",
+   "en": "I didn't get used to Morocco."
+  },
+  {
+   "slot": 2,
+   "lat": "wach t3uwedti 3la l-khdma",
+   "ar": "واش تعودتي على الخدمة",
+   "en": "Did you (m.) get used to the work?"
+  },
+  {
+   "slot": 3,
+   "lat": "ma t3uwedtich 3la l-mdina",
+   "ar": "ما تعودتيش على المدينة",
+   "en": "You (m.) didn't get used to the city."
+  },
+  {
+   "slot": 4,
+   "lat": "nti t3uwedti 3la d-dar l-jdida",
+   "ar": "نتي تعودتي على الدار الجديدة",
+   "en": "You (f.) got used to the new house."
+  },
+  {
+   "slot": 5,
+   "lat": "ma t3uwedtich 3la l-qism",
+   "ar": "ما تعودتيش على القسم",
+   "en": "You (f.) didn't get used to the class."
+  },
+  {
+   "slot": 6,
+   "lat": "khuya t3uwed 3la l-mdrasa",
+   "ar": "خويا تعود على المدرسة",
+   "en": "My brother got used to school."
+  },
+  {
+   "slot": 7,
+   "lat": "ma t3uwedch 3la t-tran",
+   "ar": "ما تعودش على الطران",
+   "en": "He didn't get used to the train."
+  },
+  {
+   "slot": 8,
+   "lat": "khti t3uwdat 3la l-mdina",
+   "ar": "ختي تعودات على المدينة",
+   "en": "My sister got used to the city."
+  },
+  {
+   "slot": 9,
+   "lat": "ma t3uwdatch 3la l-khdma",
+   "ar": "ما تعوداتش على الخدمة",
+   "en": "She didn't get used to the work."
+  },
+  {
+   "slot": 10,
+   "lat": "t3uwedna 3la had l-mdina",
+   "ar": "تعودنا على هاد المدينة",
+   "en": "We got used to this city."
+  },
+  {
+   "slot": 11,
+   "lat": "ma t3uwednach 3la l-kar",
+   "ar": "ما تعودناش على الكار",
+   "en": "We didn't get used to the bus."
+  },
+  {
+   "slot": 12,
+   "lat": "t3uwedtu 3la l-qism l-jdid",
+   "ar": "تعودتو على القسم الجديد",
+   "en": "You (pl.) got used to the new class."
+  },
+  {
+   "slot": 13,
+   "lat": "ma t3uwedtuch 3la l-bard",
+   "ar": "ما تعودتوش على البرد",
+   "en": "You (pl.) didn't get used to the cold."
+  },
+  {
+   "slot": 14,
+   "lat": "t3uwdu 3la ma7al jdid",
+   "ar": "تعودو على محل جديد",
+   "en": "They got used to a new place."
+  },
+  {
+   "slot": 15,
+   "lat": "ma t3uwduch 3la l-ma7al l-jdid",
+   "ar": "ما تعودوش على المحل الجديد",
+   "en": "They didn't get used to the new place."
+  },
+  {
+   "slot": 16,
+   "lat": "kant3uwed 3la l-khdma b chwiya",
+   "ar": "كنتعود على الخدمة بشوية",
+   "en": "I'm getting used to the work little by little."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kant3uwedch 3la hadchi",
+   "ar": "ما كنتعودش على هادشي",
+   "en": "I'm not getting used to this."
+  },
+  {
+   "slot": 18,
+   "lat": "katt3uwed 3la l-qism daba",
+   "ar": "كتتعود على القسم دابا",
+   "en": "You (m.) are getting used to the class now."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katt3uwedch 3la l-bard",
+   "ar": "ما كتتعودش على البرد",
+   "en": "You (m.) don't get used to the cold."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katt3uwdi 3la l-mghrib",
+   "ar": "نتي كتتعودي على المغرب",
+   "en": "You (f.) are getting used to Morocco."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katt3uwdich 3la l-kar",
+   "ar": "ما كتتعوديش على الكار",
+   "en": "You (f.) don't get used to the bus."
+  },
+  {
+   "slot": 22,
+   "lat": "khuya kayt3uwed 3la l-khdma",
+   "ar": "خويا كيتعود على الخدمة",
+   "en": "My brother is getting used to the work."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayt3uwedch 3la had l-ma7al",
+   "ar": "ما كيتعودش على هاد المحل",
+   "en": "He isn't getting used to this place."
+  },
+  {
+   "slot": 24,
+   "lat": "khti katt3uwed 3la l-mdrasa",
+   "ar": "ختي كتتعود على المدرسة",
+   "en": "My sister is getting used to school."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katt3uwedch 3la l-qism",
+   "ar": "ما كتتعودش على القسم",
+   "en": "She isn't getting used to the class."
+  },
+  {
+   "slot": 26,
+   "lat": "kant3uwdu 3la d-dar l-jdida",
+   "ar": "كنتعودو على الدار الجديدة",
+   "en": "We are getting used to the new house."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kant3uwduch 3la l-bard",
+   "ar": "ما كنتعودوش على البرد",
+   "en": "We don't get used to the cold."
+  },
+  {
+   "slot": 28,
+   "lat": "katt3uwdu 3la l-mghrib b chwiya",
+   "ar": "كتتعودو على المغرب بشوية",
+   "en": "You (pl.) are getting used to Morocco little by little."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katt3uwduch 3la l-khdma",
+   "ar": "ما كتتعودوش على الخدمة",
+   "en": "You (pl.) don't get used to the work."
+  },
+  {
+   "slot": 30,
+   "lat": "kayt3uwdu 3la l-mdina",
+   "ar": "كيتعودو على المدينة",
+   "en": "They are getting used to the city."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayt3uwduch 3la l-kar",
+   "ar": "ما كيتعودوش على الكار",
+   "en": "They don't get used to the bus."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nt3uwed 3la l-khdma l-jdida",
+   "ar": "غادي نتعود على الخدمة الجديدة",
+   "en": "I'm going to get used to the new job."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nt3uwed 3la l-bard",
+   "ar": "ما غاديش نتعود على البرد",
+   "en": "I'm not going to get used to the cold."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tt3uwed 3la l-mghrib",
+   "ar": "غادي تتعود على المغرب",
+   "en": "You (m.) are going to get used to Morocco."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tt3uwed 3la hadchi",
+   "ar": "ما غاديش تتعود على هادشي",
+   "en": "You (m.) are not going to get used to this."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tt3uwdi 3la l-mdrasa",
+   "ar": "غادي تتعودي على المدرسة",
+   "en": "You (f.) are going to get used to school."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tt3uwdi 3la t-tran",
+   "ar": "ما غاديش تتعودي على الطران",
+   "en": "You (f.) are not going to get used to the train."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yt3uwed 3la l-ma7al l-jdid",
+   "ar": "غادي يتعود على المحل الجديد",
+   "en": "He is going to get used to the new place."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yt3uwed 3la l-khdma",
+   "ar": "ما غاديش يتعود على الخدمة",
+   "en": "He is not going to get used to the work."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tt3uwed 3la l-bard b3d chher",
+   "ar": "غادي تتعود على البرد بعد شهر",
+   "en": "She is going to get used to the cold after a month."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tt3uwed 3la l-mdina",
+   "ar": "ما غاديش تتعود على المدينة",
+   "en": "She is not going to get used to the city."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nt3uwdu 3la l-bard b chwiya",
+   "ar": "غادي نتعودو على البرد بشوية",
+   "en": "We are going to get used to the cold little by little."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nt3uwdu 3la had l-qism",
+   "ar": "ما غاديش نتعودو على هاد القسم",
+   "en": "We are not going to get used to this class."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tt3uwdu 3la fransa",
+   "ar": "غادي تتعودو على فرنسا",
+   "en": "You (pl.) are going to get used to France."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tt3uwdu 3la had d-dar",
+   "ar": "ما غاديش تتعودو على هاد الدار",
+   "en": "You (pl.) are not going to get used to this house."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yt3uwdu 3la l-mdrasa",
+   "ar": "غادي يتعودو على المدرسة",
+   "en": "They are going to get used to school."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yt3uwdu 3la t-tran",
+   "ar": "ما غاديش يتعودو على الطران",
+   "en": "They are not going to get used to the train."
+  }
+ ],
+ "wellef": [
+  {
+   "slot": 0,
+   "lat": "welleft l-mdina b3d chher",
+   "ar": "ولفت المدينة بعد شهر",
+   "en": "I got used to the city after a month."
+  },
+  {
+   "slot": 1,
+   "lat": "ma welleftch l-bard",
+   "ar": "ما ولفتش البرد",
+   "en": "I didn't get used to the cold."
+  },
+  {
+   "slot": 2,
+   "lat": "wach wellefti l-khdma",
+   "ar": "واش ولفتي الخدمة",
+   "en": "Did you (m.) get used to the work?"
+  },
+  {
+   "slot": 3,
+   "lat": "ma welleftich l-mghrib",
+   "ar": "ما ولفتيش المغرب",
+   "en": "You (m.) didn't get used to Morocco."
+  },
+  {
+   "slot": 4,
+   "lat": "nti wellefti d-dar l-jdida",
+   "ar": "نتي ولفتي الدار الجديدة",
+   "en": "You (f.) got used to the new house."
+  },
+  {
+   "slot": 5,
+   "lat": "ma welleftich l-qism",
+   "ar": "ما ولفتيش القسم",
+   "en": "You (f.) didn't get used to the class."
+  },
+  {
+   "slot": 6,
+   "lat": "khuya wellef l-mdrasa",
+   "ar": "خويا ولف المدرسة",
+   "en": "My brother got used to school."
+  },
+  {
+   "slot": 7,
+   "lat": "weldi ma wellefch t-tran",
+   "ar": "ولدي ما ولفش الطران",
+   "en": "My son didn't get used to the train."
+  },
+  {
+   "slot": 8,
+   "lat": "khti wellfat l-ma7al l-jdid",
+   "ar": "ختي ولفات المحل الجديد",
+   "en": "My sister got used to the new place."
+  },
+  {
+   "slot": 9,
+   "lat": "ma wellfatch l-khdma",
+   "ar": "ما ولفاتش الخدمة",
+   "en": "She didn't get used to the work."
+  },
+  {
+   "slot": 10,
+   "lat": "wellefna l-bard b chwiya",
+   "ar": "ولفنا البرد بشوية",
+   "en": "We got used to the cold little by little."
+  },
+  {
+   "slot": 11,
+   "lat": "ma wellefnach l-kar",
+   "ar": "ما ولفناش الكار",
+   "en": "We didn't get used to the bus."
+  },
+  {
+   "slot": 12,
+   "lat": "welleftu l-qism l-jdid",
+   "ar": "ولفتو القسم الجديد",
+   "en": "You (pl.) got used to the new class."
+  },
+  {
+   "slot": 13,
+   "lat": "ma welleftuch had d-dar",
+   "ar": "ما ولفتوش هاد الدار",
+   "en": "You (pl.) didn't get used to this house."
+  },
+  {
+   "slot": 14,
+   "lat": "huma wellfu l-mdina bkri",
+   "ar": "هوما ولفو المدينة بكري",
+   "en": "They got used to the city early."
+  },
+  {
+   "slot": 15,
+   "lat": "ma wellfuch l-mdrasa",
+   "ar": "ما ولفوش المدرسة",
+   "en": "They didn't get used to school."
+  },
+  {
+   "slot": 16,
+   "lat": "kanwellef l-khdma b chwiya",
+   "ar": "كنولف الخدمة بشوية",
+   "en": "I'm getting used to the work little by little."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanwellefch hadchi",
+   "ar": "ما كنولفش هادشي",
+   "en": "I'm not getting used to this."
+  },
+  {
+   "slot": 18,
+   "lat": "katwellef l-mdina daba",
+   "ar": "كتولف المدينة دابا",
+   "en": "You (m.) are getting used to the city now."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katwellefch l-bard",
+   "ar": "ما كتولفش البرد",
+   "en": "You (m.) don't get used to the cold."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katwellfi l-qism l-jdid",
+   "ar": "نتي كتولفي القسم الجديد",
+   "en": "You (f.) are getting used to the new class."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katwellfich t-tran",
+   "ar": "ما كتولفيش الطران",
+   "en": "You (f.) don't get used to the train."
+  },
+  {
+   "slot": 22,
+   "lat": "weldi kaywellef d-dar l-jdida",
+   "ar": "ولدي كيولف الدار الجديدة",
+   "en": "My son is getting used to the new house."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaywellefch l-ma7al",
+   "ar": "ما كيولفش المحل",
+   "en": "He isn't getting used to the place."
+  },
+  {
+   "slot": 24,
+   "lat": "khti katwellef l-mdina",
+   "ar": "ختي كتولف المدينة",
+   "en": "My sister is getting used to the city."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katwellefch l-khdma",
+   "ar": "ما كتولفش الخدمة",
+   "en": "She isn't getting used to the work."
+  },
+  {
+   "slot": 26,
+   "lat": "kanwellfu l-mghrib kul nhar",
+   "ar": "كنولفو المغرب كل نهار",
+   "en": "We get used to Morocco more every day."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanwellfuch had l-qism",
+   "ar": "ما كنولفوش هاد القسم",
+   "en": "We aren't getting used to this class."
+  },
+  {
+   "slot": 28,
+   "lat": "katwellfu l-mdrasa daba",
+   "ar": "كتولفو المدرسة دابا",
+   "en": "You (pl.) are getting used to school now."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katwellfuch l-mdina",
+   "ar": "ما كتولفوش المدينة",
+   "en": "You (pl.) don't get used to the city."
+  },
+  {
+   "slot": 30,
+   "lat": "kaywellfu l-mghrib b chwiya",
+   "ar": "كيولفو المغرب بشوية",
+   "en": "They are getting used to Morocco little by little."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaywellfuch hadchi",
+   "ar": "ما كيولفوش هادشي",
+   "en": "They don't get used to this."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nwellef l-khdma l-jdida",
+   "ar": "غادي نولف الخدمة الجديدة",
+   "en": "I'm going to get used to the new job."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nwellef l-bard",
+   "ar": "ما غاديش نولف البرد",
+   "en": "I'm not going to get used to the cold."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi twellef l-mdina b3d chher",
+   "ar": "غادي تولف المدينة بعد شهر",
+   "en": "You (m.) are going to get used to the city after a month."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich twellef hadchi",
+   "ar": "ما غاديش تولف هادشي",
+   "en": "You (m.) are not going to get used to this."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi twellfi l-mghrib",
+   "ar": "غادي تولفي المغرب",
+   "en": "You (f.) are going to get used to Morocco."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich twellfi l-qism",
+   "ar": "ما غاديش تولفي القسم",
+   "en": "You (f.) are not going to get used to the class."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ywellef l-mdrasa",
+   "ar": "غادي يولف المدرسة",
+   "en": "He is going to get used to school."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ywellef t-tran",
+   "ar": "ما غاديش يولف الطران",
+   "en": "He is not going to get used to the train."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi twellef l-ma7al l-jdid",
+   "ar": "غادي تولف المحل الجديد",
+   "en": "She is going to get used to the new place."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich twellef l-khdma",
+   "ar": "ما غاديش تولف الخدمة",
+   "en": "She is not going to get used to the work."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nwellfu had d-dar",
+   "ar": "غادي نولفو هاد الدار",
+   "en": "We are going to get used to this house."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nwellfu l-mghrib",
+   "ar": "ما غاديش نولفو المغرب",
+   "en": "We are not going to get used to Morocco."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi twellfu l-kar b chwiya",
+   "ar": "غادي تولفو الكار بشوية",
+   "en": "You (pl.) are going to get used to the bus little by little."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich twellfu l-mdrasa",
+   "ar": "ما غاديش تولفو المدرسة",
+   "en": "You (pl.) are not going to get used to school."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ywellfu l-khdma",
+   "ar": "غادي يولفو الخدمة",
+   "en": "They are going to get used to the work."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ywellfu l-mdina",
+   "ar": "ما غاديش يولفو المدينة",
+   "en": "They are not going to get used to the city."
+  }
+ ],
+ "wje3": [
+  {
+   "slot": 0,
+   "lat": "wje3t bezzaf bare7",
+   "ar": "وجعت بزاف البارح",
+   "en": "I was in a lot of pain yesterday."
+  },
+  {
+   "slot": 1,
+   "lat": "ma wje3tch f d-dar",
+   "ar": "ما وجعتش فالدار",
+   "en": "I wasn't in pain at home."
+  },
+  {
+   "slot": 2,
+   "lat": "wje3ti mlli kenti f l-mdrasa",
+   "ar": "وجعتي ملي كنتي فالمدرسة",
+   "en": "You (m.) were in pain when you were at school."
+  },
+  {
+   "slot": 3,
+   "lat": "ma wje3tich f l-khdma",
+   "ar": "ما وجعتيش فالخدمة",
+   "en": "You (m.) weren't in pain at work."
+  },
+  {
+   "slot": 4,
+   "lat": "wje3ti bezzaf f l-lil",
+   "ar": "وجعتي بزاف فالليل",
+   "en": "You (f.) were in a lot of pain at night."
+  },
+  {
+   "slot": 5,
+   "lat": "ma wje3tich 7tta chwiya",
+   "ar": "ما وجعتيش حتى شوية",
+   "en": "You (f.) weren't in pain even a little."
+  },
+  {
+   "slot": 6,
+   "lat": "wje3 rasu bare7",
+   "ar": "وجع راسو البارح",
+   "en": "His head ached yesterday."
+  },
+  {
+   "slot": 7,
+   "lat": "ma wje3ch rasu l-yum",
+   "ar": "ما وجعش راسو اليوم",
+   "en": "His head didn't ache today."
+  },
+  {
+   "slot": 8,
+   "lat": "wej3at rjlha f s-sba7",
+   "ar": "وجعات رجلها فالصباح",
+   "en": "Her leg ached in the morning."
+  },
+  {
+   "slot": 9,
+   "lat": "ma wej3atch rasha bare7",
+   "ar": "ما وجعاتش راسها البارح",
+   "en": "Her head didn't ache yesterday."
+  },
+  {
+   "slot": 10,
+   "lat": "wje3na bezzaf mn l-bard",
+   "ar": "وجعنا بزاف من البرد",
+   "en": "We were in a lot of pain from the cold."
+  },
+  {
+   "slot": 11,
+   "lat": "ma wje3nach f s-sfer",
+   "ar": "ما وجعناش فالسفر",
+   "en": "We weren't in pain on the trip."
+  },
+  {
+   "slot": 12,
+   "lat": "wje3tu b3d l-match",
+   "ar": "وجعتو بعد الماتش",
+   "en": "You (pl.) were in pain after the match."
+  },
+  {
+   "slot": 13,
+   "lat": "ma wje3tuch hnaya",
+   "ar": "ما وجعتوش هنا",
+   "en": "You (pl.) weren't in pain here."
+  },
+  {
+   "slot": 14,
+   "lat": "wej3u mn l-khdma",
+   "ar": "وجعو من الخدمة",
+   "en": "They were sore from work."
+  },
+  {
+   "slot": 15,
+   "lat": "ma wej3uch bezzaf",
+   "ar": "ما وجعوش بزاف",
+   "en": "They weren't in much pain."
+  },
+  {
+   "slot": 16,
+   "lat": "kanwje3 kul nhar",
+   "ar": "كنوجع كل نهار",
+   "en": "I am in pain every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanwje3ch f s-sba7",
+   "ar": "ما كنوجعش فالصباح",
+   "en": "I'm not in pain in the morning."
+  },
+  {
+   "slot": 18,
+   "lat": "katwje3 mlli kayji l-bard",
+   "ar": "كتوجع ملي كيجي البرد",
+   "en": "You (m.) ache when the cold comes."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katwje3ch bezzaf",
+   "ar": "ما كتوجعش بزاف",
+   "en": "You (m.) don't ache much."
+  },
+  {
+   "slot": 20,
+   "lat": "katwej3i mn l-khdma",
+   "ar": "كتوجعي من الخدمة",
+   "en": "You (f.) are in pain from work."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katwej3ich f l-lil",
+   "ar": "ما كتوجعيش فالليل",
+   "en": "You (f.) don't ache at night."
+  },
+  {
+   "slot": 22,
+   "lat": "kaywje3 rasu mlli kayqra bezzaf",
+   "ar": "كيوجع راسو ملي كيقرا بزاف",
+   "en": "His head aches when he reads a lot."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaywje3ch rjlu mlli kaymchi",
+   "ar": "ما كيوجعش رجلو ملي كيمشي",
+   "en": "His leg doesn't ache when he walks."
+  },
+  {
+   "slot": 24,
+   "lat": "katwje3 yedha mlli katketb bezzaf",
+   "ar": "كتوجع يدها ملي كتكتب بزاف",
+   "en": "Her hand aches when she writes a lot."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katwje3ch rasha f s-sif",
+   "ar": "ما كتوجعش راسها فالصيف",
+   "en": "Her head doesn't ache in the summer."
+  },
+  {
+   "slot": 26,
+   "lat": "kanwej3u mlli kandiru r-riyada",
+   "ar": "كنوجعو ملي كنديرو الرياضة",
+   "en": "We ache when we exercise."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanwej3uch f l-qism",
+   "ar": "ما كنوجعوش فالقسم",
+   "en": "We aren't in pain in class."
+  },
+  {
+   "slot": 28,
+   "lat": "katwej3u mlli katl3bu l-kura",
+   "ar": "كتوجعو ملي كتلعبو الكورة",
+   "en": "You (pl.) ache when you play football."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katwej3uch hna",
+   "ar": "ما كتوجعوش هنا",
+   "en": "You (pl.) don't hurt here."
+  },
+  {
+   "slot": 30,
+   "lat": "kaywej3u mlli kayjiw mn l-khdma",
+   "ar": "كيوجعو ملي كيجيو من الخدمة",
+   "en": "They ache when they come back from work."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaywej3uch kul nhar",
+   "ar": "ما كيوجعوش كل نهار",
+   "en": "They don't ache every day."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nwje3 ila klit bezzaf",
+   "ar": "غادي نوجع إلا كليت بزاف",
+   "en": "I'm going to be in pain if I eat a lot."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nwje3 ghedda",
+   "ar": "ما غاديش نوجع غدا",
+   "en": "I'm not going to be in pain tomorrow."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi twje3 ila khddemti bezzaf",
+   "ar": "غادي توجع إلا خدمتي بزاف",
+   "en": "You (m.) will be in pain if you work a lot."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich twje3 daba",
+   "ar": "ما غاديش توجع دابا",
+   "en": "You (m.) won't be in pain now."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi twej3i b3d chwiya",
+   "ar": "غادي توجعي بعد شوية",
+   "en": "You (f.) will be in pain in a little while."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich twej3i f l-3id",
+   "ar": "ما غاديش توجعي فالعيد",
+   "en": "You (f.) won't be in pain during the holiday."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ywje3 rasu ila bqa f ch-chems",
+   "ar": "غادي يوجع راسو إلا بقا فالشمس",
+   "en": "His head will ache if he stays in the sun."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ywje3 rjlu f l-jbel",
+   "ar": "ما غاديش يوجع رجلو فالجبل",
+   "en": "His leg won't ache on the mountain."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi twje3 yedha mn had l-khdma",
+   "ar": "غادي توجع يدها من هاد الخدمة",
+   "en": "Her hand will ache from this work."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich twje3 rasha b3d d-dwa",
+   "ar": "ما غاديش توجع راسها بعد الدوا",
+   "en": "Her head won't ache after the medicine."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nwej3u mn had s-sfer",
+   "ar": "غادي نوجعو من هاد السفر",
+   "en": "We will be in pain from this trip."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nwej3u hna f d-dar",
+   "ar": "ما غاديش نوجعو هنا فالدار",
+   "en": "We won't be in pain here at home."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi twej3u bezzaf ila bqitu f l-bard",
+   "ar": "غادي توجعو بزاف إلا بقيتو فالبرد",
+   "en": "You (pl.) will be in a lot of pain if you stay in the cold."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich twej3u mn l-match",
+   "ar": "ما غاديش توجعو من الماتش",
+   "en": "You (pl.) won't be in pain from the match."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ywej3u rjlihum b3d l-mchi",
+   "ar": "غادي يوجعو رجليهم بعد المشي",
+   "en": "Their legs will ache after the walk."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ywej3u had l-iyam",
+   "ar": "ما غاديش يوجعو هاد الأيام",
+   "en": "They won't be in pain these days."
+  }
+ ],
+ "derr": [
+  {
+   "slot": 0,
+   "lat": "derrit khuya f l-le3b",
+   "ar": "ضريت خويا فاللعب",
+   "en": "I hurt my brother while playing."
+  },
+  {
+   "slot": 1,
+   "lat": "ma derritch khti",
+   "ar": "ما ضريتش ختي",
+   "en": "I didn't hurt my sister."
+  },
+  {
+   "slot": 2,
+   "lat": "derriti 3emmi b had l-klma",
+   "ar": "ضريتي عمي بهاد الكلمة",
+   "en": "You (m.) hurt my uncle with this word."
+  },
+  {
+   "slot": 3,
+   "lat": "ma derritich weldek",
+   "ar": "ما ضريتيش ولدك",
+   "en": "You (m.) didn't hurt your son."
+  },
+  {
+   "slot": 4,
+   "lat": "derriti rasek f l-bab",
+   "ar": "ضريتي راسك فالباب",
+   "en": "You (f.) hurt your head on the door."
+  },
+  {
+   "slot": 5,
+   "lat": "ma derritich 7edd f l-qism",
+   "ar": "ما ضريتيش حد فالقسم",
+   "en": "You (f.) didn't hurt anyone in class."
+  },
+  {
+   "slot": 6,
+   "lat": "derr rasu mlli ta7",
+   "ar": "ضر راسو ملي طاح",
+   "en": "He hurt his head when he fell."
+  },
+  {
+   "slot": 7,
+   "lat": "ma derrch khuh",
+   "ar": "ما ضرش خوه",
+   "en": "He didn't hurt his brother."
+  },
+  {
+   "slot": 8,
+   "lat": "derrat rjlha f l-mdrasa",
+   "ar": "ضرات رجلها فالمدرسة",
+   "en": "She hurt her leg at school."
+  },
+  {
+   "slot": 9,
+   "lat": "ma derratch weldha",
+   "ar": "ما ضراتش ولدها",
+   "en": "She didn't hurt her son."
+  },
+  {
+   "slot": 10,
+   "lat": "derrina yeddina f l-khdma",
+   "ar": "ضرينا يدينا فالخدمة",
+   "en": "We hurt our hands at work."
+  },
+  {
+   "slot": 11,
+   "lat": "ma derrinach khuna",
+   "ar": "ما ضريناش خونا",
+   "en": "We didn't hurt our brother."
+  },
+  {
+   "slot": 12,
+   "lat": "derritu l-qett f z-zenqa",
+   "ar": "ضريتو القط فالزنقة",
+   "en": "You (pl.) hurt the cat in the street."
+  },
+  {
+   "slot": 13,
+   "lat": "ma derrituch wladkum",
+   "ar": "ما ضريتوش ولادكم",
+   "en": "You (pl.) didn't hurt your kids."
+  },
+  {
+   "slot": 14,
+   "lat": "derru rjlihum f l-kura",
+   "ar": "ضرو رجليهم فالكورة",
+   "en": "They hurt their legs playing football."
+  },
+  {
+   "slot": 15,
+   "lat": "ma derruch l-mrid",
+   "ar": "ما ضروش المريض",
+   "en": "They didn't hurt the patient."
+  },
+  {
+   "slot": 16,
+   "lat": "kanderr khuya mlli kanl3bu",
+   "ar": "كنضر خويا ملي كنلعبو",
+   "en": "I hurt my brother when we play."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanderrch l-7ywan",
+   "ar": "ما كنضرش الحيوان",
+   "en": "I don't hurt animals."
+  },
+  {
+   "slot": 18,
+   "lat": "katderr khuk mlli katl3eb m3ah",
+   "ar": "كتضر خوك ملي كتلعب معاه",
+   "en": "You (m.) hurt your brother when you play with him."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katderrch jarek",
+   "ar": "ما كتضرش جارك",
+   "en": "You (m.) don't hurt your neighbor."
+  },
+  {
+   "slot": 20,
+   "lat": "katderri n-nas b l-hdra",
+   "ar": "كتضري الناس بالهدرة",
+   "en": "You (f.) hurt people with words."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katderrich khtek",
+   "ar": "ما كتضريش ختك",
+   "en": "You (f.) don't hurt your sister."
+  },
+  {
+   "slot": 22,
+   "lat": "kayderr yeddu mlli kaykhddem",
+   "ar": "كيضر يدو ملي كيخدم",
+   "en": "He hurts his hand when he works."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayderrch kelbu",
+   "ar": "ما كيضرش كلبو",
+   "en": "He doesn't hurt his dog."
+  },
+  {
+   "slot": 24,
+   "lat": "katderr rjlha b had s-sebbat",
+   "ar": "كتضر رجلها بهاد السباط",
+   "en": "She hurts her foot with these shoes."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katderrch bnatha",
+   "ar": "ما كتضرش بناتها",
+   "en": "She doesn't hurt her daughters."
+  },
+  {
+   "slot": 26,
+   "lat": "kanderru rwa7na mlli kanl3bu l-kura",
+   "ar": "كنضرو رواحنا ملي كنلعبو الكورة",
+   "en": "We hurt ourselves when we play football."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanderruch l-jiran",
+   "ar": "ما كنضروش الجيران",
+   "en": "We don't hurt the neighbors."
+  },
+  {
+   "slot": 28,
+   "lat": "katderru rwa7kum f l-match",
+   "ar": "كتضرو رواحكم فالماتش",
+   "en": "You (pl.) hurt yourselves in the match."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katderruch s-sghar",
+   "ar": "ما كتضروش الصغار",
+   "en": "You (pl.) don't hurt the little ones."
+  },
+  {
+   "slot": 30,
+   "lat": "kayderru jirana",
+   "ar": "كيضرو جيرانا",
+   "en": "They hurt our neighbors."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayderruch l-kelb",
+   "ar": "ما كيضروش الكلب",
+   "en": "They don't hurt the dog."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nderr rjli f l-match ghedda",
+   "ar": "غادي نضر رجلي فالماتش غدا",
+   "en": "I'm going to hurt my leg in the match tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nderr khuya",
+   "ar": "ما غاديش نضر خويا",
+   "en": "I won't hurt my brother."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tderr yeddek b had l-kas",
+   "ar": "غادي تضر يدك بهاد الكاس",
+   "en": "You (m.) will hurt your hand with this glass."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tderr 7edd hnaya",
+   "ar": "ما غاديش تضر حد هنا",
+   "en": "You (m.) won't hurt anyone here."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tderri rjlek f s-suq",
+   "ar": "غادي تضري رجلك فالسوق",
+   "en": "You (f.) will hurt your leg in the market."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tderri l-mrida",
+   "ar": "ما غاديش تضري المريضة",
+   "en": "You (f.) won't hurt the sick woman."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yderr rasu ila ta7",
+   "ar": "غادي يضر راسو إلا طاح",
+   "en": "He will hurt his head if he falls."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yderr mratu",
+   "ar": "ما غاديش يضر مراتو",
+   "en": "He won't hurt his wife."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tderr yeddha b s-skina",
+   "ar": "غادي تضر يدها بالسكينة",
+   "en": "She will hurt her hand with the knife."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tderr khtha",
+   "ar": "ما غاديش تضر ختها",
+   "en": "She won't hurt her sister."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nderru rwa7na f l-jbel",
+   "ar": "غادي نضرو رواحنا فالجبل",
+   "en": "We will hurt ourselves on the mountain."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nderru s-sghir",
+   "ar": "ما غاديش نضرو الصغير",
+   "en": "We won't hurt the little one."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tderru jirankum b had l-hdra",
+   "ar": "غادي تضرو جيرانكم بهاد الهدرة",
+   "en": "You (pl.) will hurt your neighbors with this talk."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tderru l-kelb dyalna",
+   "ar": "ما غاديش تضرو الكلب ديالنا",
+   "en": "You (pl.) won't hurt our dog."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yderru l-weld dyalna",
+   "ar": "غادي يضرو الولد ديالنا",
+   "en": "They will hurt our boy."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yderru l-3bad",
+   "ar": "ما غاديش يضرو العباد",
+   "en": "They won't hurt people."
+  }
+ ],
+ "3taref": [
+  {
+   "slot": 0,
+   "lat": "3tareft b l-ghalat dyali",
+   "ar": "عتارفت بالغلط ديالي",
+   "en": "I admitted my mistake."
+  },
+  {
+   "slot": 1,
+   "lat": "ma 3tareftch b hadchi bare7",
+   "ar": "ما عتارفتش بهادشي البارح",
+   "en": "I didn't admit this yesterday."
+  },
+  {
+   "slot": 2,
+   "lat": "3tarefti b l-ghalat dyalk",
+   "ar": "عتارفتي بالغلط ديالك",
+   "en": "You (m.) admitted your mistake."
+  },
+  {
+   "slot": 3,
+   "lat": "ma 3tareftich b kulchi",
+   "ar": "ما عتارفتيش بكلشي",
+   "en": "You (m.) didn't admit everything."
+  },
+  {
+   "slot": 4,
+   "lat": "3tarefti b kulchi 3nd l-bolis",
+   "ar": "عتارفتي بكلشي عند البوليس",
+   "en": "You (f.) admitted everything to the police."
+  },
+  {
+   "slot": 5,
+   "lat": "ma 3tareftich b l-khta dyalk",
+   "ar": "ما عتارفتيش بالخطأ ديالك",
+   "en": "You (f.) didn't admit your mistake."
+  },
+  {
+   "slot": 6,
+   "lat": "3taref b kulchi f l-akhir",
+   "ar": "عتارف بكلشي فالأخير",
+   "en": "He admitted everything in the end."
+  },
+  {
+   "slot": 7,
+   "lat": "ma 3tarefch b d-denb dyalu",
+   "ar": "ما عتارفش بالذنب ديالو",
+   "en": "He didn't admit his guilt."
+  },
+  {
+   "slot": 8,
+   "lat": "3tarfat b kulchi l mama dyalha",
+   "ar": "عتارفات بكلشي لماما ديالها",
+   "en": "She admitted everything to her mom."
+  },
+  {
+   "slot": 9,
+   "lat": "ma 3tarfatch b l-ghalat bare7",
+   "ar": "ما عتارفاتش بالغلط البارح",
+   "en": "She didn't admit the mistake yesterday."
+  },
+  {
+   "slot": 10,
+   "lat": "3tarefna b kulchi b3d chwiya",
+   "ar": "عتارفنا بكلشي بعد شوية",
+   "en": "We admitted everything after a while."
+  },
+  {
+   "slot": 11,
+   "lat": "ma 3tarefnach b l-khta dyalna",
+   "ar": "ما عتارفناش بالخطأ ديالنا",
+   "en": "We didn't admit our mistake."
+  },
+  {
+   "slot": 12,
+   "lat": "3tareftu b l-ghalat f s-sba7",
+   "ar": "عتارفتو بالغلط فالصباح",
+   "en": "You (pl.) admitted the mistake in the morning."
+  },
+  {
+   "slot": 13,
+   "lat": "ma 3tareftuch b l-ghalat 3nd l-mdir",
+   "ar": "ما عتارفتوش بالغلط عند المدير",
+   "en": "You (pl.) didn't admit the mistake to the manager."
+  },
+  {
+   "slot": 14,
+   "lat": "3tarfu b l-ghalat dyalhum",
+   "ar": "عتارفو بالغلط ديالهم",
+   "en": "They admitted their mistake."
+  },
+  {
+   "slot": 15,
+   "lat": "ma 3tarfuch b hadchi l-yum",
+   "ar": "ما عتارفوش بهادشي اليوم",
+   "en": "They didn't admit this today."
+  },
+  {
+   "slot": 16,
+   "lat": "kan3taref b l-ghalat dyali kul mra",
+   "ar": "كنعتارف بالغلط ديالي كل مرة",
+   "en": "I admit my mistake every time."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kan3tarefch b l-ghalat dyali f l-khdma",
+   "ar": "ما كنعتارفش بالغلط ديالي فالخدمة",
+   "en": "I don't admit my mistake at work."
+  },
+  {
+   "slot": 18,
+   "lat": "kat3taref b l-khta dyalk dima",
+   "ar": "كتعتارف بالخطأ ديالك ديما",
+   "en": "You (m.) always admit your mistake."
+  },
+  {
+   "slot": 19,
+   "lat": "ma kat3tarefch b l-khta 3nd khuk",
+   "ar": "ما كتعتارفش بالخطأ عند خوك",
+   "en": "You (m.) don't admit the mistake to your brother."
+  },
+  {
+   "slot": 20,
+   "lat": "kat3tarfi b l-ghalat 3nd mamak",
+   "ar": "كتعتارفي بالغلط عند ماماك",
+   "en": "You (f.) admit the mistake to your mom."
+  },
+  {
+   "slot": 21,
+   "lat": "ma kat3tarfich b l-khta dyalk",
+   "ar": "ما كتعتارفيش بالخطأ ديالك",
+   "en": "You (f.) don't admit your mistake."
+  },
+  {
+   "slot": 22,
+   "lat": "kay3taref b l-ghalat dyalu 3nd bba",
+   "ar": "كيعتارف بالغلط ديالو عند بابا",
+   "en": "He admits his mistake to his dad."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kay3tarefch b l-ghalat dyalu f l-qism",
+   "ar": "ما كيعتارفش بالغلط ديالو فالقسم",
+   "en": "He doesn't admit his mistake in class."
+  },
+  {
+   "slot": 24,
+   "lat": "kat3taref b l-khta dyalha 3nd khtha",
+   "ar": "كتعتارف بالخطأ ديالها عند ختها",
+   "en": "She admits her mistake to her sister."
+  },
+  {
+   "slot": 25,
+   "lat": "ma kat3tarefch b l-ghalat dyalha",
+   "ar": "ما كتعتارفش بالغلط ديالها",
+   "en": "She doesn't admit her mistake."
+  },
+  {
+   "slot": 26,
+   "lat": "kan3tarfu b l-khta dyalna 3nd l-mdir",
+   "ar": "كنعتارفو بالخطأ ديالنا عند المدير",
+   "en": "We admit our mistake to the manager."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kan3tarfuch b kulchi",
+   "ar": "ما كنعتارفوش بكلشي",
+   "en": "We don't admit everything."
+  },
+  {
+   "slot": 28,
+   "lat": "kat3tarfu b l-ghalat dyalkum 3nd l-bolis",
+   "ar": "كتعتارفو بالغلط ديالكم عند البوليس",
+   "en": "You (pl.) admit your mistake to the police."
+  },
+  {
+   "slot": 29,
+   "lat": "ma kat3tarfuch b l-khta dyalkum",
+   "ar": "ما كتعتارفوش بالخطأ ديالكم",
+   "en": "You (pl.) don't admit your mistake."
+  },
+  {
+   "slot": 30,
+   "lat": "kay3tarfu b l-khta dyalhum dima",
+   "ar": "كيعتارفو بالخطأ ديالهم ديما",
+   "en": "They always admit their mistake."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kay3tarfuch b l-ghalat dyalhum 3nd l-bolis",
+   "ar": "ما كيعتارفوش بالغلط ديالهم عند البوليس",
+   "en": "They don't admit their mistake to the police."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi n3taref b kulchi ghedda",
+   "ar": "غادي نعتارف بكلشي غدا",
+   "en": "I'm going to admit everything tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich n3taref b l-khta dyali",
+   "ar": "ما غاديش نعتارف بالخطأ ديالي",
+   "en": "I won't admit my mistake."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi t3taref b l-ghalat dyalk l l-mdir",
+   "ar": "غادي تعتارف بالغلط ديالك للمدير",
+   "en": "You (m.) will admit your mistake to the manager."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich t3taref b hadchi",
+   "ar": "ما غاديش تعتارف بهادشي",
+   "en": "You (m.) won't admit this."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi t3tarfi b kulchi daba",
+   "ar": "غادي تعتارفي بكلشي دابا",
+   "en": "You (f.) are going to admit everything now."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich t3tarfi b l-ghalat dyalk",
+   "ar": "ما غاديش تعتارفي بالغلط ديالك",
+   "en": "You (f.) won't admit your mistake."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi y3taref b kulchi l bba dyalu",
+   "ar": "غادي يعتارف بكلشي لبابا ديالو",
+   "en": "He will admit everything to his dad."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich y3taref b l-ghalat dyalu",
+   "ar": "ما غاديش يعتارف بالغلط ديالو",
+   "en": "He won't admit his mistake."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi t3taref b l-khta dyalha l mama dyalha",
+   "ar": "غادي تعتارف بالخطأ ديالها لماما ديالها",
+   "en": "She will admit her mistake to her mom."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich t3taref b hadchi l-yum",
+   "ar": "ما غاديش تعتارف بهادشي اليوم",
+   "en": "She won't admit this today."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi n3tarfu b l-ghalat dyalna f l-qism",
+   "ar": "غادي نعتارفو بالغلط ديالنا فالقسم",
+   "en": "We will admit our mistake in class."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich n3tarfu b kulchi",
+   "ar": "ما غاديش نعتارفو بكلشي",
+   "en": "We won't admit everything."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi t3tarfu b l-khta dyalkum ghedda",
+   "ar": "غادي تعتارفو بالخطأ ديالكم غدا",
+   "en": "You (pl.) will admit your mistake tomorrow."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich t3tarfu b l-ghalat dyalkum",
+   "ar": "ما غاديش تعتارفو بالغلط ديالكم",
+   "en": "You (pl.) won't admit your mistake."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi y3tarfu b kulchi l l-bolis",
+   "ar": "غادي يعتارفو بكلشي للبوليس",
+   "en": "They will admit everything to the police."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich y3tarfu b l-khta dyalhum",
+   "ar": "ما غاديش يعتارفو بالخطأ ديالهم",
+   "en": "They won't admit their mistake."
+  }
+ ],
+ "t3erref": [
+  {
+   "slot": 0,
+   "lat": "t3erreft m3a weld jari f l-mdrasa",
+   "ar": "تعرفت مع ولد جاري فالمدرسة",
+   "en": "I got to know my neighbor's son at school."
+  },
+  {
+   "slot": 1,
+   "lat": "ma t3erreftch m3a l-jiran l-jdad",
+   "ar": "ما تعرفتش مع الجيران الجداد",
+   "en": "I didn't get to know the new neighbors."
+  },
+  {
+   "slot": 2,
+   "lat": "t3errefti m3a mra jdida f l-khdma",
+   "ar": "تعرفتي مع مرا جديدة فالخدمة",
+   "en": "You (m.) got to know a new woman at work."
+  },
+  {
+   "slot": 3,
+   "lat": "ma t3erreftich m3a l-mdir",
+   "ar": "ما تعرفتيش مع المدير",
+   "en": "You (m.) didn't get to know the manager."
+  },
+  {
+   "slot": 4,
+   "lat": "t3errefti m3a wa7ed mzyan hnaya",
+   "ar": "تعرفتي مع واحد مزيان هنا",
+   "en": "You (f.) got to know a nice guy here."
+  },
+  {
+   "slot": 5,
+   "lat": "ma t3erreftich m3a 7edd f l-qism",
+   "ar": "ما تعرفتيش مع حد فالقسم",
+   "en": "You (f.) didn't get to know anyone in class."
+  },
+  {
+   "slot": 6,
+   "lat": "t3erref m3a mratu f s-sfer",
+   "ar": "تعرف مع مراتو فالسفر",
+   "en": "He got to know his wife on a trip."
+  },
+  {
+   "slot": 7,
+   "lat": "ma t3errefch m3a jirano",
+   "ar": "ما تعرفش مع جيرانو",
+   "en": "He didn't get to know his neighbors."
+  },
+  {
+   "slot": 8,
+   "lat": "t3errfat m3a rajlha f 3ers khtha",
+   "ar": "تعرفات مع راجلها فعرس ختها",
+   "en": "She got to know her husband at her sister's wedding."
+  },
+  {
+   "slot": 9,
+   "lat": "ma t3errfatch m3a jarha",
+   "ar": "ما تعرفاتش مع جارها",
+   "en": "She didn't get to know her neighbor."
+  },
+  {
+   "slot": 10,
+   "lat": "t3errefna m3a b3d f l-qehwa",
+   "ar": "تعرفنا مع بعض فالقهوة",
+   "en": "We got to know each other at the cafe."
+  },
+  {
+   "slot": 11,
+   "lat": "ma t3errefnach m3a l-mdir jdid",
+   "ar": "ما تعرفناش مع المدير جديد",
+   "en": "We didn't get to know the new manager."
+  },
+  {
+   "slot": 12,
+   "lat": "t3erreftu m3a bnat l-qism",
+   "ar": "تعرفتو مع بنات القسم",
+   "en": "You (pl.) got to know the girls in the class."
+  },
+  {
+   "slot": 13,
+   "lat": "ma t3erreftuch m3a l-3ayla dyalhum",
+   "ar": "ما تعرفتوش مع العايلة ديالهم",
+   "en": "You (pl.) didn't get to know their family."
+  },
+  {
+   "slot": 14,
+   "lat": "t3errfu m3a mama w bba",
+   "ar": "تعرفو مع ماما وبابا",
+   "en": "They got to know mom and dad."
+  },
+  {
+   "slot": 15,
+   "lat": "ma t3errfuch m3a 7edd tmma",
+   "ar": "ما تعرفوش مع حد تما",
+   "en": "They didn't get to know anyone there."
+  },
+  {
+   "slot": 16,
+   "lat": "kant3erref m3a nas jdad kul 3am",
+   "ar": "كنتعرف مع ناس جداد كل عام",
+   "en": "I get to know new people every year."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kant3errefch m3a nas bezzaf",
+   "ar": "ما كنتعرفش مع ناس بزاف",
+   "en": "I don't get to know many people."
+  },
+  {
+   "slot": 18,
+   "lat": "katt3erref m3a nas f l-khdma",
+   "ar": "كتتعرف مع ناس فالخدمة",
+   "en": "You (m.) get to know people at work."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katt3errefch m3a 7edd f l-qehwa",
+   "ar": "ما كتتعرفش مع حد فالقهوة",
+   "en": "You (m.) don't get to know anyone at the cafe."
+  },
+  {
+   "slot": 20,
+   "lat": "katt3errfi m3a bnat jdad f l-mdrasa",
+   "ar": "كتتعرفي مع بنات جداد فالمدرسة",
+   "en": "You (f.) get to know new girls at school."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katt3errfich m3a nas f s-suq",
+   "ar": "ما كتتعرفيش مع ناس فالسوق",
+   "en": "You (f.) don't get to know people in the market."
+  },
+  {
+   "slot": 22,
+   "lat": "kayt3erref m3a kulchi f l-7ay",
+   "ar": "كيتعرف مع كلشي فالحي",
+   "en": "He gets to know everyone in the neighborhood."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayt3errefch m3a l-jiran",
+   "ar": "ما كيتعرفش مع الجيران",
+   "en": "He doesn't get to know the neighbors."
+  },
+  {
+   "slot": 24,
+   "lat": "katt3erref m3a l-3ayla dyal rajlha",
+   "ar": "كتتعرف مع العايلة ديال راجلها",
+   "en": "She gets to know her husband's family."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katt3errefch m3a bnat l-7ay",
+   "ar": "ما كتتعرفش مع بنات الحي",
+   "en": "She doesn't get to know the girls in the neighborhood."
+  },
+  {
+   "slot": 26,
+   "lat": "kant3errfu m3a b3d f l-qism",
+   "ar": "كنتعرفو مع بعض فالقسم",
+   "en": "We get to know each other in class."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kant3errfuch m3a kulchi",
+   "ar": "ما كنتعرفوش مع كلشي",
+   "en": "We don't get to know everyone."
+  },
+  {
+   "slot": 28,
+   "lat": "katt3errfu m3a nas jdad f l-3ers",
+   "ar": "كتتعرفو مع ناس جداد فالعرس",
+   "en": "You (pl.) get to know new people at weddings."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katt3errfuch m3a 7edd hnaya",
+   "ar": "ما كتتعرفوش مع حد هنا",
+   "en": "You (pl.) don't get to know anyone here."
+  },
+  {
+   "slot": 30,
+   "lat": "kayt3errfu m3a nas f s-sfer",
+   "ar": "كيتعرفو مع ناس فالسفر",
+   "en": "They get to know people on trips."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayt3errfuch m3a l-jiran dyalhum",
+   "ar": "ما كيتعرفوش مع الجيران ديالهم",
+   "en": "They don't get to know their neighbors."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nt3erref m3a jari jdid ghedda",
+   "ar": "غادي نتعرف مع جاري جديد غدا",
+   "en": "I'm going to get to know my new neighbor tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nt3erref m3a 7edd f had l-7ay",
+   "ar": "ما غاديش نتعرف مع حد فهاد الحي",
+   "en": "I won't get to know anyone in this neighborhood."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tt3erref m3a nas mzyanin hnaya",
+   "ar": "غادي تتعرف مع ناس مزيانين هنا",
+   "en": "You (m.) will get to know nice people here."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tt3erref m3a l-jiran dyalk",
+   "ar": "ما غاديش تتعرف مع الجيران ديالك",
+   "en": "You (m.) won't get to know your neighbors."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tt3errfi m3a l-3ayla dyalu",
+   "ar": "غادي تتعرفي مع العايلة ديالو",
+   "en": "You (f.) will get to know his family."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tt3errfi m3a weld jarek",
+   "ar": "ما غاديش تتعرفي مع ولد جارك",
+   "en": "You (f.) won't get to know your neighbor's son."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yt3erref m3a mra mzyana",
+   "ar": "غادي يتعرف مع مرا مزيانة",
+   "en": "He will get to know a nice woman."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yt3erref m3a 7edd f l-mdina",
+   "ar": "ما غاديش يتعرف مع حد فالمدينة",
+   "en": "He won't get to know anyone in the city."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tt3erref m3a n-nas b3d chher",
+   "ar": "غادي تتعرف مع الناس بعد شهر",
+   "en": "She will get to know the people after a month."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tt3erref m3a l-mdir ghedda",
+   "ar": "ما غاديش تتعرف مع المدير غدا",
+   "en": "She won't get to know the manager tomorrow."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nt3errfu m3a b3d f l-3ers",
+   "ar": "غادي نتعرفو مع بعض فالعرس",
+   "en": "We will get to know each other at the wedding."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nt3errfu m3a nas bezzaf",
+   "ar": "ما غاديش نتعرفو مع ناس بزاف",
+   "en": "We won't get to know many people."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tt3errfu m3a mama dyali ghedda",
+   "ar": "غادي تتعرفو مع ماما ديالي غدا",
+   "en": "You (pl.) will get to know my mom tomorrow."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tt3errfu m3a khuya",
+   "ar": "ما غاديش تتعرفو مع خويا",
+   "en": "You (pl.) won't get to know my brother."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yt3errfu m3a wladek",
+   "ar": "غادي يتعرفو مع ولادك",
+   "en": "They will get to know your kids."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yt3errfu m3a 7edd f had l-mdrasa",
+   "ar": "ما غاديش يتعرفو مع حد فهاد المدرسة",
+   "en": "They won't get to know anyone in this school."
+  }
+ ],
+ "tbenna": [
+  {
+   "slot": 0,
+   "lat": "tbennit weld sghir",
+   "ar": "تبنيت ولد صغير",
+   "en": "I adopted a little boy."
+  },
+  {
+   "slot": 1,
+   "lat": "ma tbennitch l-weld dyal jari",
+   "ar": "ما تبنيتش الولد ديال جاري",
+   "en": "I didn't adopt my neighbor's boy."
+  },
+  {
+   "slot": 2,
+   "lat": "tbenniti bent sghira",
+   "ar": "تبنيتي بنت صغيرة",
+   "en": "You (m.) adopted a little girl."
+  },
+  {
+   "slot": 3,
+   "lat": "ma tbennitich l-kelb dyal jarek",
+   "ar": "ما تبنيتيش الكلب ديال جارك",
+   "en": "You (m.) didn't adopt your neighbor's dog."
+  },
+  {
+   "slot": 4,
+   "lat": "tbenniti l-fekra dyali",
+   "ar": "تبنيتي الفكرة ديالي",
+   "en": "You (f.) adopted my idea."
+  },
+  {
+   "slot": 5,
+   "lat": "ma tbennitich had l-bent",
+   "ar": "ما تبنيتيش هاد البنت",
+   "en": "You (f.) didn't adopt this girl."
+  },
+  {
+   "slot": 6,
+   "lat": "tbenna weld khuh",
+   "ar": "تبنا ولد خوه",
+   "en": "He adopted his brother's son."
+  },
+  {
+   "slot": 7,
+   "lat": "ma tbennach l-fekra dyalna",
+   "ar": "ما تبناش الفكرة ديالنا",
+   "en": "He didn't adopt our idea."
+  },
+  {
+   "slot": 8,
+   "lat": "tbennat bent mzyana",
+   "ar": "تبنات بنت مزيانة",
+   "en": "She adopted a nice girl."
+  },
+  {
+   "slot": 9,
+   "lat": "ma tbennatch l-qett",
+   "ar": "ما تبناتش القط",
+   "en": "She didn't adopt the cat."
+  },
+  {
+   "slot": 10,
+   "lat": "tbennina qett jdid",
+   "ar": "تبنينا قط جديد",
+   "en": "We adopted a new cat."
+  },
+  {
+   "slot": 11,
+   "lat": "ma tbenninach l-fekra dyalhum",
+   "ar": "ما تبنيناش الفكرة ديالهم",
+   "en": "We didn't adopt their idea."
+  },
+  {
+   "slot": 12,
+   "lat": "tbennitu weld mn l-mdina",
+   "ar": "تبنيتو ولد من المدينة",
+   "en": "You (pl.) adopted a boy from the city."
+  },
+  {
+   "slot": 13,
+   "lat": "ma tbennituch l-fekra dyali",
+   "ar": "ما تبنيتوش الفكرة ديالي",
+   "en": "You (pl.) didn't adopt my idea."
+  },
+  {
+   "slot": 14,
+   "lat": "tbennaw kelb kbir",
+   "ar": "تبناو كلب كبير",
+   "en": "They adopted a big dog."
+  },
+  {
+   "slot": 15,
+   "lat": "ma tbennawch l-weld",
+   "ar": "ما تبناوش الولد",
+   "en": "They didn't adopt the boy."
+  },
+  {
+   "slot": 16,
+   "lat": "kantbenna kul fekra mzyana",
+   "ar": "كنتبنا كل فكرة مزيانة",
+   "en": "I adopt every good idea."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kantbennach l-afkar dyal n-nas",
+   "ar": "ما كنتبناش الأفكار ديال الناس",
+   "en": "I don't adopt other people's ideas."
+  },
+  {
+   "slot": 18,
+   "lat": "kattbenna l-fekra dyali dima",
+   "ar": "كتتبنا الفكرة ديالي ديما",
+   "en": "You (m.) always adopt my idea."
+  },
+  {
+   "slot": 19,
+   "lat": "ma kattbennach had l-klma",
+   "ar": "ما كتتبناش هاد الكلمة",
+   "en": "You (m.) don't adopt this word."
+  },
+  {
+   "slot": 20,
+   "lat": "kattbennay l-fekra dyal khtek",
+   "ar": "كتتبناي الفكرة ديال ختك",
+   "en": "You (f.) adopt your sister's idea."
+  },
+  {
+   "slot": 21,
+   "lat": "ma kattbennaych hadchi",
+   "ar": "ما كتتبنايش هادشي",
+   "en": "You (f.) don't adopt this."
+  },
+  {
+   "slot": 22,
+   "lat": "kaytbenna l-fekra dyal l-mdir",
+   "ar": "كيتبنا الفكرة ديال المدير",
+   "en": "He adopts the manager's idea."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaytbennach had l-qadiya",
+   "ar": "ما كيتبناش هاد القضية",
+   "en": "He doesn't adopt this cause."
+  },
+  {
+   "slot": 24,
+   "lat": "kattbenna l-fekra dyal khuha",
+   "ar": "كتتبنا الفكرة ديال خوها",
+   "en": "She adopts her brother's idea."
+  },
+  {
+   "slot": 25,
+   "lat": "ma kattbennach r-ray dyal 7edd",
+   "ar": "ما كتتبناش الراي ديال حد",
+   "en": "She doesn't adopt anyone's opinion."
+  },
+  {
+   "slot": 26,
+   "lat": "kantbennaw l-fekra dyalkum",
+   "ar": "كنتبناو الفكرة ديالكم",
+   "en": "We adopt your (pl.) idea."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kantbennawch kelb mn z-zenqa",
+   "ar": "ما كنتبناوش كلب من الزنقة",
+   "en": "We don't adopt a dog from the street."
+  },
+  {
+   "slot": 28,
+   "lat": "kattbennaw l-fekra dyalna",
+   "ar": "كتتبناو الفكرة ديالنا",
+   "en": "You (pl.) adopt our idea."
+  },
+  {
+   "slot": 29,
+   "lat": "ma kattbennawch l-qadiya dyalna",
+   "ar": "ما كتتبناوش القضية ديالنا",
+   "en": "You (pl.) don't adopt our cause."
+  },
+  {
+   "slot": 30,
+   "lat": "kaytbennaw kul fekra jdida",
+   "ar": "كيتبناو كل فكرة جديدة",
+   "en": "They adopt every new idea."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaytbennawch r-ray dyalna",
+   "ar": "ما كيتبناوش الراي ديالنا",
+   "en": "They don't adopt our opinion."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi ntbenna kelb mn s-suq",
+   "ar": "غادي نتبنا كلب من السوق",
+   "en": "I'm going to adopt a dog from the market."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich ntbenna had l-fekra",
+   "ar": "ما غاديش نتبنا هاد الفكرة",
+   "en": "I won't adopt this idea."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi ttbenna qett f d-dar",
+   "ar": "غادي تتبنا قط فالدار",
+   "en": "You (m.) will adopt a cat at home."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich ttbenna l-qadiya dyalu",
+   "ar": "ما غاديش تتبنا القضية ديالو",
+   "en": "You (m.) won't adopt his cause."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi ttbennay l-fekra dyal khuk",
+   "ar": "غادي تتبناي الفكرة ديال خوك",
+   "en": "You (f.) will adopt your brother's idea."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich ttbennay l-kelb",
+   "ar": "ما غاديش تتبناي الكلب",
+   "en": "You (f.) won't adopt the dog."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ytbenna r-ray dyal l-mdir",
+   "ar": "غادي يتبنا الراي ديال المدير",
+   "en": "He will adopt the manager's opinion."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ytbenna l-fekra dyali",
+   "ar": "ما غاديش يتبنا الفكرة ديالي",
+   "en": "He won't adopt my idea."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi ttbenna kelb sghir b3d chher",
+   "ar": "غادي تتبنا كلب صغير بعد شهر",
+   "en": "She will adopt a small dog in a month."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich ttbenna l-weld",
+   "ar": "ما غاديش تتبنا الولد",
+   "en": "She won't adopt the boy."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi ntbennaw qett mn z-zenqa",
+   "ar": "غادي نتبناو قط من الزنقة",
+   "en": "We will adopt a cat from the street."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich ntbennaw l-kelb dyalkum",
+   "ar": "ما غاديش نتبناو الكلب ديالكم",
+   "en": "We won't adopt your (pl.) dog."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi ttbennaw weld sghir",
+   "ar": "غادي تتبناو ولد صغير",
+   "en": "You (pl.) will adopt a little boy."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich ttbennaw had r-ray",
+   "ar": "ما غاديش تتبناو هاد الراي",
+   "en": "You (pl.) won't adopt this opinion."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ytbennaw l-qett dyalna",
+   "ar": "غادي يتبناو القط ديالنا",
+   "en": "They will adopt our cat."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ytbennaw hadchi",
+   "ar": "ما غاديش يتبناو هادشي",
+   "en": "They won't adopt this."
+  }
+ ],
+ "atter": [
+  {
+   "slot": 0,
+   "lat": "attert 3la khuya bezzaf",
+   "ar": "اترت على خويا بزاف",
+   "en": "I affected my brother a lot."
+  },
+  {
+   "slot": 1,
+   "lat": "ma attertch 3la khti",
+   "ar": "ما اترتش على ختي",
+   "en": "I didn't affect my sister."
+  },
+  {
+   "slot": 2,
+   "lat": "atterti 3la weldek bare7",
+   "ar": "اترتي على ولدك بارح",
+   "en": "You affected your son yesterday."
+  },
+  {
+   "slot": 3,
+   "lat": "ma attertich 3la 3emmi",
+   "ar": "ما اترتيش على عمي",
+   "en": "You didn't affect my uncle."
+  },
+  {
+   "slot": 4,
+   "lat": "atterti 3la bentek bezzaf",
+   "ar": "اترتي على بنتك بزاف",
+   "en": "You (f.) affected your daughter a lot."
+  },
+  {
+   "slot": 5,
+   "lat": "ma attertich 3la khuya l-yum",
+   "ar": "ما اترتيش على خويا اليوم",
+   "en": "You (f.) didn't affect my brother today."
+  },
+  {
+   "slot": 6,
+   "lat": "atter 3la kulchi f d-dar",
+   "ar": "اتر على كلشي فالدار",
+   "en": "He affected everyone in the house."
+  },
+  {
+   "slot": 7,
+   "lat": "ma atterch 3lina bezzaf",
+   "ar": "ما اترش علينا بزاف",
+   "en": "He didn't affect us much."
+  },
+  {
+   "slot": 8,
+   "lat": "attrat 3la weldha bare7",
+   "ar": "اترات على ولدها بارح",
+   "en": "She affected her son yesterday."
+  },
+  {
+   "slot": 9,
+   "lat": "ma attratch 3lik 7tta chwiya",
+   "ar": "ما اتراتش عليك حتى شوية",
+   "en": "She didn't affect you even a little."
+  },
+  {
+   "slot": 10,
+   "lat": "atterna 3la l-qism kaml",
+   "ar": "اترنا على القسم كامل",
+   "en": "We affected the whole class."
+  },
+  {
+   "slot": 11,
+   "lat": "ma atternach 3la l-mdrasa",
+   "ar": "ما اترناش على المدرسة",
+   "en": "We didn't affect the school."
+  },
+  {
+   "slot": 12,
+   "lat": "attertu 3lia bezzaf",
+   "ar": "اترتو عليا بزاف",
+   "en": "You (pl.) affected me a lot."
+  },
+  {
+   "slot": 13,
+   "lat": "ma attertuch 3la l-match dyalna",
+   "ar": "ما اترتوش على الماتش ديالنا",
+   "en": "You (pl.) didn't affect our match."
+  },
+  {
+   "slot": 14,
+   "lat": "attru 3la l-mghrib kaml",
+   "ar": "اترو على المغرب كامل",
+   "en": "They affected all of Morocco."
+  },
+  {
+   "slot": 15,
+   "lat": "ma attruch 3la 7edd",
+   "ar": "ما اتروش على حد",
+   "en": "They didn't affect anyone."
+  },
+  {
+   "slot": 16,
+   "lat": "kanatter 3la nas bezzaf",
+   "ar": "كناتر على ناس بزاف",
+   "en": "I affect people a lot."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanatterch 3lik",
+   "ar": "ما كناترش عليك",
+   "en": "I don't affect you."
+  },
+  {
+   "slot": 18,
+   "lat": "katatter 3la khuya kul nhar",
+   "ar": "كتاتر على خويا كل نهار",
+   "en": "You affect my brother every day."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katatterch 3la l-qism",
+   "ar": "ما كتاترش على القسم",
+   "en": "You don't affect the class."
+  },
+  {
+   "slot": 20,
+   "lat": "katattri 3la nas f l-mdrasa",
+   "ar": "كتاتري على ناس فالمدرسة",
+   "en": "You (f.) affect people at school."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katattrich 3la weldek",
+   "ar": "ما كتاتريش على ولدك",
+   "en": "You (f.) don't affect your son."
+  },
+  {
+   "slot": 22,
+   "lat": "kayatter 3lina bezzaf f l-khdma",
+   "ar": "كياتر علينا بزاف فالخدمة",
+   "en": "He affects us a lot at work."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayatterch 3la l-mrid",
+   "ar": "ما كياترش على المريض",
+   "en": "He doesn't affect the patient."
+  },
+  {
+   "slot": 24,
+   "lat": "katatter 3la weldha kul nhar",
+   "ar": "كتاتر على ولدها كل نهار",
+   "en": "She affects her son every day."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katatterch 3la khuya",
+   "ar": "ما كتاترش على خويا",
+   "en": "She doesn't affect my brother."
+  },
+  {
+   "slot": 26,
+   "lat": "kanattru 3la l-mdina kaml",
+   "ar": "كناترو على المدينة كامل",
+   "en": "We affect the whole city."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanattruch 3la kulchi",
+   "ar": "ما كناتروش على كلشي",
+   "en": "We don't affect everyone."
+  },
+  {
+   "slot": 28,
+   "lat": "katattru 3la t-tlamed bezzaf",
+   "ar": "كتاترو على التلاميذ بزاف",
+   "en": "You (pl.) affect the students a lot."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katattruch 3la l-qadiya",
+   "ar": "ما كتاتروش على القضية",
+   "en": "You (pl.) don't affect the case."
+  },
+  {
+   "slot": 30,
+   "lat": "kayattru 3lina kaml",
+   "ar": "كياترو علينا كامل",
+   "en": "They affect all of us."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayattruch 3la l-match",
+   "ar": "ما كياتروش على الماتش",
+   "en": "They don't affect the match."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi natter 3la khuya ghedda",
+   "ar": "غادي ناتر على خويا غدا",
+   "en": "I'm going to affect my brother tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich natter 3la l-khdma dyalk",
+   "ar": "ما غاديش ناتر على الخدمة ديالك",
+   "en": "I'm not going to affect your work."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tatter 3lina ghedda",
+   "ar": "غادي تاتر علينا غدا",
+   "en": "You will affect us tomorrow."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tatter 3lia",
+   "ar": "ما غاديش تاتر عليا",
+   "en": "You won't affect me."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tattri 3la kulchi f l-mdina",
+   "ar": "غادي تاتري على كلشي فالمدينة",
+   "en": "You (f.) will affect everyone in the city."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tattri 3la bentek",
+   "ar": "ما غاديش تاتري على بنتك",
+   "en": "You (f.) won't affect your daughter."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yatter 3la 3emmi ghedda",
+   "ar": "غادي ياتر على عمي غدا",
+   "en": "He is going to affect my uncle tomorrow."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yatter 3lik",
+   "ar": "ما غاديش ياتر عليك",
+   "en": "He won't affect you."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tatter 3la weldha ghedda",
+   "ar": "غادي تاتر على ولدها غدا",
+   "en": "She is going to affect her son tomorrow."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tatter 3lina bezzaf",
+   "ar": "ما غاديش تاتر علينا بزاف",
+   "en": "She won't affect us much."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nattru 3la l-kbar",
+   "ar": "غادي ناترو على الكبار",
+   "en": "We are going to affect the adults."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nattru 3la nas l-mdina",
+   "ar": "ما غاديش ناترو على ناس المدينة",
+   "en": "We won't affect the people of the city."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tattru 3la khuya bezzaf",
+   "ar": "غادي تاترو على خويا بزاف",
+   "en": "You (pl.) will affect my brother a lot."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tattru 3la l-mrida",
+   "ar": "ما غاديش تاترو على المريضة",
+   "en": "You (pl.) won't affect the patient."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yattru 3la l-ma7al dyalna",
+   "ar": "غادي ياترو على المحل ديالنا",
+   "en": "They will affect our shop."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yattru 3la l-mdrasa",
+   "ar": "ما غاديش ياترو على المدرسة",
+   "en": "They won't affect the school."
+  }
+ ],
+ "chref": [
+  {
+   "slot": 0,
+   "lat": "chreft bezzaf had ch-chta",
+   "ar": "شرفت بزاف هاد الشتا",
+   "en": "I aged a lot this winter."
+  },
+  {
+   "slot": 1,
+   "lat": "ma chreftch bezzaf",
+   "ar": "ما شرفتش بزاف",
+   "en": "I didn't age much."
+  },
+  {
+   "slot": 2,
+   "lat": "chrefti bezzaf f had l-iyam",
+   "ar": "شرفتي بزاف فهاد الايام",
+   "en": "You aged a lot these days."
+  },
+  {
+   "slot": 3,
+   "lat": "ma chreftich 7tta chwiya",
+   "ar": "ما شرفتيش حتى شوية",
+   "en": "You didn't age even a little."
+  },
+  {
+   "slot": 4,
+   "lat": "chrefti bezzaf mn bare7",
+   "ar": "شرفتي بزاف من بارح",
+   "en": "You (f.) aged a lot since yesterday."
+  },
+  {
+   "slot": 5,
+   "lat": "ma chreftich f had ch-chher",
+   "ar": "ما شرفتيش فهاد الشهر",
+   "en": "You (f.) didn't age this month."
+  },
+  {
+   "slot": 6,
+   "lat": "3emmi chref bezzaf",
+   "ar": "عمي شرف بزاف",
+   "en": "My uncle aged a lot."
+  },
+  {
+   "slot": 7,
+   "lat": "khuya ma chrefch bezzaf",
+   "ar": "خويا ما شرفش بزاف",
+   "en": "My brother didn't age much."
+  },
+  {
+   "slot": 8,
+   "lat": "khti cherfat bezzaf",
+   "ar": "ختي شرفات بزاف",
+   "en": "My sister aged a lot."
+  },
+  {
+   "slot": 9,
+   "lat": "ma cherfatch bezzaf had l-iyam",
+   "ar": "ما شرفاتش بزاف هاد الايام",
+   "en": "She didn't age much these days."
+  },
+  {
+   "slot": 10,
+   "lat": "chrefna kaml b3d l-khdma",
+   "ar": "شرفنا كامل بعد الخدمة",
+   "en": "We all aged after work."
+  },
+  {
+   "slot": 11,
+   "lat": "7na ma chrefnach bezzaf",
+   "ar": "حنا ما شرفناش بزاف",
+   "en": "We didn't age much."
+  },
+  {
+   "slot": 12,
+   "lat": "chreftu bezzaf f had l-weqt",
+   "ar": "شرفتو بزاف فهاد الوقت",
+   "en": "You (pl.) aged a lot in this time."
+  },
+  {
+   "slot": 13,
+   "lat": "ntuma ma chreftuch bezzaf",
+   "ar": "نتوما ما شرفتوش بزاف",
+   "en": "You (pl.) didn't age much."
+  },
+  {
+   "slot": 14,
+   "lat": "wladek cherfu bezzaf",
+   "ar": "ولادك شرفو بزاف",
+   "en": "Your children aged a lot."
+  },
+  {
+   "slot": 15,
+   "lat": "ma cherfuch f had ch-chta",
+   "ar": "ما شرفوش فهاد الشتا",
+   "en": "They didn't age this winter."
+  },
+  {
+   "slot": 16,
+   "lat": "kanchref bezzaf mn l-khdma",
+   "ar": "كنشرف بزاف من الخدمة",
+   "en": "I age a lot from work."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanchrefch b had l-khdma",
+   "ar": "ما كنشرفش بهاد الخدمة",
+   "en": "I don't age with this work."
+  },
+  {
+   "slot": 18,
+   "lat": "katchref kul chher",
+   "ar": "كتشرف كل شهر",
+   "en": "You age every month."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katchrefch mn had l-khdma",
+   "ar": "ما كتشرفش من هاد الخدمة",
+   "en": "You don't age from this work."
+  },
+  {
+   "slot": 20,
+   "lat": "katcherfi kul nhar",
+   "ar": "كتشرفي كل نهار",
+   "en": "You (f.) age every day."
+  },
+  {
+   "slot": 21,
+   "lat": "nti ma katcherfich bezzaf",
+   "ar": "نتي ما كتشرفيش بزاف",
+   "en": "You (f.) don't age much."
+  },
+  {
+   "slot": 22,
+   "lat": "khuya kaychref bezzaf",
+   "ar": "خويا كيشرف بزاف",
+   "en": "My brother ages a lot."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaychrefch mn l-khdma",
+   "ar": "ما كيشرفش من الخدمة",
+   "en": "He doesn't age from work."
+  },
+  {
+   "slot": 24,
+   "lat": "khti katchref bezzaf f d-dar",
+   "ar": "ختي كتشرف بزاف فالدار",
+   "en": "My sister ages a lot at home."
+  },
+  {
+   "slot": 25,
+   "lat": "hiya ma katchrefch 7tta chwiya",
+   "ar": "هي ما كتشرفش حتى شوية",
+   "en": "She doesn't age even a little."
+  },
+  {
+   "slot": 26,
+   "lat": "kancherfu bezzaf f had l-mdina",
+   "ar": "كنشرفو بزاف فهاد المدينة",
+   "en": "We age a lot in this city."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kancherfuch bezzaf f d-dar",
+   "ar": "ما كنشرفوش بزاف فالدار",
+   "en": "We don't age much at home."
+  },
+  {
+   "slot": 28,
+   "lat": "katcherfu b3d l-khdma",
+   "ar": "كتشرفو بعد الخدمة",
+   "en": "You (pl.) age after work."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katcherfuch bezzaf f had l-weqt",
+   "ar": "ما كتشرفوش بزاف فهاد الوقت",
+   "en": "You (pl.) don't age much in this time."
+  },
+  {
+   "slot": 30,
+   "lat": "n-nas kaycherfu f had l-mdina",
+   "ar": "الناس كيشرفو فهاد المدينة",
+   "en": "People age in this city."
+  },
+  {
+   "slot": 31,
+   "lat": "huma ma kaycherfuch bezzaf",
+   "ar": "هوما ما كيشرفوش بزاف",
+   "en": "They don't age much."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nchref f had ch-chta",
+   "ar": "غادي نشرف فهاد الشتا",
+   "en": "I'm going to age this winter."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nchref bezzaf",
+   "ar": "ما غاديش نشرف بزاف",
+   "en": "I'm not going to age much."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tchref bezzaf mn had l-khdma",
+   "ar": "غادي تشرف بزاف من هاد الخدمة",
+   "en": "You will age a lot from this work."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tchref mn l-khdma",
+   "ar": "ما غاديش تشرف من الخدمة",
+   "en": "You won't age from work."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tcherfi b3d chher",
+   "ar": "غادي تشرفي بعد شهر",
+   "en": "You (f.) will age after a month."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tcherfi bezzaf",
+   "ar": "ما غاديش تشرفي بزاف",
+   "en": "You (f.) won't age much."
+  },
+  {
+   "slot": 38,
+   "lat": "khuya ghadi ychref bezzaf",
+   "ar": "خويا غادي يشرف بزاف",
+   "en": "My brother is going to age a lot."
+  },
+  {
+   "slot": 39,
+   "lat": "3emmi ma ghadich ychref bezzaf",
+   "ar": "عمي ما غاديش يشرف بزاف",
+   "en": "My uncle won't age much."
+  },
+  {
+   "slot": 40,
+   "lat": "khti ghadi tchref mn l-khdma",
+   "ar": "ختي غادي تشرف من الخدمة",
+   "en": "My sister is going to age from work."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tchref 7tta chwiya",
+   "ar": "ما غاديش تشرف حتى شوية",
+   "en": "She won't age even a little."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi ncherfu kaml f had l-mdina",
+   "ar": "غادي نشرفو كامل فهاد المدينة",
+   "en": "We are all going to age in this city."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich ncherfu bezzaf ghedda",
+   "ar": "ما غاديش نشرفو بزاف غدا",
+   "en": "We won't age much tomorrow."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tcherfu bezzaf b3d chwiya",
+   "ar": "غادي تشرفو بزاف بعد شوية",
+   "en": "You (pl.) will age a lot after a while."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tcherfu b had l-khdma",
+   "ar": "ما غاديش تشرفو بهاد الخدمة",
+   "en": "You (pl.) won't age with this work."
+  },
+  {
+   "slot": 46,
+   "lat": "huma ghadi ycherfu bezzaf",
+   "ar": "هوما غادي يشرفو بزاف",
+   "en": "They are going to age a lot."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ycherfu f had ch-chta",
+   "ar": "ما غاديش يشرفو فهاد الشتا",
+   "en": "They won't age this winter."
+  }
+ ],
+ "ttafeq": [
+  {
+   "slot": 0,
+   "lat": "ttafeqt m3a khuya bare7",
+   "ar": "تافقت مع خويا بارح",
+   "en": "I agreed with my brother yesterday."
+  },
+  {
+   "slot": 1,
+   "lat": "ma ttafeqtch m3a t-tbib",
+   "ar": "ما تافقتش مع الطبيب",
+   "en": "I didn't agree with the doctor."
+  },
+  {
+   "slot": 2,
+   "lat": "ttafeqti m3a weldek l-yum",
+   "ar": "تافقتي مع ولدك اليوم",
+   "en": "You agreed with your son today."
+  },
+  {
+   "slot": 3,
+   "lat": "ma ttafeqtich m3a 3emmi",
+   "ar": "ما تافقتيش مع عمي",
+   "en": "You didn't agree with my uncle."
+  },
+  {
+   "slot": 4,
+   "lat": "ttafeqti m3a bentek 3la kulchi",
+   "ar": "تافقتي مع بنتك على كلشي",
+   "en": "You (f.) agreed with your daughter on everything."
+  },
+  {
+   "slot": 5,
+   "lat": "ma ttafeqtich m3a khuya l-yum",
+   "ar": "ما تافقتيش مع خويا اليوم",
+   "en": "You (f.) didn't agree with my brother today."
+  },
+  {
+   "slot": 6,
+   "lat": "ttafeq m3a l-khddam dyalna",
+   "ar": "تافق مع الخدام ديالنا",
+   "en": "He agreed with our worker."
+  },
+  {
+   "slot": 7,
+   "lat": "ma ttafeqch m3a khuya 3la t-tumubil",
+   "ar": "ما تافقش مع خويا على الطوموبيل",
+   "en": "He didn't agree with my brother about the car."
+  },
+  {
+   "slot": 8,
+   "lat": "ttafqat m3a khuya f l-khdma",
+   "ar": "تافقات مع خويا فالخدمة",
+   "en": "She agreed with my brother at work."
+  },
+  {
+   "slot": 9,
+   "lat": "ma ttafqatch m3a weldha",
+   "ar": "ما تافقاتش مع ولدها",
+   "en": "She didn't agree with her son."
+  },
+  {
+   "slot": 10,
+   "lat": "ttafeqna bezzaf bare7",
+   "ar": "تافقنا بزاف بارح",
+   "en": "We agreed a lot yesterday."
+  },
+  {
+   "slot": 11,
+   "lat": "ma ttafeqnach m3a l-bolis",
+   "ar": "ما تافقناش مع البوليس",
+   "en": "We didn't agree with the police."
+  },
+  {
+   "slot": 12,
+   "lat": "ttafeqtu 3la l-weqt",
+   "ar": "تافقتو على الوقت",
+   "en": "You (pl.) agreed on the time."
+  },
+  {
+   "slot": 13,
+   "lat": "ma ttafeqtuch 3la l-khdma",
+   "ar": "ما تافقتوش على الخدمة",
+   "en": "You (pl.) didn't agree on the work."
+  },
+  {
+   "slot": 14,
+   "lat": "ttafqu f kulchi bare7",
+   "ar": "تافقو فكلشي بارح",
+   "en": "They agreed on everything yesterday."
+  },
+  {
+   "slot": 15,
+   "lat": "ma ttafquch m3a l-mrida",
+   "ar": "ما تافقوش مع المريضة",
+   "en": "They didn't agree with the patient."
+  },
+  {
+   "slot": 16,
+   "lat": "kanttafeq m3a 3emmi bezzaf",
+   "ar": "كنتافق مع عمي بزاف",
+   "en": "I agree with my uncle a lot."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanttafeqch m3a n-nas",
+   "ar": "ما كنتافقش مع الناس",
+   "en": "I don't agree with people."
+  },
+  {
+   "slot": 18,
+   "lat": "katttafeq m3a l-qism kulu",
+   "ar": "كتتافق مع القسم كلو",
+   "en": "You agree with the whole class."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katttafeqch m3a 7edd",
+   "ar": "ما كتتافقش مع حد",
+   "en": "You don't agree with anyone."
+  },
+  {
+   "slot": 20,
+   "lat": "katttafqi m3a l-mrida bezzaf",
+   "ar": "كتتافقي مع المريضة بزاف",
+   "en": "You (f.) agree with the patient a lot."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katttafqich m3a khuya bezzaf",
+   "ar": "ما كتتافقيش مع خويا بزاف",
+   "en": "You (f.) don't agree with my brother much."
+  },
+  {
+   "slot": 22,
+   "lat": "kayttafeq m3a 3emmi f kulchi",
+   "ar": "كيتافق مع عمي فكلشي",
+   "en": "He agrees with my uncle on everything."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayttafeqch m3a weldu",
+   "ar": "ما كيتافقش مع ولدو",
+   "en": "He doesn't agree with his son."
+  },
+  {
+   "slot": 24,
+   "lat": "katttafeq m3a khuya 3la kulchi",
+   "ar": "كتتافق مع خويا على كلشي",
+   "en": "She agrees with my brother on everything."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katttafeqch m3a t-tlamed",
+   "ar": "ما كتتافقش مع التلاميذ",
+   "en": "She doesn't agree with the students."
+  },
+  {
+   "slot": 26,
+   "lat": "kanttafqu 3la l-khdma kul nhar",
+   "ar": "كنتافقو على الخدمة كل نهار",
+   "en": "We agree on the work every day."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanttafquch 3la had l-qadiya",
+   "ar": "ما كنتافقوش على هاد القضية",
+   "en": "We don't agree on this case."
+  },
+  {
+   "slot": 28,
+   "lat": "katttafqu 3la kulchi",
+   "ar": "كتتافقو على كلشي",
+   "en": "You (pl.) agree on everything."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katttafquch m3a khuya",
+   "ar": "ما كتتافقوش مع خويا",
+   "en": "You (pl.) don't agree with my brother."
+  },
+  {
+   "slot": 30,
+   "lat": "kayttafqu bezzaf f l-khdma",
+   "ar": "كيتافقو بزاف فالخدمة",
+   "en": "They agree a lot at work."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayttafquch m3a l-kbar",
+   "ar": "ما كيتافقوش مع الكبار",
+   "en": "They don't agree with the adults."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nttafeq m3a khuya ghedda",
+   "ar": "غادي نتافق مع خويا غدا",
+   "en": "I'm going to agree with my brother tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nttafeq m3a l-khddama",
+   "ar": "ما غاديش نتافق مع الخدامة",
+   "en": "I'm not going to agree with the maid."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tttafeq m3a khti daba",
+   "ar": "غادي تتافق مع ختي دابا",
+   "en": "You will agree with my sister now."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tttafeq m3a l-mrid",
+   "ar": "ما غاديش تتافق مع المريض",
+   "en": "You won't agree with the patient."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tttafqi m3a bentek ghedda",
+   "ar": "غادي تتافقي مع بنتك غدا",
+   "en": "You (f.) will agree with your daughter tomorrow."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tttafqi m3a weldek",
+   "ar": "ما غاديش تتافقي مع ولدك",
+   "en": "You (f.) won't agree with your son."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yttafeq m3a khti ghedda",
+   "ar": "غادي يتافق مع ختي غدا",
+   "en": "He is going to agree with my sister tomorrow."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yttafeq m3a l-khddam",
+   "ar": "ما غاديش يتافق مع الخدام",
+   "en": "He won't agree with the worker."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tttafeq m3a weldha",
+   "ar": "غادي تتافق مع ولدها",
+   "en": "She will agree with her son."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tttafeq m3a khuya",
+   "ar": "ما غاديش تتافق مع خويا",
+   "en": "She won't agree with my brother."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nttafqu 3la kulchi ghedda",
+   "ar": "غادي نتافقو على كلشي غدا",
+   "en": "We will agree on everything tomorrow."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nttafqu 3la had l-khdma",
+   "ar": "ما غاديش نتافقو على هاد الخدمة",
+   "en": "We won't agree on this work."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tttafqu f kulchi",
+   "ar": "غادي تتافقو فكلشي",
+   "en": "You (pl.) will agree on everything."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tttafqu m3a l-weld",
+   "ar": "ما غاديش تتافقو مع الولد",
+   "en": "You (pl.) won't agree with the boy."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yttafqu m3a t-tbib",
+   "ar": "غادي يتافقو مع الطبيب",
+   "en": "They will agree with the doctor."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yttafqu bezzaf",
+   "ar": "ما غاديش يتافقو بزاف",
+   "en": "They won't agree much."
+  }
+ ],
+ "nechchet": [
+  {
+   "slot": 0,
+   "lat": "nechchett khuya bare7",
+   "ar": "نشطت خويا بارح",
+   "en": "I amused my brother yesterday."
+  },
+  {
+   "slot": 1,
+   "lat": "ma nechchettch l-mrida",
+   "ar": "ما نشطتش المريضة",
+   "en": "I didn't amuse the patient."
+  },
+  {
+   "slot": 2,
+   "lat": "nechchetti kulchi f l-7efla",
+   "ar": "نشطتي كلشي فالحفلة",
+   "en": "You amused everyone at the party."
+  },
+  {
+   "slot": 3,
+   "lat": "ma nechchettich weldek l-yum",
+   "ar": "ما نشطتيش ولدك اليوم",
+   "en": "You didn't amuse your son today."
+  },
+  {
+   "slot": 4,
+   "lat": "nechchetti khuya bezzaf",
+   "ar": "نشطتي خويا بزاف",
+   "en": "You (f.) amused my brother a lot."
+  },
+  {
+   "slot": 5,
+   "lat": "ma nechchettich 7edd bare7",
+   "ar": "ما نشطتيش حد بارح",
+   "en": "You (f.) didn't amuse anyone yesterday."
+  },
+  {
+   "slot": 6,
+   "lat": "nechchet l-kbar f l-7efla",
+   "ar": "نشط الكبار فالحفلة",
+   "en": "He amused the adults at the party."
+  },
+  {
+   "slot": 7,
+   "lat": "ma nechchetch khuya",
+   "ar": "ما نشطش خويا",
+   "en": "He didn't amuse my brother."
+  },
+  {
+   "slot": 8,
+   "lat": "nechchtat l-wlad f d-dar",
+   "ar": "نشطات الولاد فالدار",
+   "en": "She amused the children at home."
+  },
+  {
+   "slot": 9,
+   "lat": "ma nechchtatch weldha",
+   "ar": "ما نشطاتش ولدها",
+   "en": "She didn't amuse her son."
+  },
+  {
+   "slot": 10,
+   "lat": "nechchetna t-tlamed f l-mdrasa",
+   "ar": "نشطنا التلاميذ فالمدرسة",
+   "en": "We amused the students at school."
+  },
+  {
+   "slot": 11,
+   "lat": "ma nechchetnach 3emmi bare7",
+   "ar": "ما نشطناش عمي بارح",
+   "en": "We didn't amuse my uncle yesterday."
+  },
+  {
+   "slot": 12,
+   "lat": "nechchettu l-mrid bezzaf",
+   "ar": "نشطتو المريض بزاف",
+   "en": "You (pl.) amused the patient a lot."
+  },
+  {
+   "slot": 13,
+   "lat": "ma nechchettuch khti",
+   "ar": "ما نشطتوش ختي",
+   "en": "You (pl.) didn't amuse my sister."
+  },
+  {
+   "slot": 14,
+   "lat": "nechchtu kulchi f s-salon",
+   "ar": "نشطو كلشي فالصالون",
+   "en": "They amused everyone in the living room."
+  },
+  {
+   "slot": 15,
+   "lat": "ma nechchtuch l-qism",
+   "ar": "ما نشطوش القسم",
+   "en": "They didn't amuse the class."
+  },
+  {
+   "slot": 16,
+   "lat": "kannechchet khuya kul nhar",
+   "ar": "كننشط خويا كل نهار",
+   "en": "I amuse my brother every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kannechchetch n-nas",
+   "ar": "ما كننشطش الناس",
+   "en": "I don't amuse people."
+  },
+  {
+   "slot": 18,
+   "lat": "katnechchet l-qism kaml",
+   "ar": "كتنشط القسم كامل",
+   "en": "You amuse the whole class."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katnechchetch l-kbar",
+   "ar": "ما كتنشطش الكبار",
+   "en": "You don't amuse the adults."
+  },
+  {
+   "slot": 20,
+   "lat": "katnechchti weldek kul nhar",
+   "ar": "كتنشطي ولدك كل نهار",
+   "en": "You (f.) amuse your son every day."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katnechchtich l-mrid",
+   "ar": "ما كتنشطيش المريض",
+   "en": "You (f.) don't amuse the patient."
+  },
+  {
+   "slot": 22,
+   "lat": "kaynechchet n-nas b l-hdra dyalu",
+   "ar": "كينشط الناس بالهدرة ديالو",
+   "en": "He amuses people with his talk."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaynechchetch t-tlamed",
+   "ar": "ما كينشطش التلاميذ",
+   "en": "He doesn't amuse the students."
+  },
+  {
+   "slot": 24,
+   "lat": "katnechchet l-wlad b l-qisa",
+   "ar": "كتنشط الولاد بالقصة",
+   "en": "She amuses the children with a story."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katnechchetch 3emmi",
+   "ar": "ما كتنشطش عمي",
+   "en": "She doesn't amuse my uncle."
+  },
+  {
+   "slot": 26,
+   "lat": "kannechchtu l-weld b l-le3b",
+   "ar": "كننشطو الولد باللعب",
+   "en": "We amuse the boy with play."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kannechchtuch 7edd",
+   "ar": "ما كننشطوش حد",
+   "en": "We don't amuse anyone."
+  },
+  {
+   "slot": 28,
+   "lat": "katnechchtu t-tlamed kul nhar",
+   "ar": "كتنشطو التلاميذ كل نهار",
+   "en": "You (pl.) amuse the students every day."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katnechchtuch khuya bezzaf",
+   "ar": "ما كتنشطوش خويا بزاف",
+   "en": "You (pl.) don't amuse my brother much."
+  },
+  {
+   "slot": 30,
+   "lat": "kaynechchtu l-mrida kul nhar",
+   "ar": "كينشطو المريضة كل نهار",
+   "en": "They amuse the patient every day."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaynechchtuch weldek",
+   "ar": "ما كينشطوش ولدك",
+   "en": "They don't amuse your son."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nnechchet khti ghedda",
+   "ar": "غادي ننشط ختي غدا",
+   "en": "I'm going to amuse my sister tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nnechchet l-mrid bezzaf",
+   "ar": "ما غاديش ننشط المريض بزاف",
+   "en": "I'm not going to amuse the patient much."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tnechchet l-wlad f l-7efla",
+   "ar": "غادي تنشط الولاد فالحفلة",
+   "en": "You will amuse the children at the party."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tnechchet khuya ghedda",
+   "ar": "ما غاديش تنشط خويا غدا",
+   "en": "You won't amuse my brother tomorrow."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tnechchti l-wlad ghedda",
+   "ar": "غادي تنشطي الولاد غدا",
+   "en": "You (f.) will amuse the children tomorrow."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tnechchti weldek",
+   "ar": "ما غاديش تنشطي ولدك",
+   "en": "You (f.) won't amuse your son."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ynechchet l-kbar f s-salon",
+   "ar": "غادي ينشط الكبار فالصالون",
+   "en": "He will amuse the adults in the living room."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ynechchet l-qism ghedda",
+   "ar": "ما غاديش ينشط القسم غدا",
+   "en": "He won't amuse the class tomorrow."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tnechchet weldha b l-qisa",
+   "ar": "غادي تنشط ولدها بالقصة",
+   "en": "She will amuse her son with a story."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tnechchet kulchi",
+   "ar": "ما غاديش تنشط كلشي",
+   "en": "She won't amuse everyone."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nnechchtu l-wlad dyalna",
+   "ar": "غادي ننشطو الولاد ديالنا",
+   "en": "We will amuse our children."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nnechchtu khti",
+   "ar": "ما غاديش ننشطو ختي",
+   "en": "We won't amuse my sister."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tnechchtu l-kbar ghedda",
+   "ar": "غادي تنشطو الكبار غدا",
+   "en": "You (pl.) will amuse the adults tomorrow."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tnechchtu l-weld",
+   "ar": "ما غاديش تنشطو الولد",
+   "en": "You (pl.) won't amuse the boy."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ynechchtu kulchi b l-hdra",
+   "ar": "غادي ينشطو كلشي بالهدرة",
+   "en": "They will amuse everyone with talk."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ynechchtu l-mrida",
+   "ar": "ما غاديش ينشطو المريضة",
+   "en": "They won't amuse the patient."
+  }
+ ],
+ "de77ek": [
+  {
+   "slot": 0,
+   "lat": "de77ekt 3la khuya bare7",
+   "ar": "ضحكت على خويا بارح",
+   "en": "I made fun of my brother yesterday."
+  },
+  {
+   "slot": 1,
+   "lat": "ma de77ektch 3la l-mrida",
+   "ar": "ما ضحكتش على المريضة",
+   "en": "I didn't make fun of the patient."
+  },
+  {
+   "slot": 2,
+   "lat": "de77ekti 3la t-tlamed f l-qism",
+   "ar": "ضحكتي على التلاميذ فالقسم",
+   "en": "You made fun of the students in class."
+  },
+  {
+   "slot": 3,
+   "lat": "ma de77ektich 3la khti",
+   "ar": "ما ضحكتيش على ختي",
+   "en": "You didn't make fun of my sister."
+  },
+  {
+   "slot": 4,
+   "lat": "de77ekti 3la weldek b l-qisa",
+   "ar": "ضحكتي على ولدك بالقصة",
+   "en": "You (f.) made fun of your son with a story."
+  },
+  {
+   "slot": 5,
+   "lat": "ma de77ektich 3la 3emmi",
+   "ar": "ما ضحكتيش على عمي",
+   "en": "You (f.) didn't make fun of my uncle."
+  },
+  {
+   "slot": 6,
+   "lat": "de77ek 3la kulchi f l-7efla",
+   "ar": "ضحك على كلشي فالحفلة",
+   "en": "He made fun of everyone at the party."
+  },
+  {
+   "slot": 7,
+   "lat": "ma de77ekch 3la 7edd",
+   "ar": "ما ضحكش على حد",
+   "en": "He didn't make fun of anyone."
+  },
+  {
+   "slot": 8,
+   "lat": "de77kat 3la weldha bare7",
+   "ar": "ضحكات على ولدها بارح",
+   "en": "She made fun of her son yesterday."
+  },
+  {
+   "slot": 9,
+   "lat": "ma de77katch 3lina",
+   "ar": "ما ضحكاتش علينا",
+   "en": "She didn't make fun of us."
+  },
+  {
+   "slot": 10,
+   "lat": "de77ekna 3la khuya bezzaf",
+   "ar": "ضحكنا على خويا بزاف",
+   "en": "We made fun of my brother a lot."
+  },
+  {
+   "slot": 11,
+   "lat": "ma de77eknach 3la l-kbar",
+   "ar": "ما ضحكناش على الكبار",
+   "en": "We didn't make fun of the adults."
+  },
+  {
+   "slot": 12,
+   "lat": "de77ektu 3la l-weld f s-salon",
+   "ar": "ضحكتو على الولد فالصالون",
+   "en": "You (pl.) made fun of the boy in the living room."
+  },
+  {
+   "slot": 13,
+   "lat": "ma de77ektuch 3lia",
+   "ar": "ما ضحكتوش عليا",
+   "en": "You (pl.) didn't make fun of me."
+  },
+  {
+   "slot": 14,
+   "lat": "de77ku 3la khuya kaml",
+   "ar": "ضحكو على خويا كامل",
+   "en": "They all made fun of my brother."
+  },
+  {
+   "slot": 15,
+   "lat": "ma de77kuch 3la t-tbib",
+   "ar": "ما ضحكوش على الطبيب",
+   "en": "They didn't make fun of the doctor."
+  },
+  {
+   "slot": 16,
+   "lat": "kande77ek 3la 3emmi kul nhar",
+   "ar": "كنضحك على عمي كل نهار",
+   "en": "I make fun of my uncle every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kande77ekch 3la n-nas",
+   "ar": "ما كنضحكش على الناس",
+   "en": "I don't make fun of people."
+  },
+  {
+   "slot": 18,
+   "lat": "katde77ek 3la weldek bezzaf",
+   "ar": "كتضحك على ولدك بزاف",
+   "en": "You make fun of your son a lot."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katde77ekch 3la l-qism",
+   "ar": "ما كتضحكش على القسم",
+   "en": "You don't make fun of the class."
+  },
+  {
+   "slot": 20,
+   "lat": "katde77ki 3la kulchi f d-dar",
+   "ar": "كتضحكي على كلشي فالدار",
+   "en": "You (f.) make fun of everyone at home."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katde77kich 3la khuya",
+   "ar": "ما كتضحكيش على خويا",
+   "en": "You (f.) don't make fun of my brother."
+  },
+  {
+   "slot": 22,
+   "lat": "kayde77ek 3la l-wlad b l-hdra",
+   "ar": "كيضحك على الولاد بالهدرة",
+   "en": "He makes fun of the children with his talk."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayde77ekch 3la l-mrid",
+   "ar": "ما كيضحكش على المريض",
+   "en": "He doesn't make fun of the patient."
+  },
+  {
+   "slot": 24,
+   "lat": "katde77ek 3la khti f l-khdma",
+   "ar": "كتضحك على ختي فالخدمة",
+   "en": "She makes fun of my sister at work."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katde77ekch 3la weldha",
+   "ar": "ما كتضحكش على ولدها",
+   "en": "She doesn't make fun of her son."
+  },
+  {
+   "slot": 26,
+   "lat": "kande77ku 3la kulchi kul nhar",
+   "ar": "كنضحكو على كلشي كل نهار",
+   "en": "We make fun of everyone every day."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kande77kuch 3la t-tlamed",
+   "ar": "ما كنضحكوش على التلاميذ",
+   "en": "We don't make fun of the students."
+  },
+  {
+   "slot": 28,
+   "lat": "katde77ku 3la l-wlad f d-dar",
+   "ar": "كتضحكو على الولاد فالدار",
+   "en": "You (pl.) make fun of the children at home."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katde77kuch 3la 3emmi",
+   "ar": "ما كتضحكوش على عمي",
+   "en": "You (pl.) don't make fun of my uncle."
+  },
+  {
+   "slot": 30,
+   "lat": "kayde77ku 3lia bezzaf",
+   "ar": "كيضحكو عليا بزاف",
+   "en": "They make fun of me a lot."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayde77kuch 3lik",
+   "ar": "ما كيضحكوش عليك",
+   "en": "They don't make fun of you."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nde77ek 3la khuya ghedda",
+   "ar": "غادي نضحك على خويا غدا",
+   "en": "I'm going to make fun of my brother tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nde77ek 3la l-mrid",
+   "ar": "ما غاديش نضحك على المريض",
+   "en": "I'm not going to make fun of the patient."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tde77ek 3la l-qism kaml",
+   "ar": "غادي تضحك على القسم كامل",
+   "en": "You will make fun of the whole class."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tde77ek 3la weldek",
+   "ar": "ما غاديش تضحك على ولدك",
+   "en": "You won't make fun of your son."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tde77ki 3la l-kbar f s-salon",
+   "ar": "غادي تضحكي على الكبار فالصالون",
+   "en": "You (f.) will make fun of the adults in the living room."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tde77ki 3la khti",
+   "ar": "ما غاديش تضحكي على ختي",
+   "en": "You (f.) won't make fun of my sister."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yde77ek 3la t-tlamed ghedda",
+   "ar": "غادي يضحك على التلاميذ غدا",
+   "en": "He will make fun of the students tomorrow."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yde77ek 3la 3emmi",
+   "ar": "ما غاديش يضحك على عمي",
+   "en": "He won't make fun of my uncle."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tde77ek 3la weldha ghedda",
+   "ar": "غادي تضحك على ولدها غدا",
+   "en": "She will make fun of her son tomorrow."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tde77ek 3la l-mrida",
+   "ar": "ما غاديش تضحك على المريضة",
+   "en": "She won't make fun of the patient."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nde77ku 3la kulchi",
+   "ar": "غادي نضحكو على كلشي",
+   "en": "We will make fun of everyone."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nde77ku 3la l-wlad",
+   "ar": "ما غاديش نضحكو على الولاد",
+   "en": "We won't make fun of the children."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tde77ku 3la khuya bezzaf",
+   "ar": "غادي تضحكو على خويا بزاف",
+   "en": "You (pl.) will make fun of my brother a lot."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tde77ku 3la n-nas",
+   "ar": "ما غاديش تضحكو على الناس",
+   "en": "You (pl.) won't make fun of people."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yde77ku 3la l-weld bezzaf",
+   "ar": "غادي يضحكو على الولد بزاف",
+   "en": "They will make fun of the boy a lot."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yde77ku 3lina",
+   "ar": "ما غاديش يضحكو علينا",
+   "en": "They won't make fun of us."
+  }
+ ],
+ "7ellel": [
+  {
+   "slot": 0,
+   "lat": "7ellelt l-qadiya b3d l-ders",
+   "ar": "حللت القضية بعد الدرس",
+   "en": "I analyzed the case after the lesson."
+  },
+  {
+   "slot": 1,
+   "lat": "ma 7elleltch l-khbar l-yum",
+   "ar": "ما حللتش الخبر اليوم",
+   "en": "I didn't analyze the news today."
+  },
+  {
+   "slot": 2,
+   "lat": "7ellelti l-7wayj mzyan",
+   "ar": "حللتي الحوايج مزيان",
+   "en": "You (m.) analyzed the things well."
+  },
+  {
+   "slot": 3,
+   "lat": "ma 7elleltich l-mushkil bare7",
+   "ar": "ما حللتيش المشكل البارح",
+   "en": "You (m.) didn't analyze the problem yesterday."
+  },
+  {
+   "slot": 4,
+   "lat": "7ellelti had l-klma f l-qism",
+   "ar": "حللتي هاد الكلمة فالقسم",
+   "en": "You (f.) analyzed this word in class."
+  },
+  {
+   "slot": 5,
+   "lat": "ma 7elleltich l-khdma kaml",
+   "ar": "ما حللتيش الخدمة كامل",
+   "en": "You (f.) didn't analyze the whole job."
+  },
+  {
+   "slot": 6,
+   "lat": "7ellel had l-fursa bkri",
+   "ar": "حلل هاد الفرصة بكري",
+   "en": "He analyzed this opportunity early."
+  },
+  {
+   "slot": 7,
+   "lat": "ma 7ellelch had l-hdra",
+   "ar": "ما حللش هاد الهدرة",
+   "en": "He didn't analyze this talk."
+  },
+  {
+   "slot": 8,
+   "lat": "7ellelat l-qisa f l-mdrasa",
+   "ar": "حللات القصة فالمدرسة",
+   "en": "She analyzed the story at school."
+  },
+  {
+   "slot": 9,
+   "lat": "ma 7ellelatch n-natija 7tta l-yum",
+   "ar": "ما حللاتش النتيجة حتى اليوم",
+   "en": "She didn't analyze the result until today."
+  },
+  {
+   "slot": 10,
+   "lat": "7ellelna l-khbar f d-dar",
+   "ar": "حللنا الخبر فالدار",
+   "en": "We analyzed the news at home."
+  },
+  {
+   "slot": 11,
+   "lat": "ma 7ellelnach l-match bare7",
+   "ar": "ما حللناش الماتش البارح",
+   "en": "We didn't analyze the match yesterday."
+  },
+  {
+   "slot": 12,
+   "lat": "7elleltu l-ders kaml",
+   "ar": "حللتو الدرس كامل",
+   "en": "You (pl.) analyzed the whole lesson."
+  },
+  {
+   "slot": 13,
+   "lat": "ma 7elleltuch t-tswira mzyan",
+   "ar": "ما حللتوش التصويرة مزيان",
+   "en": "You (pl.) didn't analyze the picture well."
+  },
+  {
+   "slot": 14,
+   "lat": "7ellelu l-khdma dyalna f l-mktab",
+   "ar": "حللو الخدمة ديالنا فالمكتب",
+   "en": "They analyzed our work in the office."
+  },
+  {
+   "slot": 15,
+   "lat": "ma 7elleluch l-mushkil dyalhum",
+   "ar": "ما حللوش المشكل ديالهم",
+   "en": "They didn't analyze their problem."
+  },
+  {
+   "slot": 16,
+   "lat": "kan7ellel l-khbar kul nhar",
+   "ar": "كنحلل الخبر كل نهار",
+   "en": "I analyze the news every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kan7ellelch l-match kul sebt",
+   "ar": "ما كنحللش الماتش كل سبت",
+   "en": "I don't analyze the match every Saturday."
+  },
+  {
+   "slot": 18,
+   "lat": "kat7ellel l-qisa f l-qism",
+   "ar": "كتحلل القصة فالقسم",
+   "en": "You (m.) analyze the story in class."
+  },
+  {
+   "slot": 19,
+   "lat": "ma kat7ellelch l-mushkil mzyan",
+   "ar": "ما كتحللش المشكل مزيان",
+   "en": "You (m.) don't analyze the problem well."
+  },
+  {
+   "slot": 20,
+   "lat": "kat7elleli l-7wayj kul sba7",
+   "ar": "كتحللي الحوايج كل صباح",
+   "en": "You (f.) analyze things every morning."
+  },
+  {
+   "slot": 21,
+   "lat": "ma kat7ellelich l-khbar f l-mdrasa",
+   "ar": "ما كتحلليش الخبر فالمدرسة",
+   "en": "You (f.) don't analyze the news at school."
+  },
+  {
+   "slot": 22,
+   "lat": "kay7ellel n-natija m3a t-tbib",
+   "ar": "كيحلل النتيجة مع الطبيب",
+   "en": "He analyzes the result with the doctor."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kay7ellelch l-hdra dyalk",
+   "ar": "ما كيحللش الهدرة ديالك",
+   "en": "He doesn't analyze your talk."
+  },
+  {
+   "slot": 24,
+   "lat": "kat7ellel l-klma b chwiya",
+   "ar": "كتحلل الكلمة بشوية",
+   "en": "She analyzes the word slowly."
+  },
+  {
+   "slot": 25,
+   "lat": "ma kat7ellelch l-fursa dyalha",
+   "ar": "ما كتحللش الفرصة ديالها",
+   "en": "She doesn't analyze her opportunity."
+  },
+  {
+   "slot": 26,
+   "lat": "kan7ellelu l-ders kul jem3a",
+   "ar": "كنحللو الدرس كل جمعة",
+   "en": "We analyze the lesson every Friday."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kan7elleluch l-qisa kaml",
+   "ar": "ما كنحللوش القصة كامل",
+   "en": "We don't analyze the whole story."
+  },
+  {
+   "slot": 28,
+   "lat": "kat7ellelu l-match mzyan",
+   "ar": "كتحللو الماتش مزيان",
+   "en": "You (pl.) analyze the match well."
+  },
+  {
+   "slot": 29,
+   "lat": "ma kat7elleluch l-7wayj b3d l-khdma",
+   "ar": "ما كتحللوش الحوايج بعد الخدمة",
+   "en": "You (pl.) don't analyze things after work."
+  },
+  {
+   "slot": 30,
+   "lat": "kay7ellelu l-khbar f l-qehwa",
+   "ar": "كيحللو الخبر فالقهوة",
+   "en": "They analyze the news at the cafe."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kay7elleluch l-mushkil bezzaf",
+   "ar": "ما كيحللوش المشكل بزاف",
+   "en": "They don't analyze the problem much."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi n7ellel l-ders ghedda",
+   "ar": "غادي نحلل الدرس غدا",
+   "en": "I'm going to analyze the lesson tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich n7ellel l-match l-yum",
+   "ar": "ما غاديش نحلل الماتش اليوم",
+   "en": "I'm not going to analyze the match today."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi t7ellel n-natija b3d chwiya",
+   "ar": "غادي تحلل النتيجة بعد شوية",
+   "en": "You (m.) are going to analyze the result in a little while."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich t7ellel l-mushkil dyalna",
+   "ar": "ما غاديش تحلل المشكل ديالنا",
+   "en": "You (m.) are not going to analyze our problem."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi t7elleli l-7wayj m3a khuya",
+   "ar": "غادي تحللي الحوايج مع خويا",
+   "en": "You (f.) are going to analyze things with my brother."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich t7elleli l-khbar bkri",
+   "ar": "ما غاديش تحللي الخبر بكري",
+   "en": "You (f.) are not going to analyze the news early."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi y7ellel l-match kaml ghedda",
+   "ar": "غادي يحلل الماتش كامل غدا",
+   "en": "He is going to analyze the whole match tomorrow."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich y7ellel had t-tswira",
+   "ar": "ما غاديش يحلل هاد التصويرة",
+   "en": "He is not going to analyze this picture."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi t7ellel l-fursa b3d l-khdma",
+   "ar": "غادي تحلل الفرصة بعد الخدمة",
+   "en": "She is going to analyze the opportunity after work."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich t7ellel l-klma bezzaf",
+   "ar": "ما غاديش تحلل الكلمة بزاف",
+   "en": "She is not going to analyze the word a lot."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi n7ellelu l-qadiya f s-sba7",
+   "ar": "غادي نحللو القضية فالصباح",
+   "en": "We are going to analyze the case in the morning."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich n7ellelu l-ders l-yum",
+   "ar": "ما غاديش نحللو الدرس اليوم",
+   "en": "We are not going to analyze the lesson today."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi t7ellelu n-natija f l-qism",
+   "ar": "غادي تحللو النتيجة فالقسم",
+   "en": "You (pl.) are going to analyze the result in class."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich t7ellelu l-match ghedda",
+   "ar": "ما غاديش تحللو الماتش غدا",
+   "en": "You (pl.) are not going to analyze the match tomorrow."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi y7ellelu l-mushkil b3d l-match",
+   "ar": "غادي يحللو المشكل بعد الماتش",
+   "en": "They are going to analyze the problem after the match."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich y7ellelu l-khbar 7tta ghedda",
+   "ar": "ما غاديش يحللو الخبر حتى غدا",
+   "en": "They are not going to analyze the news until tomorrow."
+  }
+ ],
+ "tqelleq": [
+  {
+   "slot": 0,
+   "lat": "tqelleqt mn l-khdma bare7",
+   "ar": "تقلقت من الخدمة البارح",
+   "en": "I got upset about work yesterday."
+  },
+  {
+   "slot": 1,
+   "lat": "ma tqelleqtch mn l-match",
+   "ar": "ما تقلقتش من الماتش",
+   "en": "I didn't get upset about the match."
+  },
+  {
+   "slot": 2,
+   "lat": "tqelleqti mn khuya bezzaf",
+   "ar": "تقلقتي من خويا بزاف",
+   "en": "You (m.) got very upset at my brother."
+  },
+  {
+   "slot": 3,
+   "lat": "ma tqelleqtich mn had l-klma",
+   "ar": "ما تقلقتيش من هاد الكلمة",
+   "en": "You (m.) didn't get upset about this word."
+  },
+  {
+   "slot": 4,
+   "lat": "tqelleqti mn l-hdra dyalu",
+   "ar": "تقلقتي من الهدرة ديالو",
+   "en": "You (f.) got upset about his talk."
+  },
+  {
+   "slot": 5,
+   "lat": "ma tqelleqtich mn l-mushkil",
+   "ar": "ما تقلقتيش من المشكل",
+   "en": "You (f.) didn't get upset about the problem."
+  },
+  {
+   "slot": 6,
+   "lat": "tqelleq mn t-tbib bezzaf",
+   "ar": "تقلق من الطبيب بزاف",
+   "en": "He got very upset at the doctor."
+  },
+  {
+   "slot": 7,
+   "lat": "ma tqelleqch mn l-khbar",
+   "ar": "ما تقلقش من الخبر",
+   "en": "He didn't get upset about the news."
+  },
+  {
+   "slot": 8,
+   "lat": "tqellqat mn weldha",
+   "ar": "تقلقات من ولدها",
+   "en": "She got upset at her son."
+  },
+  {
+   "slot": 9,
+   "lat": "ma tqellqatch f l-mdrasa",
+   "ar": "ما تقلقاتش فالمدرسة",
+   "en": "She didn't get upset at school."
+  },
+  {
+   "slot": 10,
+   "lat": "tqelleqna bezzaf f l-match",
+   "ar": "تقلقنا بزاف فالماتش",
+   "en": "We got very upset at the match."
+  },
+  {
+   "slot": 11,
+   "lat": "ma tqelleqnach mn l-khdma",
+   "ar": "ما تقلقناش من الخدمة",
+   "en": "We didn't get upset about work."
+  },
+  {
+   "slot": 12,
+   "lat": "tqelleqtu mn l-ders kaml",
+   "ar": "تقلقتو من الدرس كامل",
+   "en": "You (pl.) got upset about the whole lesson."
+  },
+  {
+   "slot": 13,
+   "lat": "ma tqelleqtuch mn khbar bare7",
+   "ar": "ما تقلقتوش من خبر البارح",
+   "en": "You (pl.) didn't get upset about yesterday's news."
+  },
+  {
+   "slot": 14,
+   "lat": "tqellqu mn l-bolis f s-suq",
+   "ar": "تقلقو من البوليس فالسوق",
+   "en": "They got upset at the police in the market."
+  },
+  {
+   "slot": 15,
+   "lat": "ma tqellquch mn 3emmi",
+   "ar": "ما تقلقوش من عمي",
+   "en": "They didn't get upset at my uncle."
+  },
+  {
+   "slot": 16,
+   "lat": "kantqelleq mn l-kar kul nhar",
+   "ar": "كنتقلق من الكار كل نهار",
+   "en": "I get upset at the bus every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kantqelleqch mn khuya",
+   "ar": "ما كنتقلقش من خويا",
+   "en": "I don't get upset at my brother."
+  },
+  {
+   "slot": 18,
+   "lat": "kattqelleq mn l-khdma bezzaf",
+   "ar": "كتتقلق من الخدمة بزاف",
+   "en": "You (m.) get very upset about work."
+  },
+  {
+   "slot": 19,
+   "lat": "ma kattqelleqch mn n-nas",
+   "ar": "ما كتتقلقش من الناس",
+   "en": "You (m.) don't get upset at people."
+  },
+  {
+   "slot": 20,
+   "lat": "kattqellqi mn weldek kul nhar",
+   "ar": "كتتقلقي من ولدك كل نهار",
+   "en": "You (f.) get upset at your son every day."
+  },
+  {
+   "slot": 21,
+   "lat": "ma kattqellqich mn l-7wayj",
+   "ar": "ما كتتقلقيش من الحوايج",
+   "en": "You (f.) don't get upset about things."
+  },
+  {
+   "slot": 22,
+   "lat": "kaytqelleq mn l-qism dyalu",
+   "ar": "كيتقلق من القسم ديالو",
+   "en": "He gets upset about his class."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaytqelleqch mn l-bard",
+   "ar": "ما كيتقلقش من البرد",
+   "en": "He doesn't get upset about the cold."
+  },
+  {
+   "slot": 24,
+   "lat": "kattqelleq mn l-match kul jem3a",
+   "ar": "كتتقلق من الماتش كل جمعة",
+   "en": "She gets upset about the match every Friday."
+  },
+  {
+   "slot": 25,
+   "lat": "ma kattqelleqch mn l-khbar",
+   "ar": "ما كتتقلقش من الخبر",
+   "en": "She doesn't get upset about the news."
+  },
+  {
+   "slot": 26,
+   "lat": "kantqellqu mn l-hdra dyal 3emmi",
+   "ar": "كنتقلقو من الهدرة ديال عمي",
+   "en": "We get upset about my uncle's talk."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kantqellquch mn l-qism",
+   "ar": "ما كنتقلقوش من القسم",
+   "en": "We don't get upset about class."
+  },
+  {
+   "slot": 28,
+   "lat": "kattqellqu mn t-tran bezzaf",
+   "ar": "كتتقلقو من الطران بزاف",
+   "en": "You (pl.) get very upset at the train."
+  },
+  {
+   "slot": 29,
+   "lat": "ma kattqellquch mn l-ders",
+   "ar": "ما كتتقلقوش من الدرس",
+   "en": "You (pl.) don't get upset about the lesson."
+  },
+  {
+   "slot": 30,
+   "lat": "kaytqellqu mn l-khdma f s-sba7",
+   "ar": "كيتقلقو من الخدمة فالصباح",
+   "en": "They get upset about work in the morning."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaytqellquch mn wladek",
+   "ar": "ما كيتقلقوش من ولادك",
+   "en": "They don't get upset at your children."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi ntqelleq mn l-khdma ghedda",
+   "ar": "غادي نتقلق من الخدمة غدا",
+   "en": "I'm going to get upset about work tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich ntqelleq 3la had l-weld",
+   "ar": "ما غاديش نتقلق على هاد الولد",
+   "en": "I'm not going to get upset at this boy."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi ttqelleq mn l-match ghedda",
+   "ar": "غادي تتقلق من الماتش غدا",
+   "en": "You (m.) are going to get upset about the match tomorrow."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich ttqelleq mni l-yum",
+   "ar": "ما غاديش تتقلق مني اليوم",
+   "en": "You (m.) are not going to get upset at me today."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi ttqellqi mn l-mdrasa",
+   "ar": "غادي تتقلقي من المدرسة",
+   "en": "You (f.) are going to get upset about school."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich ttqellqi 3la khuya",
+   "ar": "ما غاديش تتقلقي على خويا",
+   "en": "You (f.) are not going to get upset at my brother."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ytqelleq mlli ychuf n-nmra",
+   "ar": "غادي يتقلق ملي يشوف النمرة",
+   "en": "He is going to get upset when he sees the grade."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ytqelleq b3d l-match",
+   "ar": "ما غاديش يتقلق بعد الماتش",
+   "en": "He is not going to get upset after the match."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi ttqelleq mn l-khdma dyalha",
+   "ar": "غادي تتقلق من الخدمة ديالها",
+   "en": "She is going to get upset about her work."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich ttqelleq mn l-hdra",
+   "ar": "ما غاديش تتقلق من الهدرة",
+   "en": "She is not going to get upset about the talk."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi ntqellqu mn t-tran",
+   "ar": "غادي نتقلقو من الطران",
+   "en": "We are going to get upset at the train."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich ntqellqu mn l-mushkil",
+   "ar": "ما غاديش نتقلقو من المشكل",
+   "en": "We are not going to get upset about the problem."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi ttqellqu mn n-nmra",
+   "ar": "غادي تتقلقو من النمرة",
+   "en": "You (pl.) are going to get upset about the grade."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich ttqellqu f d-dar",
+   "ar": "ما غاديش تتقلقو فالدار",
+   "en": "You (pl.) are not going to get upset at home."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ytqellqu mn l-kar",
+   "ar": "غادي يتقلقو من الكار",
+   "en": "They are going to get upset at the bus."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ytqellqu 3la wladek",
+   "ar": "ما غاديش يتقلقو على ولادك",
+   "en": "They are not going to get upset at your children."
+  }
+ ],
+ "sedde3": [
+  {
+   "slot": 0,
+   "lat": "sedde3t khuya f d-dar",
+   "ar": "صدعت خويا فالدار",
+   "en": "I annoyed my brother at home."
+  },
+  {
+   "slot": 1,
+   "lat": "ma sedde3tch l-weld",
+   "ar": "ما صدعتش الولد",
+   "en": "I didn't annoy the boy."
+  },
+  {
+   "slot": 2,
+   "lat": "sedde3ti khti bare7",
+   "ar": "صدعتي ختي البارح",
+   "en": "You (m.) annoyed my sister yesterday."
+  },
+  {
+   "slot": 3,
+   "lat": "ma sedde3tich 3emmi l-yum",
+   "ar": "ما صدعتيش عمي اليوم",
+   "en": "You (m.) didn't annoy my uncle today."
+  },
+  {
+   "slot": 4,
+   "lat": "sedde3ti weldek b l-hdra",
+   "ar": "صدعتي ولدك بالهدرة",
+   "en": "You (f.) annoyed your son with talk."
+  },
+  {
+   "slot": 5,
+   "lat": "ma sedde3tich l-bolis",
+   "ar": "ما صدعتيش البوليس",
+   "en": "You (f.) didn't annoy the police."
+  },
+  {
+   "slot": 6,
+   "lat": "sedde3 l-qism kaml",
+   "ar": "صدع القسم كامل",
+   "en": "He annoyed the whole class."
+  },
+  {
+   "slot": 7,
+   "lat": "ma sedde3ch khuya bezzaf",
+   "ar": "ما صدعش خويا بزاف",
+   "en": "He didn't annoy my brother much."
+  },
+  {
+   "slot": 8,
+   "lat": "sedd3at 3emmi f s-sba7",
+   "ar": "صدعات عمي فالصباح",
+   "en": "She annoyed my uncle in the morning."
+  },
+  {
+   "slot": 9,
+   "lat": "ma sedd3atch t-tbib",
+   "ar": "ما صدعاتش الطبيب",
+   "en": "She didn't annoy the doctor."
+  },
+  {
+   "slot": 10,
+   "lat": "sedde3na l-kelb dyalu",
+   "ar": "صدعنا الكلب ديالو",
+   "en": "We annoyed his dog."
+  },
+  {
+   "slot": 11,
+   "lat": "ma sedde3nach khuya f l-match",
+   "ar": "ما صدعناش خويا فالماتش",
+   "en": "We didn't annoy my brother at the match."
+  },
+  {
+   "slot": 12,
+   "lat": "sedde3tu n-nas f l-qehwa",
+   "ar": "صدعتو الناس فالقهوة",
+   "en": "You (pl.) annoyed the people in the cafe."
+  },
+  {
+   "slot": 13,
+   "lat": "ma sedde3tuch khti bare7",
+   "ar": "ما صدعتوش ختي البارح",
+   "en": "You (pl.) didn't annoy my sister yesterday."
+  },
+  {
+   "slot": 14,
+   "lat": "sedd3u l-qism dyalna",
+   "ar": "صدعو القسم ديالنا",
+   "en": "They annoyed our class."
+  },
+  {
+   "slot": 15,
+   "lat": "ma sedd3uch 3emmi bezzaf",
+   "ar": "ما صدعوش عمي بزاف",
+   "en": "They didn't annoy my uncle a lot."
+  },
+  {
+   "slot": 16,
+   "lat": "kansedde3 khuya kul nhar",
+   "ar": "كنصدع خويا كل نهار",
+   "en": "I annoy my brother every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kansedde3ch n-nas f l-khdma",
+   "ar": "ما كنصدعش الناس فالخدمة",
+   "en": "I don't annoy people at work."
+  },
+  {
+   "slot": 18,
+   "lat": "katsedde3 weldek kul sba7",
+   "ar": "كتصدع ولدك كل صباح",
+   "en": "You (m.) annoy your son every morning."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katsedde3ch l-qism",
+   "ar": "ما كتصدعش القسم",
+   "en": "You (m.) don't annoy the class."
+  },
+  {
+   "slot": 20,
+   "lat": "katsedd3i l-kelb dyalna bezzaf",
+   "ar": "كتصدعي الكلب ديالنا بزاف",
+   "en": "You (f.) annoy our dog a lot."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katsedd3ich khti",
+   "ar": "ما كتصدعيش ختي",
+   "en": "You (f.) don't annoy my sister."
+  },
+  {
+   "slot": 22,
+   "lat": "kaysedde3 3emmi f d-dar",
+   "ar": "كيصدع عمي فالدار",
+   "en": "He annoys my uncle at home."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaysedde3ch l-weld dyalu",
+   "ar": "ما كيصدعش الولد ديالو",
+   "en": "He doesn't annoy his son."
+  },
+  {
+   "slot": 24,
+   "lat": "katsedde3 khuya b l-hdra",
+   "ar": "كتصدع خويا بالهدرة",
+   "en": "She annoys my brother with talk."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katsedde3ch t-tbib",
+   "ar": "ما كتصدعش الطبيب",
+   "en": "She doesn't annoy the doctor."
+  },
+  {
+   "slot": 26,
+   "lat": "kansedd3u l-kelb kul nhar",
+   "ar": "كنصدعو الكلب كل نهار",
+   "en": "We annoy the dog every day."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kansedd3uch khuya bezzaf",
+   "ar": "ما كنصدعوش خويا بزاف",
+   "en": "We don't annoy my brother much."
+  },
+  {
+   "slot": 28,
+   "lat": "katsedd3u 3emmi f l-qehwa",
+   "ar": "كتصدعو عمي فالقهوة",
+   "en": "You (pl.) annoy my uncle at the cafe."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katsedd3uch khti f d-dar",
+   "ar": "ما كتصدعوش ختي فالدار",
+   "en": "You (pl.) don't annoy my sister at home."
+  },
+  {
+   "slot": 30,
+   "lat": "kaysedd3u n-nas f s-suq",
+   "ar": "كيصدعو الناس فالسوق",
+   "en": "They annoy people in the market."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaysedd3uch l-kelb",
+   "ar": "ما كيصدعوش الكلب",
+   "en": "They don't annoy the dog."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nsedde3 khuya ghedda",
+   "ar": "غادي نصدع خويا غدا",
+   "en": "I'm going to annoy my brother tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nsedde3 l-weld",
+   "ar": "ما غاديش نصدع الولد",
+   "en": "I'm not going to annoy the boy."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tsedde3 khti b3d l-ders",
+   "ar": "غادي تصدع ختي بعد الدرس",
+   "en": "You (m.) are going to annoy my sister after class."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tsedde3 l-qism",
+   "ar": "ما غاديش تصدع القسم",
+   "en": "You (m.) are not going to annoy the class."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tsedd3i khuya f l-match",
+   "ar": "غادي تصدعي خويا فالماتش",
+   "en": "You (f.) are going to annoy my brother at the match."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tsedd3i weldek",
+   "ar": "ما غاديش تصدعي ولدك",
+   "en": "You (f.) are not going to annoy your son."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ysedde3 3emmi 7tta l-lil",
+   "ar": "غادي يصدع عمي حتى الليل",
+   "en": "He is going to annoy my uncle until night."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ysedde3 khuya",
+   "ar": "ما غاديش يصدع خويا",
+   "en": "He is not going to annoy my brother."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tsedde3 l-weld f d-dar",
+   "ar": "غادي تصدع الولد فالدار",
+   "en": "She is going to annoy the boy at home."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tsedde3 khti ghedda",
+   "ar": "ما غاديش تصدع ختي غدا",
+   "en": "She is not going to annoy my sister tomorrow."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nsedd3u l-qism kaml",
+   "ar": "غادي نصدعو القسم كامل",
+   "en": "We are going to annoy the whole class."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nsedd3u t-tbib",
+   "ar": "ما غاديش نصدعو الطبيب",
+   "en": "We are not going to annoy the doctor."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tsedd3u khuya f l-mdrasa",
+   "ar": "غادي تصدعو خويا فالمدرسة",
+   "en": "You (pl.) are going to annoy my brother at school."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tsedd3u l-kelb",
+   "ar": "ما غاديش تصدعو الكلب",
+   "en": "You (pl.) are not going to annoy the dog."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ysedd3u l-weld b l-hdra",
+   "ar": "غادي يصدعو الولد بالهدرة",
+   "en": "They are going to annoy the boy with talk."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ysedd3u 3emmi ghedda",
+   "ar": "ما غاديش يصدعو عمي غدا",
+   "en": "They are not going to annoy my uncle tomorrow."
+  }
+ ],
+ "seffeq": [
+  {
+   "slot": 0,
+   "lat": "seffeqt bezzaf f l-7efla",
+   "ar": "صفقت بزاف فالحفلة",
+   "en": "I applauded a lot at the party."
+  },
+  {
+   "slot": 1,
+   "lat": "ma seffeqtch f l-match",
+   "ar": "ما صفقتش فالماتش",
+   "en": "I didn't applaud at the match."
+  },
+  {
+   "slot": 2,
+   "lat": "seffeqti mzyan f l-7efla",
+   "ar": "صفقتي مزيان فالحفلة",
+   "en": "You (m.) applauded well at the party."
+  },
+  {
+   "slot": 3,
+   "lat": "ma seffeqtich b3d l-match",
+   "ar": "ما صفقتيش بعد الماتش",
+   "en": "You (m.) didn't applaud after the match."
+  },
+  {
+   "slot": 4,
+   "lat": "seffeqti l weldek f l-mdrasa",
+   "ar": "صفقتي لولدك فالمدرسة",
+   "en": "You (f.) applauded your son at school."
+  },
+  {
+   "slot": 5,
+   "lat": "ma seffeqtich f l-7efla",
+   "ar": "ما صفقتيش فالحفلة",
+   "en": "You (f.) didn't applaud at the party."
+  },
+  {
+   "slot": 6,
+   "lat": "seffeq l khuya f l-qism",
+   "ar": "صفق لخويا فالقسم",
+   "en": "He applauded my brother in class."
+  },
+  {
+   "slot": 7,
+   "lat": "ma seffeqch l-yum f l-qism",
+   "ar": "ما صفقش اليوم فالقسم",
+   "en": "He didn't applaud today in class."
+  },
+  {
+   "slot": 8,
+   "lat": "seffqat l weldha f l-7efla",
+   "ar": "صفقات لولدها فالحفلة",
+   "en": "She applauded her son at the party."
+  },
+  {
+   "slot": 9,
+   "lat": "ma seffqatch bezzaf",
+   "ar": "ما صفقاتش بزاف",
+   "en": "She didn't applaud a lot."
+  },
+  {
+   "slot": 10,
+   "lat": "seffeqna l l-weld b3d l-ders",
+   "ar": "صفقنا للولد بعد الدرس",
+   "en": "We applauded the boy after class."
+  },
+  {
+   "slot": 11,
+   "lat": "ma seffeqnach b3d l-hdra",
+   "ar": "ما صفقناش بعد الهدرة",
+   "en": "We didn't applaud after the talk."
+  },
+  {
+   "slot": 12,
+   "lat": "seffeqtu bezzaf f l-qism",
+   "ar": "صفقتو بزاف فالقسم",
+   "en": "You (pl.) applauded a lot in class."
+  },
+  {
+   "slot": 13,
+   "lat": "ma seffeqtuch l khuya",
+   "ar": "ما صفقتوش لخويا",
+   "en": "You (pl.) didn't applaud my brother."
+  },
+  {
+   "slot": 14,
+   "lat": "seffqu l l-weld f l-mdrasa",
+   "ar": "صفقو للولد فالمدرسة",
+   "en": "They applauded the boy at school."
+  },
+  {
+   "slot": 15,
+   "lat": "ma seffquch f l-7efla",
+   "ar": "ما صفقوش فالحفلة",
+   "en": "They didn't applaud at the party."
+  },
+  {
+   "slot": 16,
+   "lat": "kanseffeq f kul 7efla",
+   "ar": "كنصفق فكل حفلة",
+   "en": "I applaud at every party."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanseffeqch f l-match",
+   "ar": "ما كنصفقش فالماتش",
+   "en": "I don't applaud at the match."
+  },
+  {
+   "slot": 18,
+   "lat": "katseffeq l weldek kul jem3a",
+   "ar": "كتصفق لولدك كل جمعة",
+   "en": "You (m.) applaud your son every Friday."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katseffeqch bezzaf",
+   "ar": "ما كتصفقش بزاف",
+   "en": "You (m.) don't applaud much."
+  },
+  {
+   "slot": 20,
+   "lat": "katseffqi f l-qism kul nhar",
+   "ar": "كتصفقي فالقسم كل نهار",
+   "en": "You (f.) applaud in class every day."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katseffqich f l-mdrasa",
+   "ar": "ما كتصفقيش فالمدرسة",
+   "en": "You (f.) don't applaud at school."
+  },
+  {
+   "slot": 22,
+   "lat": "kayseffeq l khuya b3d l-match",
+   "ar": "كيصفق لخويا بعد الماتش",
+   "en": "He applauds my brother after the match."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kayseffeqch kul nhar",
+   "ar": "ما كيصفقش كل نهار",
+   "en": "He doesn't applaud every day."
+  },
+  {
+   "slot": 24,
+   "lat": "katseffeq l weldha kul sba7",
+   "ar": "كتصفق لولدها كل صباح",
+   "en": "She applauds her son every morning."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katseffeqch f s-salon",
+   "ar": "ما كتصفقش فالصالون",
+   "en": "She doesn't applaud in the living room."
+  },
+  {
+   "slot": 26,
+   "lat": "kanseffqu l 3emmi kul nhar",
+   "ar": "كنصفقو لعمي كل نهار",
+   "en": "We applaud my uncle every day."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanseffquch f l-qism",
+   "ar": "ما كنصفقوش فالقسم",
+   "en": "We don't applaud in class."
+  },
+  {
+   "slot": 28,
+   "lat": "katseffqu f l-7efla kul sebt",
+   "ar": "كتصفقو فالحفلة كل سبت",
+   "en": "You (pl.) applaud at the party every Saturday."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katseffquch l khuya",
+   "ar": "ما كتصفقوش لخويا",
+   "en": "You (pl.) don't applaud my brother."
+  },
+  {
+   "slot": 30,
+   "lat": "kayseffqu bezzaf f l-match",
+   "ar": "كيصفقو بزاف فالماتش",
+   "en": "They applaud a lot at the match."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kayseffquch f s-sba7",
+   "ar": "ما كيصفقوش فالصباح",
+   "en": "They don't applaud in the morning."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nseffeq l khuya ghedda",
+   "ar": "غادي نصفق لخويا غدا",
+   "en": "I'm going to applaud my brother tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nseffeq f l-7efla",
+   "ar": "ما غاديش نصفق فالحفلة",
+   "en": "I'm not going to applaud at the party."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tseffeq bezzaf f l-match",
+   "ar": "غادي تصفق بزاف فالماتش",
+   "en": "You (m.) are going to applaud a lot at the match."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tseffeq l l-weld",
+   "ar": "ما غاديش تصفق للولد",
+   "en": "You (m.) are not going to applaud the boy."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tseffqi l weldek ghedda",
+   "ar": "غادي تصفقي لولدك غدا",
+   "en": "You (f.) are going to applaud your son tomorrow."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tseffqi f l-qism",
+   "ar": "ما غاديش تصفقي فالقسم",
+   "en": "You (f.) are not going to applaud in class."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi yseffeq l 3emmi f d-dar",
+   "ar": "غادي يصفق لعمي فالدار",
+   "en": "He is going to applaud my uncle at home."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich yseffeq b3d l-hdra",
+   "ar": "ما غاديش يصفق بعد الهدرة",
+   "en": "He is not going to applaud after the talk."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tseffeq l khti f l-mdrasa",
+   "ar": "غادي تصفق لختي فالمدرسة",
+   "en": "She is going to applaud my sister at school."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tseffeq l-yum",
+   "ar": "ما غاديش تصفق اليوم",
+   "en": "She is not going to applaud today."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nseffqu l l-weld f l-7efla",
+   "ar": "غادي نصفقو للولد فالحفلة",
+   "en": "We are going to applaud the boy at the party."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nseffqu l 3emmi",
+   "ar": "ما غاديش نصفقو لعمي",
+   "en": "We are not going to applaud my uncle."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tseffqu bezzaf ghedda",
+   "ar": "غادي تصفقو بزاف غدا",
+   "en": "You (pl.) are going to applaud a lot tomorrow."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tseffqu f l-mdrasa",
+   "ar": "ما غاديش تصفقو فالمدرسة",
+   "en": "You (pl.) are not going to applaud at school."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi yseffqu l khuya f s-sba7",
+   "ar": "غادي يصفقو لخويا فالصباح",
+   "en": "They are going to applaud my brother in the morning."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich yseffqu l-yum",
+   "ar": "ما غاديش يصفقو اليوم",
+   "en": "They are not going to applaud today."
+  }
+ ],
+ "tebbeq": [
+  {
+   "slot": 0,
+   "lat": "tebbeqt l-ders f l-khdma",
+   "ar": "طبقت الدرس فالخدمة",
+   "en": "I applied the lesson at work."
+  },
+  {
+   "slot": 1,
+   "lat": "ma tebbeqtch had l-fikra",
+   "ar": "ما طبقتش هاد الفكرة",
+   "en": "I didn't apply this idea."
+  },
+  {
+   "slot": 2,
+   "lat": "tebbeqti l-qanun mzyan",
+   "ar": "طبقتي القانون مزيان",
+   "en": "You (m.) applied the law well."
+  },
+  {
+   "slot": 3,
+   "lat": "ma tebbeqtich l-ders bare7",
+   "ar": "ما طبقتيش الدرس البارح",
+   "en": "You (m.) didn't apply the lesson yesterday."
+  },
+  {
+   "slot": 4,
+   "lat": "tebbeqti had l-fikra f d-dar",
+   "ar": "طبقتي هاد الفكرة فالدار",
+   "en": "You (f.) applied this idea at home."
+  },
+  {
+   "slot": 5,
+   "lat": "ma tebbeqtich l-qanun f l-mdrasa",
+   "ar": "ما طبقتيش القانون فالمدرسة",
+   "en": "You (f.) didn't apply the law at school."
+  },
+  {
+   "slot": 6,
+   "lat": "tebbeq l-fikra dyalu f l-mktab",
+   "ar": "طبق الفكرة ديالو فالمكتب",
+   "en": "He applied his idea in the office."
+  },
+  {
+   "slot": 7,
+   "lat": "ma tebbeqch l-qanun bezzaf",
+   "ar": "ما طبقش القانون بزاف",
+   "en": "He didn't apply the law much."
+  },
+  {
+   "slot": 8,
+   "lat": "tebbqat l-ders kaml",
+   "ar": "طبقات الدرس كامل",
+   "en": "She applied the whole lesson."
+  },
+  {
+   "slot": 9,
+   "lat": "ma tebbqatch l-ders dyalha",
+   "ar": "ما طبقاتش الدرس ديالها",
+   "en": "She didn't apply her lesson."
+  },
+  {
+   "slot": 10,
+   "lat": "tebbeqna l-qanun f l-qism",
+   "ar": "طبقنا القانون فالقسم",
+   "en": "We applied the law in class."
+  },
+  {
+   "slot": 11,
+   "lat": "ma tebbeqnach l-ders bkri",
+   "ar": "ما طبقناش الدرس بكري",
+   "en": "We didn't apply the lesson early."
+  },
+  {
+   "slot": 12,
+   "lat": "tebbeqtu l-fikra b3d chwiya",
+   "ar": "طبقتو الفكرة بعد شوية",
+   "en": "You (pl.) applied the idea after a while."
+  },
+  {
+   "slot": 13,
+   "lat": "ma tebbeqtuch l-qanun l-yum",
+   "ar": "ما طبقتوش القانون اليوم",
+   "en": "You (pl.) didn't apply the law today."
+  },
+  {
+   "slot": 14,
+   "lat": "tebbqu l-ders f l-mdrasa",
+   "ar": "طبقو الدرس فالمدرسة",
+   "en": "They applied the lesson at school."
+  },
+  {
+   "slot": 15,
+   "lat": "ma tebbquch l-fikra dyalna",
+   "ar": "ما طبقوش الفكرة ديالنا",
+   "en": "They didn't apply our idea."
+  },
+  {
+   "slot": 16,
+   "lat": "kantebbeq l-ders kul nhar",
+   "ar": "كنطبق الدرس كل نهار",
+   "en": "I apply the lesson every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kantebbeqch l-fikra f l-khdma",
+   "ar": "ما كنطبقش الفكرة فالخدمة",
+   "en": "I don't apply the idea at work."
+  },
+  {
+   "slot": 18,
+   "lat": "kattebbeq l-qanun f d-dar",
+   "ar": "كتطبق القانون فالدار",
+   "en": "You (m.) apply the law at home."
+  },
+  {
+   "slot": 19,
+   "lat": "ma kattebbeqch l-ders bezzaf",
+   "ar": "ما كتطبقش الدرس بزاف",
+   "en": "You (m.) don't apply the lesson much."
+  },
+  {
+   "slot": 20,
+   "lat": "kattebbqi l-fikra m3a weldek",
+   "ar": "كتطبقي الفكرة مع ولدك",
+   "en": "You (f.) apply the idea with your son."
+  },
+  {
+   "slot": 21,
+   "lat": "ma kattebbqich l-qanun kul nhar",
+   "ar": "ما كتطبقيش القانون كل نهار",
+   "en": "You (f.) don't apply the law every day."
+  },
+  {
+   "slot": 22,
+   "lat": "kaytebbeq l-ders f l-mktab",
+   "ar": "كيطبق الدرس فالمكتب",
+   "en": "He applies the lesson in the office."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaytebbeqch l-ders b3d l-match",
+   "ar": "ما كيطبقش الدرس بعد الماتش",
+   "en": "He doesn't apply the lesson after the match."
+  },
+  {
+   "slot": 24,
+   "lat": "kattebbeq l-fikra b chwiya",
+   "ar": "كتطبق الفكرة بشوية",
+   "en": "She applies the idea slowly."
+  },
+  {
+   "slot": 25,
+   "lat": "ma kattebbeqch l-ders m3a l-weld",
+   "ar": "ما كتطبقش الدرس مع الولد",
+   "en": "She doesn't apply the lesson with the boy."
+  },
+  {
+   "slot": 26,
+   "lat": "kantebbqu l-fikra kul jem3a",
+   "ar": "كنطبقو الفكرة كل جمعة",
+   "en": "We apply the idea every Friday."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kantebbquch l-ders f d-dar",
+   "ar": "ما كنطبقوش الدرس فالدار",
+   "en": "We don't apply the lesson at home."
+  },
+  {
+   "slot": 28,
+   "lat": "kattebbqu l-qanun m3a l-weld",
+   "ar": "كتطبقو القانون مع الولد",
+   "en": "You (pl.) apply the law with the boy."
+  },
+  {
+   "slot": 29,
+   "lat": "ma kattebbquch l-fikra bezzaf",
+   "ar": "ما كتطبقوش الفكرة بزاف",
+   "en": "You (pl.) don't apply the idea much."
+  },
+  {
+   "slot": 30,
+   "lat": "kaytebbqu l-ders f s-sba7",
+   "ar": "كيطبقو الدرس فالصباح",
+   "en": "They apply the lesson in the morning."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaytebbquch l-qanun f l-mdrasa",
+   "ar": "ما كيطبقوش القانون فالمدرسة",
+   "en": "They don't apply the law at school."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi ntebbeq l-fikra ghedda",
+   "ar": "غادي نطبق الفكرة غدا",
+   "en": "I'm going to apply the idea tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich ntebbeq l-qanun l-yum",
+   "ar": "ما غاديش نطبق القانون اليوم",
+   "en": "I'm not going to apply the law today."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi ttebbeq l-qanun b3d chwiya",
+   "ar": "غادي تطبق القانون بعد شوية",
+   "en": "You (m.) are going to apply the law in a little while."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich ttebbeq l-fikra dyalk",
+   "ar": "ما غاديش تطبق الفكرة ديالك",
+   "en": "You (m.) are not going to apply your idea."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi ttebbqi l-ders m3a khuya",
+   "ar": "غادي تطبقي الدرس مع خويا",
+   "en": "You (f.) are going to apply the lesson with my brother."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich ttebbqi l-qanun ghedda",
+   "ar": "ما غاديش تطبقي القانون غدا",
+   "en": "You (f.) are not going to apply the law tomorrow."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ytebbeq l-fikra f l-mdrasa",
+   "ar": "غادي يطبق الفكرة فالمدرسة",
+   "en": "He is going to apply the idea at school."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ytebbeq l-ders bkri",
+   "ar": "ما غاديش يطبق الدرس بكري",
+   "en": "He is not going to apply the lesson early."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi ttebbeq l-fikra dyalha b3d l-khdma",
+   "ar": "غادي تطبق الفكرة ديالها بعد الخدمة",
+   "en": "She is going to apply her idea after work."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich ttebbeq l-ders bezzaf",
+   "ar": "ما غاديش تطبق الدرس بزاف",
+   "en": "She is not going to apply the lesson much."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi ntebbqu l-qanun f d-dar",
+   "ar": "غادي نطبقو القانون فالدار",
+   "en": "We are going to apply the law at home."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich ntebbqu l-fikra bkri",
+   "ar": "ما غاديش نطبقو الفكرة بكري",
+   "en": "We are not going to apply the idea early."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi ttebbqu l-ders f s-sba7",
+   "ar": "غادي تطبقو الدرس فالصباح",
+   "en": "You (pl.) are going to apply the lesson in the morning."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich ttebbqu l-qanun kaml",
+   "ar": "ما غاديش تطبقو القانون كامل",
+   "en": "You (pl.) are not going to apply the whole law."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ytebbqu l-fikra m3a 3emmi",
+   "ar": "غادي يطبقو الفكرة مع عمي",
+   "en": "They are going to apply the idea with my uncle."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ytebbqu l-ders ghedda",
+   "ar": "ما غاديش يطبقو الدرس غدا",
+   "en": "They are not going to apply the lesson tomorrow."
+  }
  ]
 }
