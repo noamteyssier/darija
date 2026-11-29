@@ -419,26 +419,6 @@
    "en": "You are going to be absent from school tomorrow."
   }
  ],
- "seqqet": [
-  {
-   "slot": 0,
-   "lat": "seqqetti l-7emel f sbitar",
-   "ar": "سقطتي الحمل فسبيطار",
-   "en": "You aborted the pregnancy in the hospital."
-  },
-  {
-   "slot": 1,
-   "lat": "f had l-3iyada kayseqqtu l-7emel",
-   "ar": "فهاد العيادة كيسقطو الحمل",
-   "en": "In this clinic they abort pregnancies."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi nseqqtu l-7emel ila kan khatar",
-   "ar": "غادي نسقطو الحمل إلا كان خطر",
-   "en": "We will abort the pregnancy if there is danger."
-  }
- ],
  "qbel": [
   {
    "slot": 0,
@@ -2439,26 +2419,6 @@
    "en": "I'm going to clean the house's pipe tomorrow."
   }
  ],
- "khneq": [
-  {
-   "slot": 0,
-   "lat": "l-qadus khenqat l-bare7",
-   "ar": "القادوس خنقات البارح",
-   "en": "The pipe got clogged yesterday."
-  },
-  {
-   "slot": 1,
-   "lat": "l-wasakh kaykhneq l-qadus dima",
-   "ar": "الوسخ كيخنق القادوس ديما",
-   "en": "The dirt always clogs the pipe."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi nkhneq l-qadus b had l-wasakh",
-   "ar": "غادي نخنق القادوس بهاد الوسخ",
-   "en": "I'm going to clog the pipe with this dirt."
-  }
- ],
  "ghemmed": [
   {
    "slot": 0,
@@ -4359,26 +4319,6 @@
    "en": "I'm going to drown in this water."
   }
  ],
- "sker": [
-  {
-   "slot": 0,
-   "lat": "skerti l-bare7 f l-7efla",
-   "ar": "سكرتي البارح فالحفلة",
-   "en": "You got drunk last night at the party."
-  },
-  {
-   "slot": 1,
-   "lat": "kaysker mnin kaychreb bzaf",
-   "ar": "كيسكر منين كيشرب بزاف",
-   "en": "He gets drunk when he drinks a lot."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi tsekru ila chrebtu bzaf",
-   "ar": "غادي تسكرو إلا شربتو بزاف",
-   "en": "You all are going to get drunk if you drink a lot."
-  }
- ],
  "nchef": [
   {
    "slot": 0,
@@ -5259,26 +5199,6 @@
    "en": "They are going to forge the papers to get the money."
   }
  ],
- "7zeq": [
-  {
-   "slot": 0,
-   "lat": "7zeqtu f l-qism w d7ekna kamlin",
-   "ar": "حزقتو فالقسم وضحكنا كاملين",
-   "en": "You farted in class and we all laughed."
-  },
-  {
-   "slot": 1,
-   "lat": "kan7zeq mnin kanakul l-ful",
-   "ar": "كنحزق منين كناكل الفول",
-   "en": "I fart when I eat beans."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi t7zeq ila klit had l-3des",
-   "ar": "غادي تحزق إلا كليت هاد العدس",
-   "en": "You will fart if you eat these lentils."
-  }
- ],
  "sam": [
   {
    "slot": 0,
@@ -5997,26 +5917,6 @@
    "lat": "ghadi nrbe7 l-jayza ghedda",
    "ar": "غادي نربح الجايزة غدا",
    "en": "I'm going to win the prize tomorrow."
-  }
- ],
- "qemmer": [
-  {
-   "slot": 0,
-   "lat": "qemmerti flusek kamlin lbare7",
-   "ar": "قمرتي فلوسك كاملين البارح",
-   "en": "You gambled all your money yesterday."
-  },
-  {
-   "slot": 1,
-   "lat": "kayqemmer kul nhar f l-qahwa",
-   "ar": "كيقمر كل نهار فالقهوة",
-   "en": "He gambles every day at the café."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi yqemmru b flusehum",
-   "ar": "غادي يقمرو بفلوسهم",
-   "en": "They are going to gamble with their money."
   }
  ],
  "jtame3": [
@@ -7779,26 +7679,6 @@
    "en": "She's going to kick the ball to her brother."
   }
  ],
- "khtef": [
-  {
-   "slot": 0,
-   "lat": "l-mra khetfat t-tfel mn s-suq",
-   "ar": "المرا خطفات الطفل من السوق",
-   "en": "The woman kidnapped the child from the market."
-  },
-  {
-   "slot": 1,
-   "lat": "wach katkhetfu n-nas f had l-film",
-   "ar": "واش كتخطفو الناس فهاد الفيلم",
-   "en": "Do you kidnap people in this movie?"
-  },
-  {
-   "slot": 2,
-   "lat": "ma ghadi tkhetfi 7ed hadchi 7aram",
-   "ar": "ما غادي تخطفي حد هادشي حرام",
-   "en": "You won't kidnap anyone, that's forbidden."
-  }
- ],
  "bas": [
   {
    "slot": 0,
@@ -9179,26 +9059,6 @@
    "en": "They are going to move to Tangier next summer."
   }
  ],
- "qtel": [
-  {
-   "slot": 0,
-   "lat": "qtelt dbana f l-bit",
-   "ar": "قتلت دبانة فالبيت",
-   "en": "I killed a fly in the room."
-  },
-  {
-   "slot": 1,
-   "lat": "katqtel l-wqt b t-telifun",
-   "ar": "كتقتل الوقت بالتيليفون",
-   "en": "She kills time with the phone."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi tqetli l-ba3uda b had d-dwa",
-   "ar": "غادي تقتلي البعوضة بهاد الدوا",
-   "en": "You are going to kill the mosquito with this spray."
-  }
- ],
  "semma": [
   {
    "slot": 0,
@@ -9457,26 +9317,6 @@
    "lat": "ghadi tfte7 l-merid ghedda f s-sba7",
    "ar": "غادي تفتح المريض غدا فالصباح",
    "en": "She's going to operate on the patient tomorrow morning."
-  }
- ],
- "3eddeb": [
-  {
-   "slot": 0,
-   "lat": "3eddebna rasna b l-qlaq l-bare7",
-   "ar": "عدبنا راسنا بالقلق البارح",
-   "en": "We tortured ourselves with worry yesterday."
-  },
-  {
-   "slot": 1,
-   "lat": "kat3eddeb rasek bzzaf",
-   "ar": "كتعدب راسك بزاف",
-   "en": "You torture yourself a lot."
-  },
-  {
-   "slot": 2,
-   "lat": "ila bqit hna ghadi n3eddeb rasi",
-   "ar": "إيلا بقيت هنا غادي نعدب راسي",
-   "en": "If I stay here, I'm going to torture myself."
   }
  ],
  "neddem": [
@@ -10457,26 +10297,6 @@
    "lat": "ntuma ghadi ttrebbaw f r-rbat",
    "ar": "نتوما غادي تترباو فالرباط",
    "en": "You (pl.) are going to be raised in Rabat."
-  }
- ],
- "ghtaseb": [
-  {
-   "slot": 0,
-   "lat": "l-bulis qal bli hiya ghtasbat wa7ed",
-   "ar": "البوليس قال بلي هي غتاصبات واحد",
-   "en": "The police said she raped someone."
-  },
-  {
-   "slot": 1,
-   "lat": "chkun qal bli katghtasbi nas",
-   "ar": "شكون قال بلي كتغتاصبي ناس",
-   "en": "Who said that you (f.) rape people?"
-  },
-  {
-   "slot": 2,
-   "lat": "wallah ma ghadi nghtasbu 7ta wa7ed",
-   "ar": "والله ما غادي نغتاصبو حتى واحد",
-   "en": "I swear we are not going to rape anyone."
   }
  ],
  "qra": [
@@ -12439,26 +12259,6 @@
    "en": "You're going to stink if you stay like this."
   }
  ],
- "qejj": [
-  {
-   "slot": 0,
-   "lat": "s-sraqa qejju l-7aris f l-lil",
-   "ar": "السراقة قجو الحارس فالليل",
-   "en": "The thieves strangled the guard at night."
-  },
-  {
-   "slot": 1,
-   "lat": "huwa kayqejj wa7ed f l-film",
-   "ar": "هو كيقج واحد فالفيلم",
-   "en": "He strangles someone in the film."
-  },
-  {
-   "slot": 2,
-   "lat": "ghadi nqejj dak l-weld ghedda",
-   "ar": "غادي نقج داك الولد غدا",
-   "en": "I'm going to strangle that boy tomorrow."
-  }
- ],
  "dar-3": [
   {
    "slot": 0,
@@ -12537,26 +12337,6 @@
    "lat": "bent khti ghadi tdres f r-rbat",
    "ar": "بنت ختي غادي تدرس فالرباط",
    "en": "My sister's daughter is going to study in Rabat."
-  }
- ],
- "mess": [
-  {
-   "slot": 0,
-   "lat": "l-weld mess l-qsab",
-   "ar": "الولد مص القصب",
-   "en": "The boy sucked the sugarcane."
-  },
-  {
-   "slot": 1,
-   "lat": "kanmess l-limun f s-sif",
-   "ar": "كنمص الليمون فالصيف",
-   "en": "I suck on lemons in the summer."
-  },
-  {
-   "slot": 2,
-   "lat": "hiya ghadi tmess l-7elwa dyalha",
-   "ar": "هي غادي تمص الحلوة ديالها",
-   "en": "She's going to suck on her candy."
   }
  ],
  "d3a": [

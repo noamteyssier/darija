@@ -226,6 +226,50 @@
    "en": [
     "be in charge of"
    ]
+  },
+  "sqqṭ|sqqṭ|sqqṭt": {
+   "exclude": true,
+   "why": "not suitable for the app: sexual violence / reproduction topics"
+  },
+  "xnq|xnq|xnqt": {
+   "exclude": true,
+   "why": "not suitable for the app: violence (strangle)"
+  },
+  "skr|skr|skrt": {
+   "exclude": true,
+   "why": "not suitable for the app: alcohol"
+  },
+  "нzq|нzq|нzqt": {
+   "exclude": true,
+   "why": "not suitable for the app: crude"
+  },
+  "qmmr|qmmr|qmmrt": {
+   "exclude": true,
+   "why": "not suitable for the app: gambling"
+  },
+  "xṭf|xṭf|xṭft": {
+   "exclude": true,
+   "why": "not suitable for the app: violence"
+  },
+  "qtl|qtl|qtlt": {
+   "exclude": true,
+   "why": "not suitable for the app: violence"
+  },
+  "عddb|عddb|عddbt": {
+   "exclude": true,
+   "why": "not suitable for the app: violence (torture)"
+  },
+  "ġtaṣb|ġtaṣb|ġtaṣbt": {
+   "exclude": true,
+   "why": "not suitable for the app: sexual violence"
+  },
+  "qjj|qjj|qjjit": {
+   "exclude": true,
+   "why": "not suitable for the app: violence"
+  },
+  "mṣṣ|mṣṣ|mṣṣit": {
+   "exclude": true,
+   "why": "not suitable for the app: sexual connotation"
   }
  }
 }

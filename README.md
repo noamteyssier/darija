@@ -60,6 +60,12 @@ which lists each verb with its "I" present and past form.
    `data/raw/examples/`. A stopped run resumes where it left off; `--ids kteb,chaf --redo` rewrites
    single verbs. Sentences that lose the exact verb form or mix scripts are dropped.
    - default: three sentences per verb (past, present, future, each with a different person), 20 verbs per call.
+   - Not every glossary verb is in the app: verbs about sexual violence, killing, torture, alcohol, gambling and the like are
+     excluded in `data/raw/verb_notes.json` (`"exclude": true`), and `BLOCKED` in `build_examples.py` drops any sentence on
+     those themes whoever wrote it.
+   - `scripts/agent_batches.py` is the subagent route: `prep` writes task files, parallel Claude subagents write the sentences,
+     `ingest` merges and rebuilds; `review-prep` / `review-ingest` do the same for a second review whose fixes and drops land in
+     `data/raw/examples/opus-reviewed.json` and are applied by every build.
    - `--full`: every tense × person × positive/negative, 48 sentences per verb, 3 verbs per call.
      Takes levels 1 and 2 unless `--level` or `--ids` is given. Verbs without a full set keep the three.
 5. `scripts/build_prepositions.py` turns `data/raw/prepositions.json` into `data/prepositions.json`.
