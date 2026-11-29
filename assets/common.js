@@ -168,6 +168,12 @@ export function load(name, defaults) {
   return data;
 }
 
+// Answers per day and drill, shared by every drill: { days: { '2026-11-29': { verbs: [right, total] } } }.
+export const history = load('history', { days: {} });
+export function today(d = new Date()) {
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+
 // Display preference shared by all pages.
 export const prefs = load('prefs', { script: 'both', mode: 'choose', stars: [] });
 
@@ -223,9 +229,11 @@ const PAGES = [
   ['numbers.html', 'Numbers'],
   ['words.html', 'Time &amp; place'],
   ['questions.html', 'Questions'],
+  ['order.html', 'Word order'],
   ['sentences.html', 'Sentences'],
   ['dictionary.html', 'Dictionary'],
   ['rules.html', 'Rules'],
+  ['progress.html', 'Progress'],
 ];
 const LOGO = '<svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3.2" fill="currentColor" stroke="none"/></svg>';
 

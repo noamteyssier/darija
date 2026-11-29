@@ -1,12 +1,12 @@
 // Offline cache. Everything same-origin is served from cache and refreshed in the background,
 // so a deploy shows up on the next launch. Bump CACHE only to drop old entries (renamed or removed files).
-const CACHE = 'darija-v5';
+const CACHE = 'darija-v6';
 const CORE = [
   './', 'index.html', 'verbs.html', 'match.html', 'blank.html', 'nouns.html', 'adjectives.html', 'prepositions.html', 'numbers.html',
-  'words.html', 'questions.html', 'sentences.html', 'dictionary.html', 'rules.html', 'manifest.webmanifest', 'content/about.md', 'content/install.md',
+  'words.html', 'questions.html', 'sentences.html', 'dictionary.html', 'rules.html', 'order.html', 'progress.html', 'manifest.webmanifest', 'content/about.md', 'content/install.md',
   'assets/style.css', 'assets/common.js', 'assets/quiz.js', 'assets/verbs-data.js', 'assets/numbers-data.js',
   'assets/verbs.js', 'assets/match.js', 'assets/blank.js', 'assets/nouns.js', 'assets/adjectives.js', 'assets/adjectives-data.js', 'assets/prepositions.js', 'assets/numbers.js',
-  'assets/words.js', 'assets/questions.js', 'assets/sentences.js', 'assets/dictionary.js', 'assets/rules.js',
+  'assets/words.js', 'assets/questions.js', 'assets/sentences.js', 'assets/dictionary.js', 'assets/rules.js', 'assets/order.js', 'assets/progress.js',
   'assets/icons/icon-192.png', 'assets/icons/apple-touch-icon.png',
   'data/verbs.json', 'data/nouns.json', 'data/prepositions.json', 'data/words.json', 'data/questions.json', 'data/spelling.json', 'data/examples.json',
 ];
