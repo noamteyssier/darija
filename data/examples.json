@@ -1425,29 +1425,6 @@
    "en": "You will start studying tomorrow."
   }
  ],
- "tgerre3": [
-  {
-   "t": "past",
-   "p": 4,
-   "lat": "tgerr3at mn b3d l-3sha",
-   "ar": "تڭرعات من بعد العشا",
-   "en": "She burped after dinner."
-  },
-  {
-   "t": "pres",
-   "p": 0,
-   "lat": "kantgerre3 mni kanakul bzaf",
-   "ar": "كنتڭرع مني كناكل بزاف",
-   "en": "I burp when I eat a lot."
-  },
-  {
-   "t": "fut",
-   "p": 2,
-   "lat": "wash ghadi ttgerr3i qeddam n-nas",
-   "ar": "واش غادي تتڭرعي قدام الناس",
-   "en": "Are you going to burp in front of people?"
-  }
- ],
  "tiyeq": [
   {
    "t": "past",
@@ -11200,52 +11177,6 @@
    "en": "We will pluck the chickens tomorrow at home."
   }
  ],
- "semmem": [
-  {
-   "t": "past",
-   "p": 4,
-   "lat": "semmemat l-firan f d-dar",
-   "ar": "سممات الفيران فالدار",
-   "en": "She poisoned the mice in the house."
-  },
-  {
-   "t": "pres",
-   "p": 3,
-   "lat": "kaysemmem l-7ashrat b had d-dwa",
-   "ar": "كيسمم الحشرات بهاد الدوا",
-   "en": "He poisons the insects with this medicine."
-  },
-  {
-   "t": "fut",
-   "p": 1,
-   "lat": "ghadi tsemmem n-nmel f l-mtbakh",
-   "ar": "غادي تسمم النمل فالمطبخ",
-   "en": "You will poison the ants in the kitchen."
-  }
- ],
- "tsemmem": [
-  {
-   "t": "past",
-   "p": 2,
-   "lat": "tsemmemti mn l-makla l-bare7",
-   "ar": "تسممتي من الماكلة البارح",
-   "en": "You got poisoned from the food yesterday."
-  },
-  {
-   "t": "pres",
-   "p": 3,
-   "lat": "kaytsemmem mn l-7ut dima",
-   "ar": "كيتسمم من الحوت ديما",
-   "en": "He always gets poisoned from fish."
-  },
-  {
-   "t": "fut",
-   "p": 1,
-   "lat": "ghadi ttsemmem ila kliti had l-jben",
-   "ar": "غادي تتسمم ايلا كليتي هاد الجبن",
-   "en": "You will get poisoned if you eat this cheese."
-  }
- ],
  "luwet": [
   {
    "t": "past",
@@ -13360,29 +13291,6 @@
    "lat": "ghadi tterresh khtha ila ma sketsh",
    "ar": "غادي تطرش ختها إلا ما سكتش",
    "en": "She's going to slap her sister if she doesn't keep quiet."
-  }
- ],
- "dbe7": [
-  {
-   "t": "past",
-   "p": 7,
-   "lat": "deb7u tlata dyal d-djaj lbare7",
-   "ar": "دبحو تلاتة ديال الدجاج لبارح",
-   "en": "They slaughtered three chickens yesterday."
-  },
-  {
-   "t": "pres",
-   "p": 3,
-   "lat": "l-gezzar kaydbe7 l-bqer f s-sba7",
-   "ar": "الجزار كيدبح البقر فالصباح",
-   "en": "The butcher slaughters cows in the morning."
-  },
-  {
-   "t": "fut",
-   "p": 2,
-   "lat": "ghadi tdeb7i d-djaja lyum",
-   "ar": "غادي تدبحي الدجاجة ليوم",
-   "en": "You're going to slaughter the chicken today."
   }
  ],
  "n3es": [
