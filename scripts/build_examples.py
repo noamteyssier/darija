@@ -37,6 +37,16 @@ RAW_OPUS = ROOT / "data/raw/examples/opus-reviewed.json"
 OUT = ROOT / "data/examples"
 MODEL = "claude-sonnet-5-5"  # the bare "sonnet" alias gives an older Sonnet
 PRON = ["ana", "nta", "nti", "huwa", "hiya", "7na", "ntuma", "huma"]
+# Sentences whose English matches this are dropped on every build, whoever wrote them: the app is a general
+# learner's app, so no sexual content, killing or torture, alcohol, drugs, gambling or poisoning people or pets.
+BLOCKED = re.compile(
+    r"\b(rap(e|ed|es|ing|ist|ists)|sex\w*|naked|nude|prostitut\w*|whore\w*|porn\w*|adulter\w*|fornicat\w*|molest\w*|"
+    r"seduc\w*|virgin\w*|erotic|genital\w*|penis|vagina\w*|breasts?|abort\w*|kill(s|ed|ing|er|ers)?|murder\w*|"
+    r"massacre\w*|suicid\w*|stab(s|bed|bing)?|strangl\w*|choke[sd]?|tortur\w*|kidnap\w*|hostages?|bombs?|bombing|"
+    r"terroris\w*|weapons?|guns?|alcohol\w*|drunk\w*|beer|wine|whisk(e)?y|vodka|liquor|booze|hashish|marijuana|"
+    r"cannabis|drugs?|heroin|cocaine|gambl\w*|casino|fart\w*|bastards?|shit\w*|fuck\w*|damn\w*|satan\w*|"
+    r"poison(s|ed|ing)? (the |a |his |her |my |your |our |their )?(cat|cats|dog|dogs|child|children|boy|girl|man|woman|"
+    r"husband|wife|friend|neighbou?r|him|her|them|me|you|us|people|milk|food|water|tea|soup)|dying for)\b", re.I)
 PRON_EN = ["I", "you (m.)", "you (f.)", "he", "she", "we", "you (pl.)", "they"]
 TENSES = ["past", "pres", "fut"]
 TENSE_EN = {"past": "past", "pres": "present (habitual / ongoing)", "fut": "future"}
@@ -217,6 +227,9 @@ def build(verbs):
                 continue
             if bad_script(r):
                 dropped.append(f"{what}: {r['lat']} / {r['ar']} (mixed script)")
+                continue
+            if BLOCKED.search(r["en"]):
+                dropped.append(f"{what}: {r['en']} (blocked content)")
                 continue
             keep.append({"t": s["tense"], "p": s["p"], **({"neg": True} if s["neg"] else {}),
                          "lat": r["lat"], "ar": r["ar"], "en": r["en"]})

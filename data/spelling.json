@@ -2362,6 +2362,13 @@
     "qraytk": 5
    }
   },
+  "qtel": {
+   "by": "schwa",
+   "counts": {
+    "qtel": 16,
+    "qtl": 6
+   }
+  },
   "quddam": {
    "by": "schwa",
    "counts": {

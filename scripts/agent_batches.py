@@ -93,6 +93,8 @@ def ingest(a):
             continue
         total = ok = 0
         for k in m["ids"]:
+            if k not in by_id:  # excluded from the app (data/raw/verb_notes.json): never merge its sentences
+                continue
             if k not in got:
                 print(f"{m['batch']}: {k} missing")
                 redo.append(k)
@@ -193,6 +195,8 @@ def review_ingest(a):
             redo += m["ids"]
             continue
         for k in m["ids"]:
+            if k not in by_id:  # excluded from the app: no review needed
+                continue
             if k not in got:
                 print(f"{m['batch']}: {k} missing")
                 redo.append(k)
