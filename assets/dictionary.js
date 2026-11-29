@@ -62,7 +62,7 @@ function verbItems() {
 function nounItems() {
   return ranked(ndata.nouns, n => [n.lat, n.ar, n.en, n.pl ? n.pl.lat : '']).map(n => ({
     id: n.id, lat: n.lat, ar: n.ar, en: n.en,
-    badges: [[n.g === 'f' ? 'weak' : 'strong', n.g === 'f' ? 'feminine' : 'masculine'], ['', n.topic]],
+    badges: [[n.g === 'f' ? 'weak' : 'strong', n.g === 'f' ? 'feminine' : 'masculine'], ['l' + n.level, ndata.levels[n.level]], ['', n.topic]],
     body: () => {
       let h = '<div class="table"><h2>forms</h2>'
         + '<div class="row"><span class="p">the</span><span class="f">' + both(n.def.lat, n.def.ar) + '</span></div>'
@@ -71,7 +71,7 @@ function nounItems() {
       if (n.mine) h += table('with endings', OWNER, n.mine.lat, n.mine.ar);
       if (n.dyal) h += table('with dyal', OWNER, n.dyal.lat, n.dyal.ar);
       if (n.note) h += '<p class="note">' + esc(n.note) + '</p>';
-      if (n.src) h += '<p class="note">Source: ' + esc(n.src) + '</p>';
+      h += '<p class="note">' + (n.src ? 'Source: ' + esc(n.src) : 'Not in the book; check with a speaker.') + '</p>';
       return h;
     },
   }));
@@ -79,9 +79,9 @@ function nounItems() {
 
 function adjItems() {
   return ranked(ndata.adjectives, a => [...a.lat, ...a.ar, a.en]).map(a => ({
-    id: a.id, lat: a.lat[0], ar: a.ar[0], en: a.en, badges: [],
+    id: a.id, lat: a.lat[0], ar: a.ar[0], en: a.en, badges: [['l' + a.level, ndata.levels[a.level]], ['', a.group]],
     body: () => table('forms', [{ lat: 'masculine', ar: '', en: '' }, { lat: 'feminine', ar: '', en: '' }, { lat: 'plural', ar: '', en: '' }], a.lat, a.ar)
-      + '<p class="note">Source: ' + esc(a.src) + '</p>',
+      + '<p class="note">' + (a.src ? 'Source: ' + esc(a.src) : 'Not in the book; check with a speaker.') + '</p>',
   }));
 }
 
