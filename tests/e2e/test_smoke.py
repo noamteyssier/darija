@@ -142,7 +142,7 @@ def test_match_word_types(browser, base_url, kind):
     page.goto(f"{base_url}/match.html", wait_until="networkidle")
     page.click(f'.seg[data-group="type"] button[data-val="{kind}"]')
     label = {"verb": "Verb set", "noun": "Noun set", "adj": "Adjective set"}[kind]
-    assert page.locator("#setLabel").inner_text() == label
+    assert page.locator("#setLabel").text_content() == label
     assert page.locator("#topics button").count() > 1
     for direction in ["en-ar", "ar-en"]:
         page.click(f'.seg[data-group="dir"] button[data-val="{direction}"]')
