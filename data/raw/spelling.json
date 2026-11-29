@@ -1,13 +1,13 @@
 {
  "_doc": "Hand-made input to scripts/spelling.py (docs/spelling.md). keep: words written as they are, mostly French loanwords that keep o, and names. force: canonical -> variants, decided by hand over the counts. distinct: spellings that look like variants of each other but are different words. tokens: whole-word rewrites where the article decides the word (l-ghda is lunch, ghedda is tomorrow).",
  "keep": [
-  "l-ghda", "amine", "bato", "biro", "biroyat", "bob", "bola", "bolis", "bosta", "bostat", "bota", "botilla", "botola", "brawo",
-  "chofaj", "chofur", "chofurat", "dekor", "euro", "formaj", "garson", "gato", "jornal", "kado", "kadoyat", "kamyon",
-  "karro", "karrosa", "karton", "koffr", "kontrat", "kontrol", "kontrolat", "korda", "kostim", "manto",
-  "maraton", "mario", "menu", "mikro", "morsu", "motor", "motorat", "numro", "olampiyat", "omlet", "ordinatur", "oroppa",
-  "otil", "otilat", "otorut", "pong", "portabl", "portablat", "post", "resto", "restoran", "robini", "rondpwan",
-  "salon", "sero", "siro", "stilo", "stiloyat", "stop", "thomas", "tiyo", "tobis", "tobisat", "tom", "triko",
-  "volan", "weekend"
+  "l-ghda", "amine", "bato", "biro", "biroyat", "bob", "bola", "bolis", "bosta", "bostat", "bota", "botilla",
+  "botola", "brawo", "chofaj", "chofur", "chofurat", "dekor", "euro", "formaj", "garson", "gato", "jornal", "kado",
+  "kadoyat", "kamyon", "kamyonat", "karro", "karrosa", "karton", "koffr", "kontrat", "kontrol", "kontrolat", "korda",
+  "kostim", "manto", "maraton", "mario", "menu", "mikro", "morsu", "motor", "motorat", "numro", "olampiyat", "omlet",
+  "ordinatur", "ordinaturat", "oroppa", "otil", "otilat", "otorut", "pong", "portabl", "portablat", "post", "radyo",
+  "resto", "restoran", "rido", "ridoyat", "robini", "rondpwan", "salon", "sero", "siro", "stilo", "stiloyat", "stop",
+  "thomas", "tiyo", "tobis", "tobisat", "tom", "triko", "trikoyat", "volan", "weekend"
  ],
  "force": {
   "7tta": ["7ta", "7etta"],
