@@ -2320,6 +2320,13 @@
     "qaleb": 4
    }
   },
+  "qase7": {
+   "by": "corpus",
+   "counts": {
+    "qase7": 26,
+    "qas7": 16
+   }
+  },
   "qdim": {
    "by": "corpus",
    "counts": {
