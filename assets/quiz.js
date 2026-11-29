@@ -1,17 +1,23 @@
 // A drill card: prompt, choose-or-type answer, feedback, and a table after answering.
 // Missed items get heavier and come back more often; weights are saved per drill.
 // A drill can pass traits(item) (e.g. pronoun, tense, verb type): then misses weigh the traits (weight = sqrt of their product), not the item.
-import { $, prefs, disp, norm, shuffle, load, bindSeg, scriptSeg, esc } from './common.js';
+import { $, prefs, disp, norm, shuffle, load, bindSeg, scriptSeg, esc, history, today } from './common.js';
 
-const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="right">0</b>/<b data-s="total">0</b></span><span>Streak <b data-s="streak">0</b></span><span>Best <b data-s="best">0</b></span><span>Weak <b data-s="weak">0</b></span><span data-s="pool"></span></div>';
+const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="right">0</b>/<b data-s="total">0</b></span><span>Streak <b data-s="streak">0</b></span><span>Best <b data-s="best">0</b></span><span>Weak <b data-s="weak">0</b></span><span>All time <b data-s="all">0</b> · <b data-s="acc">–</b></span><span data-s="pool"></span><a class="statlink" href="progress.html">Progress</a></div>';
+const MISSES = 30; // recent misses kept per drill for the Progress page
 
-export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
-  const saved = load(name, { weights: {}, traits: {}, best: 0 });
-  const sess = { right: 0, total: 0, streak: 0 };
+// Every answer is also counted in the shared history (common.js): per day and per drill, so "Today" survives a reload
+// and the Progress page can chart it. saved.all is this drill's all-time [right, total]; saved.misses its latest misses.
+// retry (0-1): in a big pool a missed item's extra weight is lost among thousands, so with this chance the next item
+// is drawn from the missed ones (weight > 1.5) directly.
+export function quiz(root, { name, pool, render, onSettings, traits, noMode, modes, retry = 0 }) {
+  const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
+  const sess = { streak: 0 };
+  const day = () => history.days[today()]?.[name] || [0, 0];
   let item = null, view = null, answered = false, ok = false, lastKey = '', tab = null;
 
   root.innerHTML = STATS
-    + '<div class="settings">' + (noMode ? '' : '<div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">Choose</button><button type="button" data-val="type">Type</button></div>')
+    + '<div class="settings">' + (noMode ? '' : '<div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>')
     + scriptSeg() + '</div>'
     + '<section class="card" aria-live="polite">'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
@@ -47,8 +53,11 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
 
   function stats() {
     const p = pool();
-    s('right').textContent = sess.right;
-    s('total').textContent = sess.total;
+    const [r, t] = day();
+    s('right').textContent = r;
+    s('total').textContent = t;
+    s('all').textContent = saved.all[1].toLocaleString();
+    s('acc').textContent = saved.all[1] ? Math.round(100 * saved.all[0] / saved.all[1]) + '%' : '–';
     s('streak').textContent = sess.streak;
     s('best').textContent = saved.best;
     s('weak').textContent = traits
@@ -58,8 +67,9 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
   }
 
   function pick() {
-    const cs = pool().filter(c => c.key !== lastKey);
+    let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
+    if (retry && Math.random() < retry) { const missed = cs.filter(c => weight(c) > 1.5); if (missed.length) cs = missed; }
     let total = 0;
     cs.forEach(c => { total += weight(c); });
     let r = Math.random() * total;
@@ -75,7 +85,7 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
     q('chip').innerHTML = view.chip || '';
     q('chip').className = 'chip' + (view.chipCls ? ' ' + view.chipCls : '');
     q('gloss').textContent = view.gloss || '';
-    q('word').className = 'word' + (view.small ? ' small' : '');
+    q('word').className = 'word' + (view.small ? ' small' : '') + (view.sentence ? ' sentence' : '');
     q('word').innerHTML = view.wordHtml ?? (view.word ? disp(view.word.lat, view.word.ar) : '');
     const who = !view.ask.ar || prefs.script === 'latin' ? view.ask.lat : prefs.script === 'arabic' ? view.ask.ar : view.ask.lat + (view.ask.stack ? '\n' : ' · ') + view.ask.ar;
     q('ask').className = 'ask' + (view.ask.stack ? ' stack' : '');
@@ -100,7 +110,10 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
     if (!item) return;
     const opts = q('opts'), form = q('form');
     opts.innerHTML = '';
-    if (prefs.mode === 'choose' || noMode || view.chooseOnly) {
+    if (view.tiles && (prefs.mode === 'choose' || noMode)) {
+      form.hidden = true; opts.hidden = false;
+      buildTiles(opts);
+    } else if (prefs.mode === 'choose' || noMode || view.chooseOnly) {
       form.hidden = true; opts.hidden = false;
       const seen = new Set([view.answer.lat]);
       const items = [{ ...view.answer, ok: true }];
@@ -127,6 +140,47 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
     stats();
   }
 
+  // Build mode: view.tiles (words, shuffled here) go from the bank to the answer line and back; view.answers holds
+  // every accepted word sequence (each an array). view.tileDir 'rtl' for Arabic tiles.
+  function buildTiles(box) {
+    const dir = view.tileDir || 'ltr';
+    box.innerHTML = '<div class="built" data-q="built" dir="' + dir + '" aria-label="Your sentence"><span class="hint">Tap the words in order</span></div>'
+      + '<div class="bank" data-q="bank" dir="' + dir + '" aria-label="Words"></div>'
+      + '<div class="buildbar"><button class="btn ghost" type="button" data-q="clear">Clear</button><button class="btn" type="button" data-q="build">Check</button></div>';
+    const built = q('built'), bank = q('bank'), hint = built.querySelector('.hint');
+    const lang = dir === 'rtl' ? ' lang="ar"' : '';
+    const sync = () => { hint.hidden = built.querySelectorAll('.wtile').length > 0; q('build').disabled = !hint.hidden; };
+    shuffle(view.tiles.map((w, i) => ({ w, i }))).forEach(({ w, i }) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'wtile' + (dir === 'rtl' ? ' ar' : ''); b.dataset.i = i; b.dataset.w = w;
+      b.innerHTML = '<span' + lang + '>' + esc(w) + '</span>';
+      b.addEventListener('click', () => {
+        if (answered) return;
+        (b.parentElement === bank ? built : bank).appendChild(b);
+        sync();
+      });
+      bank.appendChild(b);
+    });
+    q('clear').addEventListener('click', () => {
+      if (answered) return;
+      [...built.querySelectorAll('.wtile')].sort((a, b) => a.dataset.i - b.dataset.i).forEach(t => bank.appendChild(t));
+      sync();
+    });
+    q('build').addEventListener('click', () => {
+      if (answered) return;
+      const got = [...built.querySelectorAll('.wtile')].map(t => t.dataset.w);
+      if (!got.length) return;
+      answered = true;
+      const good = view.answers.some(a => a.length === got.length && a.every((w, i) => w === got[i]));
+      const want = view.answers[0];
+      built.querySelectorAll('.wtile').forEach((t, i) => t.classList.add(good || want[i] === t.dataset.w ? 'right' : 'wrong'));
+      root.querySelectorAll('.wtile').forEach(t => { t.disabled = true; });
+      q('build').hidden = true; q('clear').hidden = true; bank.hidden = !bank.children.length;
+      grade(good); result(good);
+    });
+    sync();
+  }
+
   function grade(good) {
     if (traits) {
       for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
@@ -134,10 +188,22 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
       const k = item.key, w = w1(saved.weights, k);
       saved.weights[k] = good ? Math.max(0.3, w * 0.6) : Math.min(12, w + 3);
     }
-    sess.total++;
-    if (good) { sess.right++; sess.streak++; if (sess.streak > saved.best) saved.best = sess.streak; }
+    if (good) { sess.streak++; if (sess.streak > saved.best) saved.best = sess.streak; }
     else sess.streak = 0;
-    saved.save();
+    saved.all = [saved.all[0] + (good ? 1 : 0), saved.all[1] + 1];
+    saved.last = Date.now();
+    saved.page = location.pathname.split('/').pop() || 'index.html';
+    // Pages with modules (Nouns, Prepositions...) name the drill after the module that is on.
+    const mod = document.querySelector('.module[aria-pressed="true"] b');
+    saved.label = document.title.split(' · ')[0] + (mod ? ' · ' + mod.textContent : '');
+    if (!good) {
+      const prompt = view.ask.en || view.ask.lat || view.word?.lat || (view.wordHtml || '').replace(/<[^>]+>/g, '');
+      saved.misses = [{ q: prompt, lat: view.answer.lat, ar: view.answer.ar || '', t: Date.now() }, ...saved.misses].slice(0, MISSES);
+    }
+    const d = (history.days[today()] ||= {});
+    const [r, t] = d[name] || [0, 0];
+    d[name] = [r + (good ? 1 : 0), t + 1];
+    saved.save(); history.save();
     stats();
   }
 
@@ -240,8 +306,9 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode }) {
     }
     clearTimeout(armed); armed = null;
     b.textContent = 'Reset progress for this drill';
-    saved.weights = {}; saved.traits = {}; saved.best = 0; sess.right = sess.total = sess.streak = 0;
-    saved.save(); next();
+    saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; sess.streak = 0;
+    for (const d of Object.values(history.days)) delete d[name];
+    saved.save(); history.save(); next();
   });
 
   return { next, weight };

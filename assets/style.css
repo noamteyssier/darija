@@ -181,3 +181,42 @@ input:disabled{opacity:.75}
 .about b{color:var(--fg)}
 .about h3{margin:0 0 8px; font:700 1rem var(--body); color:var(--fg)}
 .about code{font-size:.85em}
+
+/* Word order: tiles move between the answer line and the bank. */
+.word.sentence .lat{font:600 1.3rem/1.35 var(--body)}
+.built{display:flex; flex-wrap:wrap; gap:8px; align-items:center; min-height:64px; padding:10px; border:1.5px dashed var(--line); border-radius:12px}
+.built .hint{color:var(--muted); font-size:.9rem}
+.bank{display:flex; flex-wrap:wrap; gap:8px; min-height:48px}
+.wtile{min-height:44px; padding:6px 14px; border:1.5px solid var(--line); border-radius:10px; background:var(--surface); color:var(--fg); font:700 1.05rem var(--body); cursor:pointer}
+.wtile.ar{font:700 1.25rem var(--arabic)}
+.wtile:not(:disabled):active{background:var(--hi)}
+.built .wtile{border-color:var(--accent)}
+.built .wtile.right{border-color:var(--good); background:var(--good-bg)}
+.built .wtile.wrong{border-color:var(--bad); background:var(--bad-bg)}
+.wtile:disabled{cursor:default}
+.buildbar{display:grid; grid-template-columns:1fr 2fr; gap:10px}
+.buildbar .btn:disabled{opacity:.5; cursor:default}
+.stats .statlink{color:var(--muted); margin-inline-start:auto}
+
+/* Progress page */
+.kpis{display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:10px}
+.kpi{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:2px}
+.kpi .k{color:var(--muted); font-size:.8rem; letter-spacing:.04em; text-transform:uppercase}
+.kpi b{font:700 2rem var(--display); font-variant-numeric:tabular-nums}
+.kpi .sub{color:var(--muted); font-size:.85rem; text-transform:none; letter-spacing:0}
+.card h2.h{margin:0; font:700 1.05rem var(--display)}
+.chart{position:relative}
+.chart svg{display:block; width:100%; height:auto}
+.chart .grid{stroke:var(--line); stroke-width:1}
+.chart .tick{fill:var(--muted); font:500 11px var(--body)}
+.chart .bar{fill:#c0901a}
+.chart .hit{fill:transparent; cursor:pointer}
+.chart .hit.on{fill:var(--fg); fill-opacity:.06}
+.chart .tip{position:absolute; top:0; pointer-events:none; background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font-size:.82rem; white-space:nowrap}
+.datatable{overflow-x:auto}
+.datatable table{width:100%; border-collapse:collapse; font-size:.9rem; font-variant-numeric:tabular-nums}
+.datatable th{color:var(--muted); font-weight:500; text-align:start; padding:6px 8px; border-bottom:1px solid var(--line); white-space:nowrap}
+.datatable td{padding:8px; border-bottom:1px solid var(--line); white-space:nowrap}
+.datatable td:first-child{white-space:normal}
+.datatable a{color:var(--fg)}
+.row .p small{display:block; font-size:.78rem; opacity:.8}
