@@ -27,6 +27,7 @@
   "kado",
   "kadoyat",
   "kamyon",
+  "kamyonat",
   "karro",
   "karrosa",
   "karton",
@@ -48,6 +49,7 @@
   "olampiyat",
   "omlet",
   "ordinatur",
+  "ordinaturat",
   "oroppa",
   "otil",
   "otilat",
@@ -56,8 +58,11 @@
   "portabl",
   "portablat",
   "post",
+  "radyo",
   "resto",
   "restoran",
+  "rido",
+  "ridoyat",
   "robini",
   "rondpwan",
   "salon",
@@ -72,6 +77,7 @@
   "tobisat",
   "tom",
   "triko",
+  "trikoyat",
   "volan",
   "weekend"
  ],
@@ -560,7 +566,8 @@
    "by": "corpus",
    "counts": {
     "chab": 31,
-    "chaab": 4
+    "chaab": 4,
+    "chabb": 0
    }
   },
   "chaft": {
@@ -2253,6 +2260,13 @@
    "counts": {
     "nes": 75,
     "ns": 11
+   }
+  },
+  "nsab": {
+   "by": "corpus",
+   "counts": {
+    "nsab": 21,
+    "nesab": 8
    }
   },
   "nt3elem": {
@@ -6265,6 +6279,948 @@
    "by": "table",
    "counts": {
     "7eqqhum": 0
+   }
+  },
+  "3ayla": {
+   "by": "table",
+   "counts": {
+    "3ayla": 0
+   }
+  },
+  "3aylti": {
+   "by": "table",
+   "counts": {
+    "3aylti": 0
+   }
+  },
+  "3ayltek": {
+   "by": "table",
+   "counts": {
+    "3ayltek": 0
+   }
+  },
+  "3ayltu": {
+   "by": "table",
+   "counts": {
+    "3ayltu": 0
+   }
+  },
+  "3ayletha": {
+   "by": "table",
+   "counts": {
+    "3ayletha": 0
+   }
+  },
+  "3ayletna": {
+   "by": "table",
+   "counts": {
+    "3ayletna": 0
+   }
+  },
+  "3ayletkum": {
+   "by": "table",
+   "counts": {
+    "3ayletkum": 0
+   }
+  },
+  "3aylethum": {
+   "by": "table",
+   "counts": {
+    "3aylethum": 0
+   }
+  },
+  "waldin": {
+   "by": "table",
+   "counts": {
+    "waldin": 0
+   }
+  },
+  "waldiya": {
+   "by": "table",
+   "counts": {
+    "waldiya": 0
+   }
+  },
+  "waldik": {
+   "by": "table",
+   "counts": {
+    "waldik": 0
+   }
+  },
+  "waldih": {
+   "by": "table",
+   "counts": {
+    "waldih": 0
+   }
+  },
+  "waldiha": {
+   "by": "table",
+   "counts": {
+    "waldiha": 0
+   }
+  },
+  "waldina": {
+   "by": "table",
+   "counts": {
+    "waldina": 0
+   }
+  },
+  "waldikum": {
+   "by": "table",
+   "counts": {
+    "waldikum": 0
+   }
+  },
+  "waldihum": {
+   "by": "table",
+   "counts": {
+    "waldihum": 0
+   }
+  },
+  "7fid": {
+   "by": "table",
+   "counts": {
+    "7fid": 0
+   }
+  },
+  "7fidi": {
+   "by": "table",
+   "counts": {
+    "7fidi": 0
+   }
+  },
+  "7fidek": {
+   "by": "table",
+   "counts": {
+    "7fidek": 0
+   }
+  },
+  "7fidu": {
+   "by": "table",
+   "counts": {
+    "7fidu": 0
+   }
+  },
+  "7fidha": {
+   "by": "table",
+   "counts": {
+    "7fidha": 0
+   }
+  },
+  "7fidna": {
+   "by": "table",
+   "counts": {
+    "7fidna": 0
+   }
+  },
+  "7fidkum": {
+   "by": "table",
+   "counts": {
+    "7fidkum": 0
+   }
+  },
+  "7fidhum": {
+   "by": "table",
+   "counts": {
+    "7fidhum": 0
+   }
+  },
+  "7fida": {
+   "by": "table",
+   "counts": {
+    "7fida": 0
+   }
+  },
+  "7fidti": {
+   "by": "table",
+   "counts": {
+    "7fidti": 0
+   }
+  },
+  "7fidtek": {
+   "by": "table",
+   "counts": {
+    "7fidtek": 0
+   }
+  },
+  "7fidtu": {
+   "by": "table",
+   "counts": {
+    "7fidtu": 0
+   }
+  },
+  "7fidtha": {
+   "by": "table",
+   "counts": {
+    "7fidtha": 0
+   }
+  },
+  "7fidtna": {
+   "by": "table",
+   "counts": {
+    "7fidtna": 0
+   }
+  },
+  "7fidtkum": {
+   "by": "table",
+   "counts": {
+    "7fidtkum": 0
+   }
+  },
+  "7fidthum": {
+   "by": "table",
+   "counts": {
+    "7fidthum": 0
+   }
+  },
+  "khtib": {
+   "by": "table",
+   "counts": {
+    "khtib": 0
+   }
+  },
+  "khtibi": {
+   "by": "table",
+   "counts": {
+    "khtibi": 0
+   }
+  },
+  "khtibek": {
+   "by": "table",
+   "counts": {
+    "khtibek": 0
+   }
+  },
+  "khtibu": {
+   "by": "table",
+   "counts": {
+    "khtibu": 0
+   }
+  },
+  "khtibha": {
+   "by": "table",
+   "counts": {
+    "khtibha": 0
+   }
+  },
+  "khtibna": {
+   "by": "table",
+   "counts": {
+    "khtibna": 0
+   }
+  },
+  "khtibkum": {
+   "by": "table",
+   "counts": {
+    "khtibkum": 0
+   }
+  },
+  "khtibhum": {
+   "by": "table",
+   "counts": {
+    "khtibhum": 0
+   }
+  },
+  "khtiba": {
+   "by": "table",
+   "counts": {
+    "khtiba": 0
+   }
+  },
+  "khtibti": {
+   "by": "table",
+   "counts": {
+    "khtibti": 0
+   }
+  },
+  "khtibtek": {
+   "by": "table",
+   "counts": {
+    "khtibtek": 0
+   }
+  },
+  "khtibtu": {
+   "by": "table",
+   "counts": {
+    "khtibtu": 0
+   }
+  },
+  "khtibtha": {
+   "by": "table",
+   "counts": {
+    "khtibtha": 0
+   }
+  },
+  "khtibtna": {
+   "by": "table",
+   "counts": {
+    "khtibtna": 0
+   }
+  },
+  "khtibtkum": {
+   "by": "table",
+   "counts": {
+    "khtibtkum": 0
+   }
+  },
+  "khtibthum": {
+   "by": "table",
+   "counts": {
+    "khtibthum": 0
+   }
+  },
+  "nsib": {
+   "by": "table",
+   "counts": {
+    "nsib": 0
+   }
+  },
+  "nsibi": {
+   "by": "table",
+   "counts": {
+    "nsibi": 3
+   }
+  },
+  "nsibek": {
+   "by": "table",
+   "counts": {
+    "nsibek": 0
+   }
+  },
+  "nsibu": {
+   "by": "table",
+   "counts": {
+    "nsibu": 0
+   }
+  },
+  "nsibha": {
+   "by": "table",
+   "counts": {
+    "nsibha": 0
+   }
+  },
+  "nsibna": {
+   "by": "table",
+   "counts": {
+    "nsibna": 0
+   }
+  },
+  "nsibkum": {
+   "by": "table",
+   "counts": {
+    "nsibkum": 0
+   }
+  },
+  "nsibhum": {
+   "by": "table",
+   "counts": {
+    "nsibhum": 0
+   }
+  },
+  "nsiba": {
+   "by": "table",
+   "counts": {
+    "nsiba": 0
+   }
+  },
+  "nsibti": {
+   "by": "table",
+   "counts": {
+    "nsibti": 0
+   }
+  },
+  "nsibtek": {
+   "by": "table",
+   "counts": {
+    "nsibtek": 0
+   }
+  },
+  "nsibtu": {
+   "by": "table",
+   "counts": {
+    "nsibtu": 3
+   }
+  },
+  "nsibtha": {
+   "by": "table",
+   "counts": {
+    "nsibtha": 0
+   }
+  },
+  "nsibtna": {
+   "by": "table",
+   "counts": {
+    "nsibtna": 0
+   }
+  },
+  "nsibtkum": {
+   "by": "table",
+   "counts": {
+    "nsibtkum": 0
+   }
+  },
+  "nsibthum": {
+   "by": "table",
+   "counts": {
+    "nsibthum": 0
+   }
+  },
+  "reqba": {
+   "by": "table",
+   "counts": {
+    "reqba": 0
+   }
+  },
+  "rqebti": {
+   "by": "table",
+   "counts": {
+    "rqebti": 0
+   }
+  },
+  "rqebtek": {
+   "by": "table",
+   "counts": {
+    "rqebtek": 0
+   }
+  },
+  "rqebtu": {
+   "by": "table",
+   "counts": {
+    "rqebtu": 0
+   }
+  },
+  "rqebtha": {
+   "by": "table",
+   "counts": {
+    "rqebtha": 0
+   }
+  },
+  "rqebtna": {
+   "by": "table",
+   "counts": {
+    "rqebtna": 0
+   }
+  },
+  "rqebtkum": {
+   "by": "table",
+   "counts": {
+    "rqebtkum": 0
+   }
+  },
+  "rqebthum": {
+   "by": "table",
+   "counts": {
+    "rqebthum": 0
+   }
+  },
+  "sder": {
+   "by": "table",
+   "counts": {
+    "sder": 5
+   }
+  },
+  "sedri": {
+   "by": "table",
+   "counts": {
+    "sedri": 0
+   }
+  },
+  "sedrek": {
+   "by": "table",
+   "counts": {
+    "sedrek": 0
+   }
+  },
+  "sedru": {
+   "by": "table",
+   "counts": {
+    "sedru": 0
+   }
+  },
+  "sderha": {
+   "by": "table",
+   "counts": {
+    "sderha": 0
+   }
+  },
+  "sderna": {
+   "by": "table",
+   "counts": {
+    "sderna": 0
+   }
+  },
+  "sderkum": {
+   "by": "table",
+   "counts": {
+    "sderkum": 0
+   }
+  },
+  "sderhum": {
+   "by": "table",
+   "counts": {
+    "sderhum": 0
+   }
+  },
+  "lsan": {
+   "by": "table",
+   "counts": {
+    "lsan": 6
+   }
+  },
+  "lsani": {
+   "by": "table",
+   "counts": {
+    "lsani": 3
+   }
+  },
+  "lsanek": {
+   "by": "table",
+   "counts": {
+    "lsanek": 4
+   }
+  },
+  "lsanu": {
+   "by": "table",
+   "counts": {
+    "lsanu": 0
+   }
+  },
+  "lsanha": {
+   "by": "table",
+   "counts": {
+    "lsanha": 0
+   }
+  },
+  "lsanna": {
+   "by": "table",
+   "counts": {
+    "lsanna": 0
+   }
+  },
+  "lsankum": {
+   "by": "table",
+   "counts": {
+    "lsankum": 0
+   }
+  },
+  "lsanhum": {
+   "by": "table",
+   "counts": {
+    "lsanhum": 0
+   }
+  },
+  "dfer": {
+   "by": "table",
+   "counts": {
+    "dfer": 0
+   }
+  },
+  "defri": {
+   "by": "table",
+   "counts": {
+    "defri": 0
+   }
+  },
+  "defrek": {
+   "by": "table",
+   "counts": {
+    "defrek": 0
+   }
+  },
+  "defru": {
+   "by": "table",
+   "counts": {
+    "defru": 0
+   }
+  },
+  "dferha": {
+   "by": "table",
+   "counts": {
+    "dferha": 0
+   }
+  },
+  "dferna": {
+   "by": "table",
+   "counts": {
+    "dferna": 0
+   }
+  },
+  "dferkum": {
+   "by": "table",
+   "counts": {
+    "dferkum": 0
+   }
+  },
+  "dferhum": {
+   "by": "table",
+   "counts": {
+    "dferhum": 0
+   }
+  },
+  "jeld": {
+   "by": "table",
+   "counts": {
+    "jeld": 8
+   }
+  },
+  "jeldi": {
+   "by": "table",
+   "counts": {
+    "jeldi": 0
+   }
+  },
+  "jeldek": {
+   "by": "table",
+   "counts": {
+    "jeldek": 0
+   }
+  },
+  "jeldu": {
+   "by": "table",
+   "counts": {
+    "jeldu": 0
+   }
+  },
+  "jeldha": {
+   "by": "table",
+   "counts": {
+    "jeldha": 0
+   }
+  },
+  "jeldna": {
+   "by": "table",
+   "counts": {
+    "jeldna": 0
+   }
+  },
+  "jeldkum": {
+   "by": "table",
+   "counts": {
+    "jeldkum": 0
+   }
+  },
+  "jeldhum": {
+   "by": "table",
+   "counts": {
+    "jeldhum": 0
+   }
+  },
+  "khedd": {
+   "by": "table",
+   "counts": {
+    "khedd": 0
+   }
+  },
+  "kheddi": {
+   "by": "table",
+   "counts": {
+    "kheddi": 0
+   }
+  },
+  "kheddek": {
+   "by": "table",
+   "counts": {
+    "kheddek": 0
+   }
+  },
+  "kheddu": {
+   "by": "table",
+   "counts": {
+    "kheddu": 0
+   }
+  },
+  "kheddha": {
+   "by": "table",
+   "counts": {
+    "kheddha": 0
+   }
+  },
+  "kheddna": {
+   "by": "table",
+   "counts": {
+    "kheddna": 0
+   }
+  },
+  "kheddkum": {
+   "by": "table",
+   "counts": {
+    "kheddkum": 0
+   }
+  },
+  "kheddhum": {
+   "by": "table",
+   "counts": {
+    "kheddhum": 0
+   }
+  },
+  "7ajeb": {
+   "by": "table",
+   "counts": {
+    "7ajeb": 0
+   }
+  },
+  "7ajbi": {
+   "by": "table",
+   "counts": {
+    "7ajbi": 0
+   }
+  },
+  "7ajbek": {
+   "by": "table",
+   "counts": {
+    "7ajbek": 0
+   }
+  },
+  "7ajbu": {
+   "by": "table",
+   "counts": {
+    "7ajbu": 0
+   }
+  },
+  "7ajbha": {
+   "by": "table",
+   "counts": {
+    "7ajbha": 0
+   }
+  },
+  "7ajbna": {
+   "by": "table",
+   "counts": {
+    "7ajbna": 0
+   }
+  },
+  "7ajbkum": {
+   "by": "table",
+   "counts": {
+    "7ajbkum": 0
+   }
+  },
+  "7ajbhum": {
+   "by": "table",
+   "counts": {
+    "7ajbhum": 0
+   }
+  },
+  "l7ya": {
+   "by": "table",
+   "counts": {
+    "l7ya": 15
+   }
+  },
+  "l7yti": {
+   "by": "table",
+   "counts": {
+    "l7yti": 0
+   }
+  },
+  "l7ytek": {
+   "by": "table",
+   "counts": {
+    "l7ytek": 0
+   }
+  },
+  "l7ytu": {
+   "by": "table",
+   "counts": {
+    "l7ytu": 0
+   }
+  },
+  "l7ytha": {
+   "by": "table",
+   "counts": {
+    "l7ytha": 0
+   }
+  },
+  "l7ytna": {
+   "by": "table",
+   "counts": {
+    "l7ytna": 0
+   }
+  },
+  "l7ytkum": {
+   "by": "table",
+   "counts": {
+    "l7ytkum": 0
+   }
+  },
+  "l7ythum": {
+   "by": "table",
+   "counts": {
+    "l7ythum": 0
+   }
+  },
+  "kebda": {
+   "by": "table",
+   "counts": {
+    "kebda": 0
+   }
+  },
+  "kebdti": {
+   "by": "table",
+   "counts": {
+    "kebdti": 0
+   }
+  },
+  "kebdtek": {
+   "by": "table",
+   "counts": {
+    "kebdtek": 0
+   }
+  },
+  "kebdtu": {
+   "by": "table",
+   "counts": {
+    "kebdtu": 0
+   }
+  },
+  "kebdtha": {
+   "by": "table",
+   "counts": {
+    "kebdtha": 0
+   }
+  },
+  "kebdtna": {
+   "by": "table",
+   "counts": {
+    "kebdtna": 0
+   }
+  },
+  "kebdtkum": {
+   "by": "table",
+   "counts": {
+    "kebdtkum": 0
+   }
+  },
+  "kebdthum": {
+   "by": "table",
+   "counts": {
+    "kebdthum": 0
+   }
+  },
+  "mukh": {
+   "by": "table",
+   "counts": {
+    "mukh": 3
+   }
+  },
+  "mukhi": {
+   "by": "table",
+   "counts": {
+    "mukhi": 4
+   }
+  },
+  "mukhek": {
+   "by": "table",
+   "counts": {
+    "mukhek": 0
+   }
+  },
+  "mukhu": {
+   "by": "table",
+   "counts": {
+    "mukhu": 0
+   }
+  },
+  "mukhha": {
+   "by": "table",
+   "counts": {
+    "mukhha": 0
+   }
+  },
+  "mukhna": {
+   "by": "table",
+   "counts": {
+    "mukhna": 0
+   }
+  },
+  "mukhkum": {
+   "by": "table",
+   "counts": {
+    "mukhkum": 0
+   }
+  },
+  "mukhhum": {
+   "by": "table",
+   "counts": {
+    "mukhhum": 0
+   }
+  },
+  "sut": {
+   "by": "table",
+   "counts": {
+    "sut": 48
+   }
+  },
+  "suti": {
+   "by": "table",
+   "counts": {
+    "suti": 0
+   }
+  },
+  "sutek": {
+   "by": "table",
+   "counts": {
+    "sutek": 3
+   }
+  },
+  "sutu": {
+   "by": "table",
+   "counts": {
+    "sutu": 0
+   }
+  },
+  "sutha": {
+   "by": "table",
+   "counts": {
+    "sutha": 0
+   }
+  },
+  "sutna": {
+   "by": "table",
+   "counts": {
+    "sutna": 0
+   }
+  },
+  "sutkum": {
+   "by": "table",
+   "counts": {
+    "sutkum": 0
+   }
+  },
+  "suthum": {
+   "by": "table",
+   "counts": {
+    "suthum": 0
+   }
+  },
+  "3eqli": {
+   "by": "table",
+   "counts": {
+    "3eqli": 0
+   }
+  },
+  "3eqlek": {
+   "by": "table",
+   "counts": {
+    "3eqlek": 6
+   }
+  },
+  "3qelha": {
+   "by": "table",
+   "counts": {
+    "3qelha": 0
+   }
+  },
+  "3qelkum": {
+   "by": "table",
+   "counts": {
+    "3qelkum": 0
+   }
+  },
+  "3qelhum": {
+   "by": "table",
+   "counts": {
+    "3qelhum": 0
    }
   },
   "7tta": {
