@@ -66,10 +66,14 @@ const slotOf = ({ n, f, p }) => {
   return { k: FRAMES[f].num === 'pl' ? 2 : n.g === 'f' ? 1 : 0, def: f === 'def' };
 };
 
+// weld and bent are son and daughter with "my", and boy and girl without it.
+const NOUN_EN = { weld: 'boy', bent: 'girl' };
+const nounEn = n => NOUN_EN[n.id] || first(n.en);
+
 // The phrase around the blank, in both scripts, and its English.
 function frame({ a, n, f, p }) {
   if (f === 'pron') return { lat: PRON[p].lat + ' ___', ar: PRON[p].ar + ' ___', en: PRON_EN[p] + ' ' + enAdj(a, { topic: 'people' }) };
-  const adj = enAdj(a, n), noun = first(n.en);
+  const adj = enAdj(a, n), noun = nounEn(n);
   const kin = KIN.has(n.id);
   const subj = kin ? { lat: n.mine.lat[0], ar: n.mine.ar[0], en: 'my ' + noun } : { lat: n.def.lat, ar: n.def.ar, en: 'the ' + noun };
   switch (f) {
@@ -77,8 +81,8 @@ function frame({ a, n, f, p }) {
     case 'def': return { lat: n.def.lat + ' ___', ar: n.def.ar + ' ___', en: 'the ' + adj + ' ' + noun };
     case 'pred': return { lat: subj.lat + ' ___', ar: subj.ar + ' ___', en: subj.en + ' is ' + adj };
     case 'neg': return { lat: subj.lat + ' ' + MACHI.lat + ' ___', ar: subj.ar + ' ' + MACHI.ar + ' ___', en: subj.en + ' is not ' + adj };
-    case 'pl': return { lat: n.pl.def.lat + ' ___', ar: n.pl.def.ar + ' ___', en: 'the ' + enPlural(n.en) + ' are ' + adj };
-    default: return { lat: n.pl.lat + ' ___', ar: n.pl.ar + ' ___', en: adj + ' ' + enPlural(n.en) };
+    case 'pl': return { lat: n.pl.def.lat + ' ___', ar: n.pl.def.ar + ' ___', en: 'the ' + enPlural(nounEn(n)) + ' are ' + adj };
+    default: return { lat: n.pl.lat + ' ___', ar: n.pl.ar + ' ___', en: adj + ' ' + enPlural(nounEn(n)) };
   }
 }
 
@@ -89,7 +93,7 @@ function why({ a, n, f, p }, { k, def }) {
   if (f === 'pron') s = PRON[p].lat + (k === 2 ? ' is plural, so the plural: ' : k === 1 ? ' is feminine, so the feminine: ' : ' is masculine, so the adjective stays as it is: ') + ans + '.';
   else if (k === 2) s = 'A plural noun takes the plural adjective' + (isHuman(n) ? ': ' : ', even for things: ') + ans + '.';
   else s = n.lat + ' is ' + G_NAME[n.g === 'f' ? 1 : 0] + (k === 1 ? ', so the feminine: ' + ans + '.' : ', so the adjective stays as it is: ' + ans + '.');
-  if (f === 'def') s += ' With the on both words it is a phrase, the ' + enAdj(a, n) + ' ' + first(n.en) + '. With the on the noun only, it would be a sentence.';
+  if (f === 'def') s += ' With the on both words it is a phrase, the ' + enAdj(a, n) + ' ' + nounEn(n) + '. With the on the noun only, it would be a sentence.';
   if (f === 'pred' || f === 'pl') s += ' The article goes on the noun only: that makes it a sentence.';
   if (f === 'neg') s += ' machi makes an adjective negative; ma...ch is for verbs.';
   return s;
