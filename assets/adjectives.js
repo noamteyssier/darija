@@ -106,7 +106,10 @@ function render(it) {
   const answer = form(a, k, def);
   // Likeliest mix-ups first: the wrong gender or number, another adjective that fits, then the article.
   const wrongK = k === 2 ? (n ? (n.g === 'f' ? 1 : 0) : 0) : 1 - k;
-  const others = shuffle(n ? ADJS.filter(o => o.id !== a.id && nounsFor(o, [n]).length && (!PRED_ONLY.has(o.id) || !FRAMES[it.f].attr)) : ADJS.filter(o => o.human && o.id !== a.id));
+  // An adjective with the same English (meskin and fqir are both "poor") would be a second right answer.
+  const en = enAdj(a, n || { topic: 'people' });
+  const others = shuffle(n ? ADJS.filter(o => o.id !== a.id && nounsFor(o, [n]).length && (!PRED_ONLY.has(o.id) || !FRAMES[it.f].attr) && enAdj(o, n) !== en)
+    : ADJS.filter(o => o.human && o.id !== a.id && enAdj(o, { topic: 'people' }) !== en));
   const near = [...others.filter(o => o.group === a.group), ...others.filter(o => o.group !== a.group)];
   const options = [
     form(a, wrongK, def),
