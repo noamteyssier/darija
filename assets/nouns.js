@@ -1,5 +1,6 @@
 import { $, OWNER, prefs, header, load, esc, getJSON, shuffle } from './common.js';
 import { quiz, formTable } from './quiz.js';
+import { adjsFor as fitting, pluralOk, enAdj, first, enPlural, article } from './adjectives-data.js';
 
 header();
 const st = load('nouns-set', { module: 'mine', owners: OWNER.map((_, i) => i) });
@@ -8,33 +9,10 @@ const { nouns: NOUNS, adjectives: ALL_ADJS } = await getJSON('data/nouns.json');
 const ADJS = ALL_ADJS.filter(a => a.src);
 const A = Object.fromEntries(ADJS.map(a => [a.id, a]));
 
-// Which noun topics each adjective makes sense with.
-const ALL = ['family', 'people', 'body', 'home', 'clothes', 'things', 'transport', 'places', 'nature', 'animal', 'work'];
-const FOOD = ['food'];
-const STUFF = ['home', 'clothes', 'things', 'transport'];
-const HUMAN = ['family', 'people'];
-const ADJ_FOR = {
-  kbir: [...ALL, ...FOOD], sghir: [...ALL, ...FOOD], zwin: [...ALL, 'abstract'], mzyan: [...ALL, ...FOOD, 'abstract', 'time'], khayb: [...ALL, ...FOOD, 'abstract', 'time'],
-  twil: [...HUMAN, 'clothes', 'time'], qsir: [...HUMAN, 'clothes', 'time'],
-  jdid: [...STUFF, 'places', 'work', 'time'], qdim: [...STUFF, 'places', 'work'],
-  nqi: ['body', ...STUFF, 'places', 'animal'], mussekh: ['body', ...STUFF, 'places', 'animal'],
-  ghali: [...STUFF, ...FOOD], rkhis: [...STUFF, ...FOOD], b3id: ['places'], qrib: ['places'], '7lu': HUMAN, bsit: ['abstract', 'work'],
-  fer7an: HUMAN, meskin: [...HUMAN, 'animal'], '3iyan': [...HUMAN, 'animal'], ji3an: [...HUMAN, 'animal'], mchghul: HUMAN, mrid: [...HUMAN, 'animal'],
-  byed: [...STUFF, 'animal'], k7el: [...STUFF, 'animal'], '7mer': STUFF, zreq: STUFF, khder: STUFF, sfer: STUFF,
-};
-// Kin words that already mean "my", mass nouns and things there is only one of.
-const NO_AGREE = new Set(['bba', 'mmi', 'khu', 'khet', 'chems', 'ch3er', 'nas', 'bolis', 'bnadm', 'denya', 'sma', 'qmer', 'chta', 'ri7', 'telj', '3afya', 'ard', 'dem']);
-const adjsFor = n => ADJS.filter(a => (ADJ_FOR[a.id] || []).includes(n.topic));
+// Kin words that already mean "my" are left out of agreement.
+const KIN_MY = new Set(['bba', 'mmi', 'khu', 'khet']);
+const adjsFor = n => (KIN_MY.has(n.id) ? [] : fitting(n, ADJS));
 
-const first = en => en.split(' / ')[0];
-function enPlural(en) {
-  const m = first(en).match(/^([^(]*?)\s*(\(.*\))?$/);
-  const w = m[1], tail = m[2] ? ' ' + m[2] : '';
-  const irr = { man: 'men', woman: 'women', child: 'children', fish: 'fish', foot: 'feet', knife: 'knives', shoes: 'shoes', pants: 'pants', 'small shop': 'small shops', 'sheet of paper': 'sheets of paper', sheep: 'sheep', mouse: 'mice', tooth: 'teeth' };
-  const p = irr[w] || (/[^aeiou]y$/.test(w) ? w.slice(0, -1) + 'ies' : /(s|sh|ch|x)$/.test(w) ? w + 'es' : w + 's');
-  return p + tail;
-}
-const article = w => (/^[aeiou]/.test(w) ? 'an ' : 'a ') + w;
 const G = { m: { lat: 'masculine', ar: 'مذكر' }, f: { lat: 'feminine', ar: 'مؤنث' } };
 
 function genderWhy(n) {
@@ -86,7 +64,7 @@ const MODULES = {
     intro: '<p>Most nouns ending in <strong>-a</strong> are feminine; the rest are masculine. Exceptions: body parts that come in pairs (yedd, 3in, rjel, wden), dar and chems are feminine.</p><p>Adjectives come after the noun and add <strong>-a</strong> for a feminine noun: dar kbira, a big house. With <strong>the</strong>, both words take it: d-dar l-kbira. Without it on the adjective, d-dar kbira is a sentence: the house is big.</p>',
     pool: () => [
       ...NOUNS.map(n => ({ n, kind: 'g', key: 'g|' + n.id })),
-      ...NOUNS.filter(n => !NO_AGREE.has(n.id)).flatMap(n => adjsFor(n).flatMap(a => [0, 1].map(d => ({ n, a, d, kind: 'a', key: 'a|' + n.id + '|' + a.id + '|' + d })))),
+      ...NOUNS.flatMap(n => adjsFor(n).flatMap(a => [0, 1].map(d => ({ n, a, d, kind: 'a', key: 'a|' + n.id + '|' + a.id + '|' + d })))),
     ],
     render: it => {
       const { n } = it;
@@ -100,7 +78,7 @@ const MODULES = {
       }
       const { a, d } = it, gi = n.g === 'f' ? 1 : 0, wi = 1 - gi;
       const phrase = (k, def) => def ? { lat: n.def.lat + ' ' + a.def.lat[k], ar: n.def.ar + ' ' + a.def.ar[k] } : { lat: n.lat + ' ' + a.lat[k], ar: n.ar + ' ' + a.ar[k] };
-      const en = (d ? 'the ' + a.en.split(' / ')[0] + ' ' + first(n.en) : article(a.en.split(' / ')[0] + ' ' + first(n.en)));
+      const en = (d ? 'the ' + enAdj(a, n) + ' ' + first(n.en) : article(enAdj(a, n) + ' ' + first(n.en)));
       const options = [phrase(wi, d)];
       options.push(d ? { lat: n.def.lat + ' ' + a.lat[gi], ar: n.def.ar + ' ' + a.ar[gi] } : phrase(gi, 1));
       options.push(phrase(wi, !d));
@@ -119,7 +97,7 @@ const MODULES = {
     pool: () => [
       ...NOUNS.filter(n => n.pl).map(n => ({ n, kind: 'n', key: 'pn|' + n.id })),
       ...ADJS.map(a => ({ a, kind: 'adj', key: 'pa|' + a.id })),
-      ...NOUNS.filter(n => n.pl && !NO_AGREE.has(n.id)).flatMap(n => adjsFor(n).map(a => ({ n, a, kind: 'p', key: 'pp|' + n.id + '|' + a.id }))),
+      ...NOUNS.filter(n => n.pl).flatMap(n => adjsFor(n).filter(a => pluralOk(a, n)).map(a => ({ n, a, kind: 'p', key: 'pp|' + n.id + '|' + a.id }))),
     ],
     render: it => {
       if (it.kind === 'n') {
@@ -148,7 +126,7 @@ const MODULES = {
       return {
         chip: 'Plural agreement', gloss: n.en + ' + ' + a.en,
         word: { lat: n.lat + ' + ' + a.lat[0], ar: n.ar + ' + ' + a.ar[0] }, small: true,
-        ask: { lat: a.en.split(' / ')[0] + ' ' + enPlural(n.en), ar: '' },
+        ask: { lat: enAdj(a, n) + ' ' + enPlural(n.en), ar: '' },
         answer: { lat: n.pl.lat + ' ' + a.lat[2], ar: n.pl.ar + ' ' + a.ar[2] },
         options: [
           { lat: n.pl.lat + ' ' + a.lat[gi], ar: n.pl.ar + ' ' + a.ar[gi] },
