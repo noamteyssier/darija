@@ -133978,5 +133978,1455 @@
    "ar": "هوما ما غاديش يستاسلمو فالماتش",
    "en": "They're not going to surrender in the match."
   }
+ ],
+ "mess": [
+  {
+   "slot": 0,
+   "lat": "messit l-7elwa f l-mdrasa",
+   "ar": "مصيت الحلوة فالمدرسة",
+   "en": "I sucked the candy at school."
+  },
+  {
+   "slot": 1,
+   "lat": "ma messitch sba3 dyali l-yum",
+   "ar": "ما مصيتش صباع ديالي اليوم",
+   "en": "I didn't suck my finger today."
+  },
+  {
+   "slot": 2,
+   "lat": "messiti s-sukar b3d l-qehwa",
+   "ar": "مصيتي السكر بعد القهوة",
+   "en": "You (m.) sucked the sugar after the coffee."
+  },
+  {
+   "slot": 3,
+   "lat": "ma messitich l-7elwa bezzaf",
+   "ar": "ما مصيتيش الحلوة بزاف",
+   "en": "You (m.) didn't suck the candy a lot."
+  },
+  {
+   "slot": 4,
+   "lat": "messiti s-sukar f d-dar",
+   "ar": "مصيتي السكر فالدار",
+   "en": "You (f.) sucked the sugar at home."
+  },
+  {
+   "slot": 5,
+   "lat": "ma messitich l-3sel f l-ghaba",
+   "ar": "ما مصيتيش العسل فالغابة",
+   "en": "You (f.) didn't suck the honey in the forest."
+  },
+  {
+   "slot": 6,
+   "lat": "mess l-7lib bkri",
+   "ar": "مص الحليب بكري",
+   "en": "He sucked the milk early."
+  },
+  {
+   "slot": 7,
+   "lat": "ma messch l-7elwa f d-dar",
+   "ar": "ما مصش الحلوة فالدار",
+   "en": "He didn't suck the candy at home."
+  },
+  {
+   "slot": 8,
+   "lat": "messat l-3nab f s-suq",
+   "ar": "مصات العنب فالسوق",
+   "en": "She sucked the grapes at the market."
+  },
+  {
+   "slot": 9,
+   "lat": "ma messatch sba3 dyalha",
+   "ar": "ما مصاتش صباع ديالها",
+   "en": "She didn't suck her finger."
+  },
+  {
+   "slot": 10,
+   "lat": "messina s-sukar f l-mdina",
+   "ar": "مصينا السكر فالمدينة",
+   "en": "We sucked the sugar in the city."
+  },
+  {
+   "slot": 11,
+   "lat": "ma messinach l-7elwa b3d l-khdma",
+   "ar": "ما مصيناش الحلوة بعد الخدمة",
+   "en": "We didn't suck the candy after work."
+  },
+  {
+   "slot": 12,
+   "lat": "messitu l-7elwa f s-suq",
+   "ar": "مصيتو الحلوة فالسوق",
+   "en": "You (pl.) sucked the candy at the market."
+  },
+  {
+   "slot": 13,
+   "lat": "ma messituch l-7lib l-yum",
+   "ar": "ما مصيتوش الحليب اليوم",
+   "en": "You (pl.) didn't suck the milk today."
+  },
+  {
+   "slot": 14,
+   "lat": "messu sba3 dyalhum f l-mdrasa",
+   "ar": "مصو صباع ديالهم فالمدرسة",
+   "en": "They sucked their fingers at school."
+  },
+  {
+   "slot": 15,
+   "lat": "ma messuch l-7lib f d-dar",
+   "ar": "ما مصوش الحليب فالدار",
+   "en": "They didn't suck the milk at home."
+  },
+  {
+   "slot": 16,
+   "lat": "kanmess sba3 dyali kul lila",
+   "ar": "كنمص صباع ديالي كل ليلة",
+   "en": "I suck my finger every night."
+  },
+  {
+   "slot": 17,
+   "lat": "ma kanmessch l-7elwa kul nhar",
+   "ar": "ما كنمصش الحلوة كل نهار",
+   "en": "I don't suck candy every day."
+  },
+  {
+   "slot": 18,
+   "lat": "katmess l-3nab kul sbah",
+   "ar": "كتمص العنب كل صباح",
+   "en": "You (m.) suck grapes every morning."
+  },
+  {
+   "slot": 19,
+   "lat": "ma katmessch sba3 dyalk f l-mdrasa",
+   "ar": "ما كتمصش صباع ديالك فالمدرسة",
+   "en": "You (m.) don't suck your finger at school."
+  },
+  {
+   "slot": 20,
+   "lat": "katmessi s-sukar kul lila",
+   "ar": "كتمصي السكر كل ليلة",
+   "en": "You (f.) suck sugar every night."
+  },
+  {
+   "slot": 21,
+   "lat": "ma katmessich l-7elwa l-yum",
+   "ar": "ما كتمصيش الحلوة اليوم",
+   "en": "You (f.) don't suck the candy today."
+  },
+  {
+   "slot": 22,
+   "lat": "kaymess sba3 dyalu f d-dar",
+   "ar": "كيمص صباع ديالو فالدار",
+   "en": "He sucks his finger at home."
+  },
+  {
+   "slot": 23,
+   "lat": "ma kaymessch l-7elwa b3d l-khdma",
+   "ar": "ما كيمصش الحلوة بعد الخدمة",
+   "en": "He doesn't suck the candy after work."
+  },
+  {
+   "slot": 24,
+   "lat": "katmess sba3 dyalha kul nhar",
+   "ar": "كتمص صباع ديالها كل نهار",
+   "en": "She sucks her finger every day."
+  },
+  {
+   "slot": 25,
+   "lat": "ma katmessch s-sukar f l-ma7al",
+   "ar": "ما كتمصش السكر فالمحل",
+   "en": "She doesn't suck sugar at the shop."
+  },
+  {
+   "slot": 26,
+   "lat": "kanmessu s-sukar kul sbah",
+   "ar": "كنمصو السكر كل صباح",
+   "en": "We suck sugar every morning."
+  },
+  {
+   "slot": 27,
+   "lat": "ma kanmessuch l-3sel b3d l-khdma",
+   "ar": "ما كنمصوش العسل بعد الخدمة",
+   "en": "We don't suck the honey after work."
+  },
+  {
+   "slot": 28,
+   "lat": "katmessu sba3 dyalkum f d-dar",
+   "ar": "كتمصو صباع ديالكم فالدار",
+   "en": "You (pl.) suck your fingers at home."
+  },
+  {
+   "slot": 29,
+   "lat": "ma katmessuch l-7elwa kul lila",
+   "ar": "ما كتمصوش الحلوة كل ليلة",
+   "en": "You (pl.) don't suck candy every night."
+  },
+  {
+   "slot": 30,
+   "lat": "kaymessu s-sukar kul lila",
+   "ar": "كيمصو السكر كل ليلة",
+   "en": "They suck sugar every night."
+  },
+  {
+   "slot": 31,
+   "lat": "ma kaymessuch sba3 dyalhum",
+   "ar": "ما كيمصوش صباع ديالهم",
+   "en": "They don't suck their fingers."
+  },
+  {
+   "slot": 32,
+   "lat": "ghadi nmess l-7elwa ghedda",
+   "ar": "غادي نمص الحلوة غدا",
+   "en": "I'm going to suck the candy tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ma ghadich nmess sba3 dyali daba",
+   "ar": "ما غاديش نمص صباع ديالي دابا",
+   "en": "I'm not going to suck my finger now."
+  },
+  {
+   "slot": 34,
+   "lat": "ghadi tmess l-7elwa f l-mdrasa",
+   "ar": "غادي تمص الحلوة فالمدرسة",
+   "en": "You (m.) are going to suck the candy at school."
+  },
+  {
+   "slot": 35,
+   "lat": "ma ghadich tmess sba3 dyalk",
+   "ar": "ما غاديش تمص صباع ديالك",
+   "en": "You (m.) are not going to suck your finger."
+  },
+  {
+   "slot": 36,
+   "lat": "ghadi tmessi l-7elwa ghedda",
+   "ar": "غادي تمصي الحلوة غدا",
+   "en": "You (f.) are going to suck the candy tomorrow."
+  },
+  {
+   "slot": 37,
+   "lat": "ma ghadich tmessi l-3nab bezzaf",
+   "ar": "ما غاديش تمصي العنب بزاف",
+   "en": "You (f.) are not going to suck the grapes a lot."
+  },
+  {
+   "slot": 38,
+   "lat": "ghadi ymess s-sukar b3d l-qehwa",
+   "ar": "غادي يمص السكر بعد القهوة",
+   "en": "He's going to suck the sugar after the coffee."
+  },
+  {
+   "slot": 39,
+   "lat": "ma ghadich ymess l-7elwa daba",
+   "ar": "ما غاديش يمص الحلوة دابا",
+   "en": "He's not going to suck the candy now."
+  },
+  {
+   "slot": 40,
+   "lat": "ghadi tmess sba3 dyalha f d-dar",
+   "ar": "غادي تمص صباع ديالها فالدار",
+   "en": "She's going to suck her finger at home."
+  },
+  {
+   "slot": 41,
+   "lat": "ma ghadich tmess l-3nab kul nhar",
+   "ar": "ما غاديش تمص العنب كل نهار",
+   "en": "She's not going to suck grapes every day."
+  },
+  {
+   "slot": 42,
+   "lat": "ghadi nmessu s-sukar ghedda",
+   "ar": "غادي نمصو السكر غدا",
+   "en": "We're going to suck sugar tomorrow."
+  },
+  {
+   "slot": 43,
+   "lat": "ma ghadich nmessu l-7elwa bezzaf",
+   "ar": "ما غاديش نمصو الحلوة بزاف",
+   "en": "We're not going to suck the candy a lot."
+  },
+  {
+   "slot": 44,
+   "lat": "ghadi tmessu l-7elwa b t-tobis",
+   "ar": "غادي تمصو الحلوة بالطوبيس",
+   "en": "You (pl.) are going to suck the candy on the bus."
+  },
+  {
+   "slot": 45,
+   "lat": "ma ghadich tmessu sba3 dyalkum",
+   "ar": "ما غاديش تمصو صباع ديالكم",
+   "en": "You (pl.) are not going to suck your fingers."
+  },
+  {
+   "slot": 46,
+   "lat": "ghadi ymessu l-3sel f l-ghaba",
+   "ar": "غادي يمصو العسل فالغابة",
+   "en": "They're going to suck honey in the forest."
+  },
+  {
+   "slot": 47,
+   "lat": "ma ghadich ymessu sba3 dyalhum ghedda",
+   "ar": "ما غاديش يمصو صباع ديالهم غدا",
+   "en": "They're not going to suck their fingers tomorrow."
+  }
+ ],
+ "nja": [
+  {
+   "slot": 0,
+   "lat": "ana njit mn l-7rb",
+   "ar": "انا نجيت من الحرب",
+   "en": "I survived the war."
+  },
+  {
+   "slot": 1,
+   "lat": "ana ma njitch mn l-7adit",
+   "ar": "انا ما نجيتش من الحادث",
+   "en": "I didn't survive the accident."
+  },
+  {
+   "slot": 2,
+   "lat": "nta njiti f l-jbel",
+   "ar": "نتا نجيتي فالجبل",
+   "en": "You survived in the mountains."
+  },
+  {
+   "slot": 3,
+   "lat": "nta ma njitich f l-bhar",
+   "ar": "نتا ما نجيتيش فالبحر",
+   "en": "You didn't survive at sea."
+  },
+  {
+   "slot": 4,
+   "lat": "nti njiti mn l-tufan",
+   "ar": "نتي نجيتي من الطوفان",
+   "en": "You (f.) survived the flood."
+  },
+  {
+   "slot": 5,
+   "lat": "nti ma njitich f n-nar",
+   "ar": "نتي ما نجيتيش فالنار",
+   "en": "You (f.) didn't survive the fire."
+  },
+  {
+   "slot": 6,
+   "lat": "huwa nja mn l-zelzla",
+   "ar": "هو نجا من الزلزلة",
+   "en": "He survived the earthquake."
+  },
+  {
+   "slot": 7,
+   "lat": "huwa ma njach l-chta",
+   "ar": "هو ما نجاش الشتا",
+   "en": "He didn't survive the winter."
+  },
+  {
+   "slot": 8,
+   "lat": "hiya njat f l-bhar",
+   "ar": "هي نجات فالبحر",
+   "en": "She survived at sea."
+  },
+  {
+   "slot": 9,
+   "lat": "hiya ma njatch mn l-kelb",
+   "ar": "هي ما نجاتش من الكلب",
+   "en": "She didn't get away from the dog."
+  },
+  {
+   "slot": 10,
+   "lat": "7na njina mn l-bard",
+   "ar": "حنا نجينا من البرد",
+   "en": "We survived the cold."
+  },
+  {
+   "slot": 11,
+   "lat": "7na ma njinach mn l-7adit",
+   "ar": "حنا ما نجيناش من الحادث",
+   "en": "We didn't survive the accident."
+  },
+  {
+   "slot": 12,
+   "lat": "ntuma njitu f l-wad",
+   "ar": "نتوما نجيتو فالواد",
+   "en": "You (pl.) survived in the river."
+  },
+  {
+   "slot": 13,
+   "lat": "ntuma ma njituch mn t-tumubil",
+   "ar": "نتوما ما نجيتوش من التوموبيل",
+   "en": "You (pl.) didn't survive the car crash."
+  },
+  {
+   "slot": 14,
+   "lat": "huma njaw mn l-mrid",
+   "ar": "هوما نجاو من المريض",
+   "en": "They recovered from the illness."
+  },
+  {
+   "slot": 15,
+   "lat": "huma ma njawch mn l-bolis",
+   "ar": "هوما ما نجاوش من البوليس",
+   "en": "They didn't get away from the police."
+  },
+  {
+   "slot": 16,
+   "lat": "ana kannja b chwiya",
+   "ar": "انا كننجا بشوية",
+   "en": "I get by with a little."
+  },
+  {
+   "slot": 17,
+   "lat": "ana ma kannjach b bezzaf",
+   "ar": "انا ما كننجاش ببزاف",
+   "en": "I don't get by with much."
+  },
+  {
+   "slot": 18,
+   "lat": "nta katnja b l-khdma",
+   "ar": "نتا كتنجا بالخدمة",
+   "en": "You get by with your job."
+  },
+  {
+   "slot": 19,
+   "lat": "nta ma katnjach b l-qehwa",
+   "ar": "نتا ما كتنجاش بالقهوة",
+   "en": "You can't get by on coffee."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katnjay b l-weqt",
+   "ar": "نتي كتنجاي بالوقت",
+   "en": "You (f.) manage with time."
+  },
+  {
+   "slot": 21,
+   "lat": "nti ma katnjaych b l-7lib",
+   "ar": "نتي ما كتنجايش بالحليب",
+   "en": "You (f.) can't get by on milk."
+  },
+  {
+   "slot": 22,
+   "lat": "huwa kaynja b mzyan",
+   "ar": "هو كينجا بمزيان",
+   "en": "He gets by fine."
+  },
+  {
+   "slot": 23,
+   "lat": "huwa ma kaynjach b l-bard",
+   "ar": "هو ما كينجاش بالبرد",
+   "en": "He can't cope with the cold."
+  },
+  {
+   "slot": 24,
+   "lat": "hiya katnja b l-chta",
+   "ar": "هي كتنجا بالشتا",
+   "en": "She gets through the winter."
+  },
+  {
+   "slot": 25,
+   "lat": "hiya ma katnjach mn l-mrid",
+   "ar": "هي ما كتنجاش من المريض",
+   "en": "She doesn't recover from the illness."
+  },
+  {
+   "slot": 26,
+   "lat": "7na kannjaw b l-jiran",
+   "ar": "حنا كننجاو بالجيران",
+   "en": "We get by with help from the neighbors."
+  },
+  {
+   "slot": 27,
+   "lat": "7na ma kannjawch b chwiya",
+   "ar": "حنا ما كننجاوش بشوية",
+   "en": "We don't get by with a little."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma katnjaw b l-khdma",
+   "ar": "نتوما كتنجاو بالخدمة",
+   "en": "You (pl.) get by with work."
+  },
+  {
+   "slot": 29,
+   "lat": "ntuma ma katnjawch b l-qehwa",
+   "ar": "نتوما ما كتنجاوش بالقهوة",
+   "en": "You (pl.) can't get by on coffee."
+  },
+  {
+   "slot": 30,
+   "lat": "huma kaynjaw b l-chta",
+   "ar": "هوما كينجاو بالشتا",
+   "en": "They get through the winter."
+  },
+  {
+   "slot": 31,
+   "lat": "huma ma kaynjawch b l-7lib",
+   "ar": "هوما ما كينجاوش بالحليب",
+   "en": "They can't get by on milk."
+  },
+  {
+   "slot": 32,
+   "lat": "ana ghadi nnja mn l-zelzla",
+   "ar": "انا غادي ننجا من الزلزلة",
+   "en": "I'm going to survive the earthquake."
+  },
+  {
+   "slot": 33,
+   "lat": "ana ma ghadich nnja f n-nar",
+   "ar": "انا ما غاديش ننجا فالنار",
+   "en": "I'm not going to survive the fire."
+  },
+  {
+   "slot": 34,
+   "lat": "nta ghadi tnja mn l-mrid",
+   "ar": "نتا غادي تنجا من المريض",
+   "en": "You're going to recover from the illness."
+  },
+  {
+   "slot": 35,
+   "lat": "nta ma ghadich tnja b l-khdma",
+   "ar": "نتا ما غاديش تنجا بالخدمة",
+   "en": "You're not going to get by with the job."
+  },
+  {
+   "slot": 36,
+   "lat": "nti ghadi tnjay mn l-kelb",
+   "ar": "نتي غادي تنجاي من الكلب",
+   "en": "You (f.) are going to get away from the dog."
+  },
+  {
+   "slot": 37,
+   "lat": "nti ma ghadich tnjay mn l-tufan",
+   "ar": "نتي ما غاديش تنجاي من الطوفان",
+   "en": "You (f.) are not going to survive the flood."
+  },
+  {
+   "slot": 38,
+   "lat": "huwa ghadi ynja f l-bhar",
+   "ar": "هو غادي ينجا فالبحر",
+   "en": "He's going to survive at sea."
+  },
+  {
+   "slot": 39,
+   "lat": "huwa ma ghadich ynja mn l-7rb",
+   "ar": "هو ما غاديش ينجا من الحرب",
+   "en": "He's not going to survive the war."
+  },
+  {
+   "slot": 40,
+   "lat": "hiya ghadi tnja mn l-bolis",
+   "ar": "هي غادي تنجا من البوليس",
+   "en": "She's going to get away from the police."
+  },
+  {
+   "slot": 41,
+   "lat": "hiya ma ghadich tnja mn t-tumubil",
+   "ar": "هي ما غاديش تنجا من التوموبيل",
+   "en": "She's not going to survive the car crash."
+  },
+  {
+   "slot": 42,
+   "lat": "7na ghadi nnjaw f n-nar",
+   "ar": "حنا غادي ننجاو فالنار",
+   "en": "We're going to survive the fire."
+  },
+  {
+   "slot": 43,
+   "lat": "7na ma ghadich nnjaw mn l-bard",
+   "ar": "حنا ما غاديش ننجاو من البرد",
+   "en": "We're not going to survive the cold."
+  },
+  {
+   "slot": 44,
+   "lat": "ntuma ghadi tnjaw mn l-wad",
+   "ar": "نتوما غادي تنجاو من الواد",
+   "en": "You (pl.) are going to get out of the river."
+  },
+  {
+   "slot": 45,
+   "lat": "ntuma ma ghadich tnjaw f l-bhar",
+   "ar": "نتوما ما غاديش تنجاو فالبحر",
+   "en": "You (pl.) aren't going to survive at sea."
+  },
+  {
+   "slot": 46,
+   "lat": "huma ghadi ynjaw l-chta",
+   "ar": "هوما غادي ينجاو الشتا",
+   "en": "They're going to survive the winter."
+  },
+  {
+   "slot": 47,
+   "lat": "huma ma ghadich ynjaw mn l-7adit",
+   "ar": "هوما ما غاديش ينجاو من الحادث",
+   "en": "They're not going to survive the accident."
+  }
+ ],
+ "sret": [
+  {
+   "slot": 0,
+   "lat": "ana srett l-dwa",
+   "ar": "انا صرطت الدوا",
+   "en": "I swallowed the medicine."
+  },
+  {
+   "slot": 1,
+   "lat": "ana ma srettch l-ma",
+   "ar": "انا ما صرطتش الما",
+   "en": "I didn't swallow the water."
+  },
+  {
+   "slot": 2,
+   "lat": "nta sretti l-7bba",
+   "ar": "نتا صرطتي الحبة",
+   "en": "You swallowed the pill."
+  },
+  {
+   "slot": 3,
+   "lat": "nta ma srettich l-lham",
+   "ar": "نتا ما صرطتيش اللحم",
+   "en": "You didn't swallow the meat."
+  },
+  {
+   "slot": 4,
+   "lat": "nti sretti l-7lib bezzaf",
+   "ar": "نتي صرطتي الحليب بزاف",
+   "en": "You (f.) swallowed too much milk."
+  },
+  {
+   "slot": 5,
+   "lat": "nti ma srettich l-dwa daba",
+   "ar": "نتي ما صرطتيش الدوا دابا",
+   "en": "You (f.) didn't swallow the medicine yet."
+  },
+  {
+   "slot": 6,
+   "lat": "huwa sret l-ma bkri",
+   "ar": "هو صرط الما بكري",
+   "en": "He swallowed the water early."
+  },
+  {
+   "slot": 7,
+   "lat": "huwa ma sretch l-qehwa",
+   "ar": "هو ما صرطش القهوة",
+   "en": "He didn't swallow the coffee."
+  },
+  {
+   "slot": 8,
+   "lat": "hiya sertat l-lham",
+   "ar": "هي صرطات اللحم",
+   "en": "She swallowed the meat."
+  },
+  {
+   "slot": 9,
+   "lat": "hiya ma sertatch l-7lib",
+   "ar": "هي ما صرطاتش الحليب",
+   "en": "She didn't swallow the milk."
+  },
+  {
+   "slot": 10,
+   "lat": "7na sretna l-7bba",
+   "ar": "حنا صرطنا الحبة",
+   "en": "We swallowed the pill."
+  },
+  {
+   "slot": 11,
+   "lat": "7na ma sretnach l-ma daba",
+   "ar": "حنا ما صرطناش الما دابا",
+   "en": "We didn't swallow the water yet."
+  },
+  {
+   "slot": 12,
+   "lat": "ntuma srettu l-lham",
+   "ar": "نتوما صرطتو اللحم",
+   "en": "You (pl.) swallowed the meat."
+  },
+  {
+   "slot": 13,
+   "lat": "ntuma ma srettuch l-khobz",
+   "ar": "نتوما ما صرطتوش الخبز",
+   "en": "You (pl.) didn't swallow the bread."
+  },
+  {
+   "slot": 14,
+   "lat": "huma sertu l-khobz",
+   "ar": "هوما صرطو الخبز",
+   "en": "They swallowed the bread."
+  },
+  {
+   "slot": 15,
+   "lat": "huma ma sertuch l-dwa",
+   "ar": "هوما ما صرطوش الدوا",
+   "en": "They didn't swallow the medicine."
+  },
+  {
+   "slot": 16,
+   "lat": "ana kansret l-7bba kul lila",
+   "ar": "انا كنصرط الحبة كل ليلة",
+   "en": "I swallow the pill every night."
+  },
+  {
+   "slot": 17,
+   "lat": "ana ma kansretch l-qehwa",
+   "ar": "انا ما كنصرطش القهوة",
+   "en": "I don't swallow coffee."
+  },
+  {
+   "slot": 18,
+   "lat": "nta katsret l-ma bezzaf",
+   "ar": "نتا كتصرط الما بزاف",
+   "en": "You swallow too much water."
+  },
+  {
+   "slot": 19,
+   "lat": "nta ma katsretch l-dwa",
+   "ar": "نتا ما كتصرطش الدوا",
+   "en": "You don't swallow the medicine."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katserti l-7lib kul nhar",
+   "ar": "نتي كتصرطي الحليب كل نهار",
+   "en": "You (f.) swallow milk every day."
+  },
+  {
+   "slot": 21,
+   "lat": "nti ma katsertich l-7bba",
+   "ar": "نتي ما كتصرطيش الحبة",
+   "en": "You (f.) don't swallow the pill."
+  },
+  {
+   "slot": 22,
+   "lat": "huwa kaysret l-khobz kul nhar",
+   "ar": "هو كيصرط الخبز كل نهار",
+   "en": "He swallows bread every day."
+  },
+  {
+   "slot": 23,
+   "lat": "huwa ma kaysretch l-ma",
+   "ar": "هو ما كيصرطش الما",
+   "en": "He doesn't swallow water."
+  },
+  {
+   "slot": 24,
+   "lat": "hiya katsret l-lham bezzaf",
+   "ar": "هي كتصرط اللحم بزاف",
+   "en": "She swallows too much meat."
+  },
+  {
+   "slot": 25,
+   "lat": "hiya ma katsretch l-7bba",
+   "ar": "هي ما كتصرطش الحبة",
+   "en": "She doesn't swallow the pill."
+  },
+  {
+   "slot": 26,
+   "lat": "7na kansertu l-ma kul weqt",
+   "ar": "حنا كنصرطو الما كل وقت",
+   "en": "We swallow water all the time."
+  },
+  {
+   "slot": 27,
+   "lat": "7na ma kansertuch l-dwa",
+   "ar": "حنا ما كنصرطوش الدوا",
+   "en": "We don't swallow the medicine."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma katsertu l-7lib mzyan",
+   "ar": "نتوما كتصرطو الحليب مزيان",
+   "en": "You (pl.) swallow milk well."
+  },
+  {
+   "slot": 29,
+   "lat": "ntuma ma katsertuch l-qehwa",
+   "ar": "نتوما ما كتصرطوش القهوة",
+   "en": "You (pl.) don't swallow the coffee."
+  },
+  {
+   "slot": 30,
+   "lat": "huma kaysertu l-7bba bezzaf",
+   "ar": "هوما كيصرطو الحبة بزاف",
+   "en": "They swallow too many pills."
+  },
+  {
+   "slot": 31,
+   "lat": "huma ma kaysertuch l-lham",
+   "ar": "هوما ما كيصرطوش اللحم",
+   "en": "They don't swallow the meat."
+  },
+  {
+   "slot": 32,
+   "lat": "ana ghadi nsret l-dwa ghedda",
+   "ar": "انا غادي نصرط الدوا غدا",
+   "en": "I'm going to swallow the medicine tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ana ma ghadich nsret l-7lib bkri",
+   "ar": "انا ما غاديش نصرط الحليب بكري",
+   "en": "I'm not going to swallow the milk early."
+  },
+  {
+   "slot": 34,
+   "lat": "nta ghadi tsret l-ma daba",
+   "ar": "نتا غادي تصرط الما دابا",
+   "en": "You're going to swallow the water now."
+  },
+  {
+   "slot": 35,
+   "lat": "nta ma ghadich tsret l-khobz",
+   "ar": "نتا ما غاديش تصرط الخبز",
+   "en": "You're not going to swallow the bread."
+  },
+  {
+   "slot": 36,
+   "lat": "nti ghadi tserti l-7bba ghedda",
+   "ar": "نتي غادي تصرطي الحبة غدا",
+   "en": "You (f.) are going to swallow the pill tomorrow."
+  },
+  {
+   "slot": 37,
+   "lat": "nti ma ghadich tserti l-dwa",
+   "ar": "نتي ما غاديش تصرطي الدوا",
+   "en": "You (f.) aren't going to swallow the medicine."
+  },
+  {
+   "slot": 38,
+   "lat": "huwa ghadi ysret l-qehwa",
+   "ar": "هو غادي يصرط القهوة",
+   "en": "He's going to swallow the coffee."
+  },
+  {
+   "slot": 39,
+   "lat": "huwa ma ghadich ysret l-lham",
+   "ar": "هو ما غاديش يصرط اللحم",
+   "en": "He's not going to swallow the meat."
+  },
+  {
+   "slot": 40,
+   "lat": "hiya ghadi tsret l-tfa7",
+   "ar": "هي غادي تصرط التفاح",
+   "en": "She's going to swallow the apple."
+  },
+  {
+   "slot": 41,
+   "lat": "hiya ma ghadich tsret l-ma daba",
+   "ar": "هي ما غاديش تصرط الما دابا",
+   "en": "She's not going to swallow the water now."
+  },
+  {
+   "slot": 42,
+   "lat": "7na ghadi nsertu l-khobz",
+   "ar": "حنا غادي نصرطو الخبز",
+   "en": "We're going to swallow the bread."
+  },
+  {
+   "slot": 43,
+   "lat": "7na ma ghadich nsertu l-dwa",
+   "ar": "حنا ما غاديش نصرطو الدوا",
+   "en": "We're not going to swallow the medicine."
+  },
+  {
+   "slot": 44,
+   "lat": "ntuma ghadi tsertu l-7bba bkri",
+   "ar": "نتوما غادي تصرطو الحبة بكري",
+   "en": "You (pl.) are going to swallow the pill early."
+  },
+  {
+   "slot": 45,
+   "lat": "ntuma ma ghadich tsertu l-lham",
+   "ar": "نتوما ما غاديش تصرطو اللحم",
+   "en": "You (pl.) aren't going to swallow the meat."
+  },
+  {
+   "slot": 46,
+   "lat": "huma ghadi ysertu l-qehwa",
+   "ar": "هوما غادي يصرطو القهوة",
+   "en": "They're going to swallow the coffee."
+  },
+  {
+   "slot": 47,
+   "lat": "huma ma ghadich ysertu l-7lib daba",
+   "ar": "هوما ما غاديش يصرطو الحليب دابا",
+   "en": "They're not going to swallow the milk now."
+  }
+ ],
+ "rte3": [
+  {
+   "slot": 0,
+   "lat": "ana rte3t f s-suq",
+   "ar": "انا رتعت فالسوق",
+   "en": "I swarmed through the market."
+  },
+  {
+   "slot": 1,
+   "lat": "ana ma rte3tch f l-7dika",
+   "ar": "انا ما رتعتش فالحديقة",
+   "en": "I didn't swarm in the garden."
+  },
+  {
+   "slot": 2,
+   "lat": "nta rte3ti f chejra",
+   "ar": "نتا رتعتي فشجرة",
+   "en": "You swarmed around a tree."
+  },
+  {
+   "slot": 3,
+   "lat": "nta ma rte3tich f l-bostan",
+   "ar": "نتا ما رتعتيش فالبستان",
+   "en": "You didn't swarm in the orchard."
+  },
+  {
+   "slot": 4,
+   "lat": "nti rte3ti f l-ma7al",
+   "ar": "نتي رتعتي فالمحل",
+   "en": "You (f.) swarmed in the shop."
+  },
+  {
+   "slot": 5,
+   "lat": "nti ma rte3tich had l-lila",
+   "ar": "نتي ما رتعتيش هاد الليلة",
+   "en": "You (f.) didn't swarm tonight."
+  },
+  {
+   "slot": 6,
+   "lat": "huwa rte3 f l-jbel",
+   "ar": "هو رتع فالجبل",
+   "en": "He swarmed in the mountains."
+  },
+  {
+   "slot": 7,
+   "lat": "huwa ma rte3ch f l-dar",
+   "ar": "هو ما رتعش فالدار",
+   "en": "He didn't swarm around the house."
+  },
+  {
+   "slot": 8,
+   "lat": "hiya ret3at f l-ma7al",
+   "ar": "هي رتعات فالمحل",
+   "en": "She swarmed in the shop."
+  },
+  {
+   "slot": 9,
+   "lat": "hiya ma ret3atch f l-mdina",
+   "ar": "هي ما رتعاتش فالمدينة",
+   "en": "She didn't swarm in the city."
+  },
+  {
+   "slot": 10,
+   "lat": "7na rte3na f l-bostan",
+   "ar": "حنا رتعنا فالبستان",
+   "en": "We swarmed in the orchard."
+  },
+  {
+   "slot": 11,
+   "lat": "7na ma rte3nach f s-suq",
+   "ar": "حنا ما رتعناش فالسوق",
+   "en": "We didn't swarm in the market."
+  },
+  {
+   "slot": 12,
+   "lat": "ntuma rte3tu bkri f s-suq",
+   "ar": "نتوما رتعتو بكري فالسوق",
+   "en": "You (pl.) swarmed in the market early."
+  },
+  {
+   "slot": 13,
+   "lat": "ntuma ma rte3tuch f l-dar",
+   "ar": "نتوما ما رتعتوش فالدار",
+   "en": "You (pl.) didn't swarm around the house."
+  },
+  {
+   "slot": 14,
+   "lat": "huma ret3u f chejra",
+   "ar": "هوما رتعو فشجرة",
+   "en": "They swarmed around a tree."
+  },
+  {
+   "slot": 15,
+   "lat": "huma ma ret3uch f l-7dika",
+   "ar": "هوما ما رتعوش فالحديقة",
+   "en": "They didn't swarm in the garden."
+  },
+  {
+   "slot": 16,
+   "lat": "ana kanrte3 f l-7dika kul nhar",
+   "ar": "انا كنرتع فالحديقة كل نهار",
+   "en": "I swarm around the garden every day."
+  },
+  {
+   "slot": 17,
+   "lat": "ana ma kanrte3ch f s-suq",
+   "ar": "انا ما كنرتعش فالسوق",
+   "en": "I don't swarm in the market."
+  },
+  {
+   "slot": 18,
+   "lat": "nta katrte3 f l-ma7al",
+   "ar": "نتا كترتع فالمحل",
+   "en": "You swarm in the shop."
+  },
+  {
+   "slot": 19,
+   "lat": "nta ma katrte3ch f l-dar",
+   "ar": "نتا ما كترتعش فالدار",
+   "en": "You don't swarm around the house."
+  },
+  {
+   "slot": 20,
+   "lat": "nti katret3i f l-bostan",
+   "ar": "نتي كترتعي فالبستان",
+   "en": "You (f.) swarm in the orchard."
+  },
+  {
+   "slot": 21,
+   "lat": "nti ma katret3ich f chejra",
+   "ar": "نتي ما كترتعيش فشجرة",
+   "en": "You (f.) don't swarm around a tree."
+  },
+  {
+   "slot": 22,
+   "lat": "huwa kayrte3 f l-jbel",
+   "ar": "هو كيرتع فالجبل",
+   "en": "He swarms in the mountains."
+  },
+  {
+   "slot": 23,
+   "lat": "huwa ma kayrte3ch f s-suq",
+   "ar": "هو ما كيرتعش فالسوق",
+   "en": "He doesn't swarm in the market."
+  },
+  {
+   "slot": 24,
+   "lat": "hiya katrte3 f l-bostan kul nhar",
+   "ar": "هي كترتع فالبستان كل نهار",
+   "en": "She swarms in the orchard every day."
+  },
+  {
+   "slot": 25,
+   "lat": "hiya ma katrte3ch f l-mdrasa",
+   "ar": "هي ما كترتعش فالمدرسة",
+   "en": "She doesn't swarm at school."
+  },
+  {
+   "slot": 26,
+   "lat": "7na kanret3u f s-suq kul weqt",
+   "ar": "حنا كنرتعو فالسوق كل وقت",
+   "en": "We swarm in the market all the time."
+  },
+  {
+   "slot": 27,
+   "lat": "7na ma kanret3uch f l-7dika",
+   "ar": "حنا ما كنرتعوش فالحديقة",
+   "en": "We don't swarm in the garden."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma katret3u f l-ma7al bezzaf",
+   "ar": "نتوما كترتعو فالمحل بزاف",
+   "en": "You (pl.) swarm in the shop too much."
+  },
+  {
+   "slot": 29,
+   "lat": "ntuma ma katret3uch f chejra",
+   "ar": "نتوما ما كترتعوش فشجرة",
+   "en": "You (pl.) don't swarm around a tree."
+  },
+  {
+   "slot": 30,
+   "lat": "huma kayret3u f l-bostan",
+   "ar": "هوما كيرتعو فالبستان",
+   "en": "They swarm in the orchard."
+  },
+  {
+   "slot": 31,
+   "lat": "huma ma kayret3uch f l-jbel",
+   "ar": "هوما ما كيرتعوش فالجبل",
+   "en": "They don't swarm in the mountains."
+  },
+  {
+   "slot": 32,
+   "lat": "ana ghadi nrte3 f s-suq ghedda",
+   "ar": "انا غادي نرتع فالسوق غدا",
+   "en": "I'm going to swarm through the market tomorrow."
+  },
+  {
+   "slot": 33,
+   "lat": "ana ma ghadich nrte3 f l-dar",
+   "ar": "انا ما غاديش نرتع فالدار",
+   "en": "I'm not going to swarm around the house."
+  },
+  {
+   "slot": 34,
+   "lat": "nta ghadi trte3 f chejra",
+   "ar": "نتا غادي ترتع فشجرة",
+   "en": "You're going to swarm around a tree."
+  },
+  {
+   "slot": 35,
+   "lat": "nta ma ghadich trte3 f l-bostan",
+   "ar": "نتا ما غاديش ترتع فالبستان",
+   "en": "You're not going to swarm in the orchard."
+  },
+  {
+   "slot": 36,
+   "lat": "nti ghadi tret3i f l-7dika",
+   "ar": "نتي غادي ترتعي فالحديقة",
+   "en": "You (f.) are going to swarm in the garden."
+  },
+  {
+   "slot": 37,
+   "lat": "nti ma ghadich tret3i f l-ma7al",
+   "ar": "نتي ما غاديش ترتعي فالمحل",
+   "en": "You (f.) aren't going to swarm in the shop."
+  },
+  {
+   "slot": 38,
+   "lat": "huwa ghadi yrte3 f l-mdina bkri",
+   "ar": "هو غادي يرتع فالمدينة بكري",
+   "en": "He's going to swarm around the city early."
+  },
+  {
+   "slot": 39,
+   "lat": "huwa ma ghadich yrte3 f chejra",
+   "ar": "هو ما غاديش يرتع فشجرة",
+   "en": "He's not going to swarm around a tree."
+  },
+  {
+   "slot": 40,
+   "lat": "hiya ghadi trte3 f l-bostan",
+   "ar": "هي غادي ترتع فالبستان",
+   "en": "She's going to swarm in the orchard."
+  },
+  {
+   "slot": 41,
+   "lat": "hiya ma ghadich trte3 f s-suq",
+   "ar": "هي ما غاديش ترتع فالسوق",
+   "en": "She's not going to swarm in the market."
+  },
+  {
+   "slot": 42,
+   "lat": "7na ghadi nret3u f l-7dika ghedda",
+   "ar": "حنا غادي نرتعو فالحديقة غدا",
+   "en": "We're going to swarm in the garden tomorrow."
+  },
+  {
+   "slot": 43,
+   "lat": "7na ma ghadich nret3u f l-jbel",
+   "ar": "حنا ما غاديش نرتعو فالجبل",
+   "en": "We're not going to swarm in the mountains."
+  },
+  {
+   "slot": 44,
+   "lat": "ntuma ghadi tret3u f chejra",
+   "ar": "نتوما غادي ترتعو فشجرة",
+   "en": "You (pl.) are going to swarm around a tree."
+  },
+  {
+   "slot": 45,
+   "lat": "ntuma ma ghadich tret3u f l-ma7al",
+   "ar": "نتوما ما غاديش ترتعو فالمحل",
+   "en": "You (pl.) aren't going to swarm in the shop."
+  },
+  {
+   "slot": 46,
+   "lat": "huma ghadi yret3u f l-mdrasa",
+   "ar": "هوما غادي يرتعو فالمدرسة",
+   "en": "They're going to swarm at school."
+  },
+  {
+   "slot": 47,
+   "lat": "huma ma ghadich yret3u f l-7dika",
+   "ar": "هوما ما غاديش يرتعو فالحديقة",
+   "en": "They're not going to swarm in the garden."
+  }
+ ],
+ "7lef": [
+  {
+   "slot": 0,
+   "lat": "ana 7left b-llah bli ma 3ndi kulchi",
+   "ar": "انا حلفت بالله بلي ما عندي كولشي",
+   "en": "I swore by God that I had nothing."
+  },
+  {
+   "slot": 1,
+   "lat": "ana ma 7left b-llahch bli had l-khobz mzyan",
+   "ar": "انا ما حلفت باللهش بلي هاد الخبز مزيان",
+   "en": "I didn't swear by God that this bread was good."
+  },
+  {
+   "slot": 2,
+   "lat": "nta 7lefti b-llah bli l-weld mrid",
+   "ar": "نتا حلفتي بالله بلي الولد مريض",
+   "en": "You swore by God that the boy was sick."
+  },
+  {
+   "slot": 3,
+   "lat": "nta ma 7lefti b-llahch bli khdma bezzaf",
+   "ar": "نتا ما حلفتي باللهش بلي خدمة بزاف",
+   "en": "You didn't swear by God that there was a lot of work."
+  },
+  {
+   "slot": 4,
+   "lat": "nti 7lefti b-llah bli l-qehwa mzyana",
+   "ar": "نتي حلفتي بالله بلي القهوة مزيانة",
+   "en": "You (f.) swore by God that the coffee was good."
+  },
+  {
+   "slot": 5,
+   "lat": "nti ma 7lefti b-llahch bli dar dyalna jdid",
+   "ar": "نتي ما حلفتي باللهش بلي دار ديالنا جديد",
+   "en": "You (f.) didn't swear by God that our house was new."
+  },
+  {
+   "slot": 6,
+   "lat": "huwa 7lef b-llah bli l-bolis jay",
+   "ar": "هو حلف بالله بلي البوليس جاي",
+   "en": "He swore by God that the police were coming."
+  },
+  {
+   "slot": 7,
+   "lat": "huwa ma 7lef b-llahch bli l-7lib bard",
+   "ar": "هو ما حلف باللهش بلي الحليب بارد",
+   "en": "He didn't swear by God that the milk was cold."
+  },
+  {
+   "slot": 8,
+   "lat": "hiya 7elfat b-llah bli l-kelb mrid",
+   "ar": "هي حلفات بالله بلي الكلب مريض",
+   "en": "She swore by God that the dog was sick."
+  },
+  {
+   "slot": 9,
+   "lat": "hiya ma 7elfat b-llahch bli l-tbib jay",
+   "ar": "هي ما حلفات باللهش بلي الطبيب جاي",
+   "en": "She didn't swear by God that the doctor was coming."
+  },
+  {
+   "slot": 10,
+   "lat": "7na 7lefna b-llah bli 3ndna l-khobz",
+   "ar": "حنا حلفنا بالله بلي عندنا الخبز",
+   "en": "We swore by God that we had bread."
+  },
+  {
+   "slot": 11,
+   "lat": "7na ma 7lefna b-llahch bli nhar mzyan",
+   "ar": "حنا ما حلفنا باللهش بلي نهار مزيان",
+   "en": "We didn't swear by God that the day was nice."
+  },
+  {
+   "slot": 12,
+   "lat": "ntuma 7leftu b-llah bli l-kas kbir",
+   "ar": "نتوما حلفتو بالله بلي الكاس كبير",
+   "en": "You (pl.) swore by God that the glass was big."
+  },
+  {
+   "slot": 13,
+   "lat": "ntuma ma 7leftu b-llahch bli l-jdid mzyan",
+   "ar": "نتوما ما حلفتو باللهش بلي الجديد مزيان",
+   "en": "You (pl.) didn't swear by God that the new one was good."
+  },
+  {
+   "slot": 14,
+   "lat": "huma 7elfu b-llah bli l-weld mrid",
+   "ar": "هوما حلفو بالله بلي الولد مريض",
+   "en": "They swore by God that the boy was sick."
+  },
+  {
+   "slot": 15,
+   "lat": "huma ma 7elfu b-llahch bli ma 3ndhom kulchi",
+   "ar": "هوما ما حلفو باللهش بلي ما عندهم كولشي",
+   "en": "They didn't swear by God that they had nothing."
+  },
+  {
+   "slot": 16,
+   "lat": "ana kan7lef b-llah bli had l-khobz mzyan",
+   "ar": "انا كنحلف بالله بلي هاد الخبز مزيان",
+   "en": "I swear by God that this bread is good."
+  },
+  {
+   "slot": 17,
+   "lat": "ana ma kan7lef b-llahch bli ma 3ndi weqt",
+   "ar": "انا ما كنحلف باللهش بلي ما عندي وقت",
+   "en": "I don't swear by God that I have no time."
+  },
+  {
+   "slot": 18,
+   "lat": "nta kat7lef b-llah bli l-tbib jay",
+   "ar": "نتا كتحلف بالله بلي الطبيب جاي",
+   "en": "You swear by God that the doctor is coming."
+  },
+  {
+   "slot": 19,
+   "lat": "nta ma kat7lef b-llahch bli l-kas kbir",
+   "ar": "نتا ما كتحلف باللهش بلي الكاس كبير",
+   "en": "You don't swear by God that the glass is big."
+  },
+  {
+   "slot": 20,
+   "lat": "nti kat7elfi b-llah bli dar dyalna jdid",
+   "ar": "نتي كتحلفي بالله بلي دار ديالنا جديد",
+   "en": "You (f.) swear by God that our house is new."
+  },
+  {
+   "slot": 21,
+   "lat": "nti ma kat7elfi b-llahch bli l-qehwa mzyana",
+   "ar": "نتي ما كتحلفي باللهش بلي القهوة مزيانة",
+   "en": "You (f.) don't swear by God that the coffee is good."
+  },
+  {
+   "slot": 22,
+   "lat": "huwa kay7lef b-llah bli l-weld mrid",
+   "ar": "هو كيحلف بالله بلي الولد مريض",
+   "en": "He swears by God that the boy is sick."
+  },
+  {
+   "slot": 23,
+   "lat": "huwa ma kay7lef b-llahch bli l-7lib bard",
+   "ar": "هو ما كيحلف باللهش بلي الحليب بارد",
+   "en": "He doesn't swear by God that the milk is cold."
+  },
+  {
+   "slot": 24,
+   "lat": "hiya kat7lef b-llah bli nhar mzyan",
+   "ar": "هي كتحلف بالله بلي نهار مزيان",
+   "en": "She swears by God that the day is nice."
+  },
+  {
+   "slot": 25,
+   "lat": "hiya ma kat7lef b-llahch bli l-bolis jay",
+   "ar": "هي ما كتحلف باللهش بلي البوليس جاي",
+   "en": "She doesn't swear by God that the police are coming."
+  },
+  {
+   "slot": 26,
+   "lat": "7na kan7elfu b-llah bli 3ndna l-khobz",
+   "ar": "حنا كنحلفو بالله بلي عندنا الخبز",
+   "en": "We swear by God that we have bread."
+  },
+  {
+   "slot": 27,
+   "lat": "7na ma kan7elfu b-llahch bli ma 3ndna kulchi",
+   "ar": "حنا ما كنحلفو باللهش بلي ما عندنا كولشي",
+   "en": "We don't swear by God that we have nothing."
+  },
+  {
+   "slot": 28,
+   "lat": "ntuma kat7elfu b-llah bli l-jdid mzyan",
+   "ar": "نتوما كتحلفو بالله بلي الجديد مزيان",
+   "en": "You (pl.) swear by God that the new one is good."
+  },
+  {
+   "slot": 29,
+   "lat": "ntuma ma kat7elfu b-llahch bli khdma bezzaf",
+   "ar": "نتوما ما كتحلفو باللهش بلي خدمة بزاف",
+   "en": "You (pl.) don't swear by God that there's a lot of work."
+  },
+  {
+   "slot": 30,
+   "lat": "huma kay7elfu b-llah bli l-kelb mrid",
+   "ar": "هوما كيحلفو بالله بلي الكلب مريض",
+   "en": "They swear by God that the dog is sick."
+  },
+  {
+   "slot": 31,
+   "lat": "huma ma kay7elfu b-llahch bli l-tbib jay",
+   "ar": "هوما ما كيحلفو باللهش بلي الطبيب جاي",
+   "en": "They don't swear by God that the doctor is coming."
+  },
+  {
+   "slot": 32,
+   "lat": "ana ghadi n7lef b-llah bli 3ndi l-khobz",
+   "ar": "انا غادي نحلف بالله بلي عندي الخبز",
+   "en": "I'm going to swear by God that I have bread."
+  },
+  {
+   "slot": 33,
+   "lat": "ana ma ghadich n7lef b-llah bli ma 3ndi weqt",
+   "ar": "انا ما غاديش نحلف بالله بلي ما عندي وقت",
+   "en": "I'm not going to swear by God that I have no time."
+  },
+  {
+   "slot": 34,
+   "lat": "nta ghadi t7lef b-llah bli khdma bezzaf",
+   "ar": "نتا غادي تحلف بالله بلي خدمة بزاف",
+   "en": "You're going to swear by God that there's a lot of work."
+  },
+  {
+   "slot": 35,
+   "lat": "nta ma ghadich t7lef b-llah bli l-kas kbir",
+   "ar": "نتا ما غاديش تحلف بالله بلي الكاس كبير",
+   "en": "You're not going to swear by God that the glass is big."
+  },
+  {
+   "slot": 36,
+   "lat": "nti ghadi t7elfi b-llah bli dar dyalna jdid",
+   "ar": "نتي غادي تحلفي بالله بلي دار ديالنا جديد",
+   "en": "You (f.) are going to swear by God that our house is new."
+  },
+  {
+   "slot": 37,
+   "lat": "nti ma ghadich t7elfi b-llah bli l-qehwa mzyana",
+   "ar": "نتي ما غاديش تحلفي بالله بلي القهوة مزيانة",
+   "en": "You (f.) aren't going to swear by God that the coffee is good."
+  },
+  {
+   "slot": 38,
+   "lat": "huwa ghadi y7lef b-llah bli l-bolis jay",
+   "ar": "هو غادي يحلف بالله بلي البوليس جاي",
+   "en": "He's going to swear by God that the police are coming."
+  },
+  {
+   "slot": 39,
+   "lat": "huwa ma ghadich y7lef b-llah bli l-7lib bard",
+   "ar": "هو ما غاديش يحلف بالله بلي الحليب بارد",
+   "en": "He's not going to swear by God that the milk is cold."
+  },
+  {
+   "slot": 40,
+   "lat": "hiya ghadi t7lef b-llah bli l-tbib jay",
+   "ar": "هي غادي تحلف بالله بلي الطبيب جاي",
+   "en": "She's going to swear by God that the doctor is coming."
+  },
+  {
+   "slot": 41,
+   "lat": "hiya ma ghadich t7lef b-llah bli nhar mzyan",
+   "ar": "هي ما غاديش تحلف بالله بلي نهار مزيان",
+   "en": "She's not going to swear by God that the day is nice."
+  },
+  {
+   "slot": 42,
+   "lat": "7na ghadi n7elfu b-llah bli 3ndna l-khobz",
+   "ar": "حنا غادي نحلفو بالله بلي عندنا الخبز",
+   "en": "We're going to swear by God that we have bread."
+  },
+  {
+   "slot": 43,
+   "lat": "7na ma ghadich n7elfu b-llah bli l-jdid mzyan",
+   "ar": "حنا ما غاديش نحلفو بالله بلي الجديد مزيان",
+   "en": "We're not going to swear by God that the new one is good."
+  },
+  {
+   "slot": 44,
+   "lat": "ntuma ghadi t7elfu b-llah bli l-kelb mrid",
+   "ar": "نتوما غادي تحلفو بالله بلي الكلب مريض",
+   "en": "You (pl.) are going to swear by God that the dog is sick."
+  },
+  {
+   "slot": 45,
+   "lat": "ntuma ma ghadich t7elfu b-llah bli l-weld mrid",
+   "ar": "نتوما ما غاديش تحلفو بالله بلي الولد مريض",
+   "en": "You (pl.) aren't going to swear by God that the boy is sick."
+  },
+  {
+   "slot": 46,
+   "lat": "huma ghadi y7elfu b-llah bli ma 3ndhom kulchi",
+   "ar": "هوما غادي يحلفو بالله بلي ما عندهم كولشي",
+   "en": "They're going to swear by God that they have nothing."
+  },
+  {
+   "slot": 47,
+   "lat": "huma ma ghadich y7elfu b-llah bli l-bolis jay",
+   "ar": "هوما ما غاديش يحلفو بالله بلي البوليس جاي",
+   "en": "They're not going to swear by God that the police are coming."
+  }
  ]
 }
