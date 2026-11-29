@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Word order · Darija Drills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#282828">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Darija">
+</head>
+<body>
+<div class="wrap">
+  <header id="top"></header>
+  <p class="lead">Build the Darija sentence from the English: tap the words in order. One word is extra, usually the verb in the wrong person, so check the form as well as the order.</p>
+
+  <div class="settings" id="orderSettings">
+    <div class="seg" role="group" aria-label="Sentences" data-group="kind">
+      <button type="button" data-val="v">Verbs</button>
+      <button type="button" data-val="p">Prepositions</button>
+      <button type="button" data-val="w">Time &amp; place</button>
+      <button type="button" data-val="q">Questions</button>
+      <button type="button" data-val="all">All</button>
+    </div>
+    <div class="seg" role="group" aria-label="Length" data-group="len">
+      <button type="button" data-val="short">3–4 words</button>
+      <button type="button" data-val="medium">5–6</button>
+      <button type="button" data-val="long">7+</button>
+      <button type="button" data-val="all">Any</button>
+    </div>
+    <div class="seg" role="group" aria-label="Extra word" data-group="extra">
+      <button type="button" data-val="on">Extra word</button>
+      <button type="button" data-val="off">No extra</button>
+    </div>
+    <div id="levelsBox">
+      <p class="lbl">Verb set</p>
+      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="quiz"></div>
+  <p class="note">Sentences come from the site's examples, written by Claude, so check them with a speaker. In Arabic script the tiles are the Arabic words, which are sometimes joined differently (فالمغرب for f l-mghrib).</p>
+</div>
+<script type="module" src="assets/order.js"></script>
+</body>
+</html>
