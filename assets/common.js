@@ -218,6 +218,7 @@ const PAGES = [
   ['match.html', 'Match'],
   ['blank.html', 'Fill in'],
   ['nouns.html', 'Nouns'],
+  ['adjectives.html', 'Adjectives'],
   ['prepositions.html', 'Prepositions'],
   ['numbers.html', 'Numbers'],
   ['words.html', 'Time &amp; place'],
