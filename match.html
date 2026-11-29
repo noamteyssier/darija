@@ -21,6 +21,14 @@
 
   <div class="settings" id="matchSettings">
     <div>
+      <p class="lbl">Word type</p>
+      <div class="seg" role="group" aria-label="Word type" data-group="type">
+        <button type="button" data-val="verb">Verbs</button>
+        <button type="button" data-val="noun">Nouns</button>
+        <button type="button" data-val="adj">Adjectives</button>
+      </div>
+    </div>
+    <div>
       <p class="lbl">Direction</p>
       <div class="seg" role="group" aria-label="Direction" data-group="dir">
         <button type="button" data-val="en-ar">English → Darija</button>
@@ -38,7 +46,7 @@
       </div>
     </div>
     <div>
-      <p class="lbl">Verb set</p>
+      <p class="lbl" id="setLabel">Verb set</p>
       <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
     </div>
     <details class="more">
@@ -48,7 +56,7 @@
           <p class="lbl">Topics (none picked = all)</p>
           <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
         </div>
-        <p class="note">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
+        <p class="note" id="starNote">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
       </div>
     </details>
   </div>
