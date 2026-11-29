@@ -131,3 +131,27 @@ def test_adjective_drill(browser, base_url):
         assert page.locator('[data-q="after"] .row.asked .p').inner_text() in ("plural", "the + pl.")
         page.click('[data-q="next"]')
     page.close()
+
+
+@pytest.mark.parametrize("kind", ["verb", "noun", "adj"])
+def test_match_word_types(browser, base_url, kind):
+    page = browser.new_page()
+    problems = []
+    page.on("pageerror", lambda e: problems.append(str(e)))
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    page.goto(f"{base_url}/match.html", wait_until="networkidle")
+    page.click(f'.seg[data-group="type"] button[data-val="{kind}"]')
+    label = {"verb": "Verb set", "noun": "Noun set", "adj": "Adjective set"}[kind]
+    assert page.locator("#setLabel").inner_text() == label
+    assert page.locator("#topics button").count() > 1
+    for direction in ["en-ar", "ar-en"]:
+        page.click(f'.seg[data-group="dir"] button[data-val="{direction}"]')
+        for _ in range(5):
+            assert page.locator(".opt").count() == 4
+            page.locator(".opt").first.click()
+            assert page.locator(".opt.right").count() == 1
+            page.click('[data-q="next"]')
+    page.reload(wait_until="networkidle")
+    assert page.locator(f'.seg[data-group="type"] button[data-val="{kind}"]').get_attribute("aria-pressed") == "true"
+    assert not problems, "\n".join(problems)
+    page.close()
