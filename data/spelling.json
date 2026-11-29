@@ -95,6 +95,14 @@
   "lyuma": "l-yuma"
  },
  "words": {
+  "3adi": {
+   "by": "corpus",
+   "counts": {
+    "3adi": 132,
+    "3aadi": 4,
+    "3adii": 4
+   }
+  },
   "3amer": {
    "by": "schwa",
    "counts": {
@@ -1382,6 +1390,13 @@
     "khassni": 0
    }
   },
+  "khaser": {
+   "by": "schwa",
+   "counts": {
+    "khasr": 19,
+    "khaser": 18
+   }
+  },
   "khater": {
    "by": "corpus",
    "counts": {
@@ -1972,6 +1987,13 @@
     "mes": 17
    }
   },
+  "msafer": {
+   "by": "corpus",
+   "counts": {
+    "msafer": 21,
+    "msafr": 7
+   }
+  },
   "msaken": {
    "by": "schwa",
    "counts": {
@@ -2063,6 +2085,13 @@
    "counts": {
     "na3es": 29,
     "na3s": 28
+   }
+  },
+  "naqs": {
+   "by": "corpus",
+   "counts": {
+    "naqs": 22,
+    "naqes": 10
    }
   },
   "nas": {
