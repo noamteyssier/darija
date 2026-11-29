@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -69,7 +70,22 @@ class Nouns(unittest.TestCase):
         self.assertNotIn("pl", N["nwader"])
         self.assertEqual(N["druj"]["def"]["lat"], "d-druj")
 
+    def test_new_adjectives(self):
+        self.assertEqual(A["tunsi"]["lat"], ["tunsi", "tunsiya", "twansa"])
+        self.assertEqual(A["m3etel"]["lat"], ["m3etel", "m3etla", "m3etlin"])
+        self.assertEqual(A["qbi7"]["def"]["lat"], ["l-qbi7", "l-qbi7a", "l-qba7"])
+        self.assertTrue(A["kerim"].get("human"))
+        self.assertNotIn("human", A["miyyet"])
+
+    def test_every_adjective_fits_something(self):
+        js = (Path(__file__).resolve().parent.parent / "assets/adjectives-data.js").read_text()
+        fit = js[js.index("export const FIT"):js.index("export const NO_AGREE")]
+        for a in A:
+            self.assertRegex(fit, r"[\s{,]'?" + re.escape(a) + r"'?: ", a)
+
     def test_ids_unique(self):
+        adj = [a["id"] for a in D["adjectives"]]
+        self.assertEqual(len(adj), len(set(adj)))
         ids = [n["id"] for n in D["nouns"]]
         self.assertEqual(len(ids), len(set(ids)))
 

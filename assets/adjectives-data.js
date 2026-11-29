@@ -23,6 +23,7 @@ const TRINKETS = ['-demlij', '-sensla', '-jib', '-sak', '-zif', '-belgha', '-sen
 const ORIGIN_THINGS = ['makla', 'lugha', 'film', 'musiqa', 'tumubil', 'kswa', 'ktab'];
 const FOOD_ALL = [...DISHES, ...DRINKS, ...FRUIT, 'zit', 'zebda', 'jben', '3sel', 'khizzu', 'khudra', '7elwa', 'zitun', 'tfa7a', 'basla', 'tuma', 'maticha', 'sukar', 'mel7', 'luz', 'zbib', '7ummus', 'khyar', 'denjal', 'gato', 'n3na3'];
 const PRICED = [...STUFF, ...FOOD_ALL, 'otil', 'mat3am', 'kafi', 'dar', 'dwa', 'hdiya', 'sfer', '-derhem', '-bra', '-werqa', '-sarut', '-flus', '-sukar', '-mel7', '-ma', '-sekka'];
+const GREAT = [...FOOD_ALL, 'work', 'people', 'film', 'ktab', 'otil', 'mat3am', 'kafi', 'tumubil', 'tilifun', 'ordinatur', 'fikra', 'ntija', 'musiqa', 'fursa', 'plaja', '-tfel', '-tefla', '-deri', '-nas', '-bnadm', '-bolis', '-khlas'];
 const NOT_A_PERSON_THING = ['-bba', '-mmi', '-khu', '-khet']; // used through "my" instead, see possessed()
 
 export const FIT = {
@@ -65,6 +66,76 @@ export const FIT = {
   '3arbi': [...HUMAN, 'lugha', 'musiqa', 'klma', 'blad', ...NOT_A_PERSON_THING], amazighi: [...HUMAN, 'lugha', 'musiqa', 'klma', 'duwwar', ...NOT_A_PERSON_THING],
   fransawi: [...HUMAN, ...ORIGIN_THINGS, 'jben', 'khubz', ...NOT_A_PERSON_THING], sbanyuli: [...HUMAN, ...ORIGIN_THINGS, ...NOT_A_PERSON_THING],
   mirikani: [...HUMAN, 'film', 'musiqa', 'tumubil', 'sandwich', ...NOT_A_PERSON_THING], neglizi: [...HUMAN, 'lugha', 'film', 'ktab', 'musiqa', ...NOT_A_PERSON_THING],
+
+  // quality
+  // excellent / great: what people rate (food, work, places to eat and stay), not every noun.
+  mumtaz: GREAT, nadi: GREAT,
+  khatir: ['triq', 'zenqa', 'otorut', 'motor', 'wad', 'b7er', 'mewja', '7ench', 'dib', 'qerd', 'dwa', 'muchkil', '7ala', 'khbar', '7erb', 'lila'],
+  wade7: ['klma', 'fikra', 'khbar', 'sut', 'tswira', 'ntija', 'tariqa', 'qanun', 'sbab', 'jarida'],
+  daruri: ['dwa', 'btaqa', 'permi', 'chahada', 'jtima3', 'ders', 'mti7an', 'khdma', 'mew3id', 'sfer', 'tamrin', 'ordinatur', 'tilifun'],
+  mufid: ['ktab', 'dwa', 'fikra', 'ders', 'tamrin', 'ordinatur', 'tilifun', 'khbar', 'lugha', 'jarida', 'machru3', 'khudra', 'sellum', 'meqs', 'charjur'],
+  tbi3i: ['3sir', '3sel', 'lben', '7lib', 'ma', 'rayeb', '7ala', 'muchkil', 'sut', 'chkkel', '7aja', 'ntija'],
+  '3adi': ['people', 'yum', 'lila', 'semmana', '7aja', '7ala', 'muchkil', 'khdma', 'makla', 'film', 'dar', 'tumubil', 'ktab', 'sut', 'ntija', 'tilifun', '-nas', '-bnadm', '-bolis'],
+  kaml: ['yum', 'lila', 'semmana', 'chher', '3am', 'ktab', 'tajin', 'film', 'sa3a', 'dar', 'bida', 'tfa7a', 'qisa', 'mdina', 'blad', 'jarida', 'gato', 'bastila'],
+  naqs: ['ktab', 'qisa', 'khdma', 'taqrir', 'tamrin', 'jarida', 'film', 'ders', 'machru3'],
+  safi: ['ma', '3sel', 'zit', 'atay', '3sir', 'b7ira', 'b7er', 'qelb', 'sut'],
+  mzewweq: ['dar', 'bab', 'tbsil', 'kas', 'siniya', 'brrad', 'jellaba', 'qeftan', 'tbla', 'senduq', 'kswa', '7it', 'mesjid', 'qser', 'zlafa', 'fenjal', 'gato'],
+  munasib: ['weqt', 'blasa', 'mew3id', 'taman', 'khdma', 'kswa', '7ala', 'tariqa', 'dar', 'klma', 'fursa', 'otil'],
+  '7aqiqi': ['qisa', 'khbar', '7ub', 'sbab', 'muchkil', 'smiya', 'fer7a', 'ntija', 'sdaqa', 'flus'],
+  // feeling
+  m3esseb: HUMAN, mfeqqes: HUMAN, mkhlu3: LIVING, '7echchumi': HUMAN, ghayer: [...HUMAN, '-tfel', '-tefla', '-deri'], msdum: HUMAN, mhmum: HUMAN, nadem: HUMAN,
+  // condition
+  khaser: [...FOOD_ALL, '-ma', '-mel7', '-sukar', '-zit', '-3sel', '-atay', '-qehwa'],
+  tayeb: [...DISHES, ...FRUIT, 'khudra', 'maticha', 'djaj', 'l7em', '7ut', '-ftur', '-ghda', '-3cha', '-sandwich', '-khubz'],
+  mretteb: ['dar', 'bit', 'kuzina', 'salon', 'biro', 'khzana', 'tbla', 'sak', 'chanta', 'kunnach', 'senduq'],
+  mkherbeq: ['dar', 'bit', 'kuzina', 'salon', 'biro', 'khzana', 'tbla', 'sak', 'chanta', 'kunnach', 'senduq', 'ch3er'],
+  musta3mel: ['tumubil', 'tilifun', 'ordinatur', 'ktab', 'kswa', 'qamija', 'serwal', 'sebbat', 'bichklita', 'motor', 'kursi', 'tbla', 'serir', 'telfaza', 'tilaja', 'kamyon', 'jakita', 'kebbut'],
+  m3ewwej: ['triq', 'zenqa', '7it', 'mesmar', 'sellum', 'chejra', 'tbla', 'kursi', 'senna', 'nif', 'stilo', 'tswira'],
+  mtfi: ['du', 'lamba', 'telfaza', 'tilifun', 'ordinatur', 'radyo', 'klima', 'chofaj', 'furnu', 'tumubil', 'motor', 'chem3a'],
+  mch3ul: ['du', 'lamba', 'telfaza', 'tilifun', 'ordinatur', 'radyo', 'klima', 'chofaj', 'furnu', 'tumubil', 'motor', 'chem3a'],
+  mqtu3: ['ma', 'du', 'triq', 'zenqa', 'tilifun', '7bel', 'qentra'],
+  m7ruq: [...DISHES, 'khubz', 'qehwa', 'kswa', 'qamija', 'yedd', 'werqa', 'kaghet', 'dar', 'tumubil', '-ftur', '-ghda', '-3cha', '-sandwich'],
+  mjemmed: ['l7em', 'djaj', '7ut', 'sardin', 'kefta', 'ma', 'khudra', '3sir', 'jelbana'],
+  // state
+  '7ayy': ['animal', 'chejra', 'nebta', 'werda', 'nkhla'], miyyet: ['animal', 'chejra', 'nebta', 'werda', 'nkhla'],
+  msafer: [...HUMAN, '-tfel', '-tefla', '-deri'],
+  '3ezri': [...HUMAN, '-tfel', '-tefla', '-deri', '-telmid', '-telmida', '-mra', '-rajel', '-3ris', '-3rusa', '-khtib', '-khtiba', '-bba', '-mmi', '-jedd', '-jedda'],
+  mjru7: LIVING, ghani: [...HUMAN, 'blad', 'mdina', 'duwwar', '7uma'], fqir: [...HUMAN, 'blad', 'mdina', 'duwwar', '7uma'],
+  '7ader': HUMAN, ghayeb: HUMAN, sakt: LIVING, m3etel: [...HUMAN, 'tobis', 'qetar', 'tayara', 'kar', 'tram'],
+  // taste
+  male7: [...DISHES, 'jben', 'zitun', 'zebda', 'ma', 'khubz'], messus: [...DISHES, 'jben', 'khubz'],
+  dafi: [...DISHES, 'ma', '7lib', 'atay', 'bit', 'dar', 'manta', 'kebbut', 'triko', 'jakita', 'yum', 'lila', '-ftur', '-ghda', '-3cha'],
+  tri: ['khubz', 'l7em', 'djaj', '7ut', 'sardin', 'khudra', 'jben', 'zitun', 'msemmen', 'baghrir', 'n3na3', ...FRUIT],
+  bayet: ['khubz', 'makla', 'tajin', '7rira', 'churba', 'l7em', 'kesksu', 'ruz', 'msemmen', 'baghrir', '7ut', 'atay'],
+  mechwi: ['l7em', 'djaj', '7ut', 'sardin', 'kefta', 'denjal', 'felfel', 'maticha', 'basla', 'batata', 'khizzu'],
+  mqli: ['7ut', 'sardin', 'bida', 'batata', 'denjal', 'djaj', 'l7em', 'kefta', 'felfel'],
+  msluq: ['bida', 'batata', 'khizzu', 'khudra', 'djaj', 'l7em', 'ruz', 'jelbana', 'ful', 'lubya', '7ummus'],
+  // size
+  '3miq': ['wad', 'b7ira', 'b7er', 'tenjra', 'zlafa', 'stel', 'muchkil', 'fikra', 'jib'],
+  '3ali': ['jbel', '7it', 'chejra', 'nkhla', 'dar', 'tabeq', 'sut', 'taman', 'kursi', 'tbla', 'serir', 'chebbak', 'sellum', 'qser', 'bab'],
+  wati: ['7it', 'kursi', 'tbla', 'serir', 'chebbak', 'sut', 'taman', 'dar', 'sellum', 'bab'],
+  mdewwer: ['tbla', 'tbsil', 'zlafa', 'siniya', 'wjeh', 'kura', 'mraya', 'chebbak', 'magana', 'khubz', 'tenjra'],
+  mrebbe3: ['tbla', 'senduq', 'chebbak', 'mraya', 'zerbiya', 'bit', 'tswira', 'werqa', 'btaqa'],
+  dkhem: ['animal', 'jbel', 'tumubil', 'kamyon', 'babbur', 'qser', 'dar', 'chejra', 'mdina', 'mel3eb', 'rajel', ...BUGS.map(b => '-' + b)],
+  sghiwer: [...STUFF, 'animal', 'places', 'kas', 'tfa7a', 'bida', 'tfel', 'tefla', 'weld', 'bent', '-denya', '-blad', '-jbel', '-mdina', '-otorut'],
+  // place
+  fuqani: ['tabeq', 'bit', 'chebbak', 'bab', 'khzana', 'jib', 'senna'],
+  te7tani: ['tabeq', 'bit', 'chebbak', 'bab', 'khzana', 'jib', 'senna'],
+  westani: ['tabeq', 'bit', 'chebbak', 'bab', 'khzana', 'jib', 'senna'],
+  // character
+  kerim: HUMAN, bkhil: HUMAN, hadi: [...LIVING, 'zenqa', '7uma', 'derb', 'blasa', 'mdina', 'duwwar', 'lila', 'b7er', 'musiqa', 'otil'],
+  '7ennin': [...HUMAN, 'animal'], qbi7: HUMAN, m7taram: [...HUMAN, '-tfel', '-tefla', '-deri', 'khdma', 'charika', 'otil', 'mat3am'],
+  mrebbi: HUMAN, sbur: HUMAN, chji3: HUMAN, jban: HUMAN, keddab: HUMAN, nchit: LIVING, tmma3: HUMAN,
+  // color
+  limuni: [...PAINT, 'werda'], benefsiji: [...PAINT, 'werda'], smawi: PAINT, mlewwen: [...PAINT, 'werda', 'tswira', 'zerbiya', 'tir'],
+  dehbi: ['khatem', 'sensla', 'demlij', 'magana', 'tbsil', 'siniya', 'brrad', 'kas', 'fenjal', 'tilifun', 'tumubil', 'qeftan', 'stilo', 'mraya', 'ch3er'],
+  feddi: ['khatem', 'sensla', 'demlij', 'magana', 'tbsil', 'siniya', 'brrad', 'kas', 'fenjal', 'tilifun', 'tumubil', 'stilo', 'mraya'],
+  // origin
+  almani: [...HUMAN, ...ORIGIN_THINGS, ...NOT_A_PERSON_THING], talyani: [...HUMAN, ...ORIGIN_THINGS, ...NOT_A_PERSON_THING],
+  sini: [...HUMAN, ...ORIGIN_THINGS, 'tilifun', ...NOT_A_PERSON_THING], rusi: [...HUMAN, 'lugha', 'film', 'ktab', 'musiqa', ...NOT_A_PERSON_THING],
+  jazayri: [...HUMAN, 'makla', 'musiqa', 'film', 'flus', ...NOT_A_PERSON_THING], masri: [...HUMAN, 'makla', 'musiqa', 'film', 'flus', ...NOT_A_PERSON_THING],
+  tunsi: [...HUMAN, 'makla', 'musiqa', 'film', 'flus', ...NOT_A_PERSON_THING],
+  berrani: [...HUMAN, 'tumubil', 'makla', 'kswa', 'film', 'musiqa', 'ktab', 'klyan', ...NOT_A_PERSON_THING],
 };
 
 // Nouns that never take one of these adjectives: mass words and things there is only one of.
@@ -100,10 +171,24 @@ const EN = {
   mqelleq: () => 'upset', merta7: () => 'comfortable', hani: () => 'fine', na3es: () => 'sleepy', chater: () => 'smart', drif: () => 'cute',
   cheb3an: () => 'full', '3amer': () => 'full', neglizi: n => (n.id === 'lugha' ? 'English' : 'British'),
   skhun: n => (DRINKS.includes(n.id) || DISHES.includes(n.id) ? 'hot' : 'warm'),
+  khatir: n => (['muchkil', '7ala', 'khbar'].includes(n.id) ? 'serious' : 'dangerous'),
+  tbi3i: n => (n.topic === 'food' ? 'natural' : 'normal'), naqs: () => 'incomplete',
+  safi: n => (['3sel', 'zit', 'qelb'].includes(n.id) ? 'pure' : 'clear'),
+  tayeb: n => (FRUIT.includes(n.id) ? 'ripe' : 'cooked'),
+  mtfi: n => (n.id === 'chem3a' ? 'out' : 'off'), mch3ul: n => (n.id === 'chem3a' ? 'lit' : 'on'),
+  mqtu3: n => (n.id === '7bel' ? 'cut' : n.id === 'triq' || n.id === 'zenqa' || n.id === 'qentra' ? 'closed' : 'cut off'),
+  tri: n => (['l7em', 'djaj'].includes(n.id) ? 'tender' : 'fresh'),
+  bayet: n => (['khubz', 'msemmen', 'baghrir'].includes(n.id) ? 'stale' : 'leftover'),
+  '3ali': n => (n.id === 'sut' ? 'loud' : ['chejra', 'nkhla', 'dar', 'qser', 'sellum'].includes(n.id) ? 'tall' : 'high'),
+  hadi: n => (isHuman(n) || n.topic === 'animal' ? 'calm' : 'quiet'),
+  '7ennin': n => (isHuman(n) ? 'kind' : 'gentle'),
+  qbi7: n => (['tfel', 'tefla', 'deri', 'weld', 'bent'].includes(n.id) ? 'naughty' : 'mean'),
+  mrebbi: () => 'well-mannered',
 };
 export const enAdj = (a, n) => (EN[a.id] ? EN[a.id](n) : a.en.split(' / ')[0].replace(/\s*\(.*\)$/, ''));
 // English only puts these before a noun awkwardly ("an afraid child"), so they are drilled as "the child is afraid".
-export const PRED_ONLY = new Set(['b3id', 'qrib', 'wajd', 'fayeq', 'zerban', 'hani', 'cheb3an', 'khayf', 'na3es', 'merta7']);
+export const PRED_ONLY = new Set(['b3id', 'qrib', 'wajd', 'fayeq', 'zerban', 'hani', 'cheb3an', 'khayf', 'na3es', 'merta7',
+  'nadem', 'tayeb', 'mtfi', 'mch3ul', 'mqtu3', '7ayy', 'msafer', '7ader', 'ghayeb', 'm3etel']);
 
 export const first = en => en.split(' / ')[0];
 export function enPlural(en) {
@@ -115,4 +200,5 @@ export function enPlural(en) {
   const p = irr[w] || (/[^aeiou]y$/.test(w) ? w.slice(0, -1) + 'ies' : /(s|sh|ch|x)$/.test(w) ? w + 'es' : w + 's');
   return p + tail;
 }
-export const article = w => (/^[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
+// "a used car", "a useful book": u sounding like you takes a.
+export const article = w => (/^(?!us|uni|eu)[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
