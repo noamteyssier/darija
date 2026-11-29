@@ -23,10 +23,10 @@ and bump `CACHE` so old entries are dropped. Service workers need HTTPS or `loca
 ## Layout
 
 ```
-index.html verbs.html match.html blank.html nouns.html prepositions.html numbers.html words.html sentences.html dictionary.html rules.html
+index.html verbs.html match.html blank.html nouns.html adjectives.html prepositions.html numbers.html words.html sentences.html dictionary.html rules.html
 manifest.webmanifest, sw.js  PWA manifest and offline cache
 content/*.md           markdown for the home page's About and Install sections
-assets/                shared CSS and ES modules (common.js, quiz.js, one module per page)
+assets/                shared CSS and ES modules (common.js, quiz.js, one module per page; adjectives-data.js says which adjectives fit which nouns)
 data/verbs.json        706 verbs with full past and present paradigms (generated)
 data/nouns.json        nouns and adjectives with possessive, dyal, definite and plural forms (generated)
 data/prepositions.json prepositions with pronoun endings, verb collocations and idioms (generated)
@@ -58,7 +58,7 @@ which lists each verb with its "I" present and past form.
    Every noun has a topic and every adjective a group (size, feeling, taste, color, origin...); both have a level (Starter, Everyday, Extended)
    from how high their French and Spanish equivalents rank in subtitle frequency lists, adjusted by hand for Moroccan staples.
    Entries without `src` are not from the book and should be checked with a speaker. Only the book's adjectives are drilled on the
-   Nouns page; the rest show in the dictionary until an adjectives page uses them.
+   Nouns page; the Adjectives page drills all of them. When you add an adjective, list the nouns it fits in `FIT` in `assets/adjectives-data.js`.
 4. `scripts/build_examples.py` writes example sentences to `data/examples/<id>.json`. It runs headless
    Claude Code (`claude -p`, Sonnet 5.5) on the logged-in plan and keeps the raw output in
    `data/raw/examples/`. A stopped run resumes where it left off; `--ids kteb,chaf --redo` rewrites

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adjectives · Darija Drills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#282828">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Darija">
+</head>
+<body>
+<div class="wrap">
+  <header id="top"></header>
+
+  <p class="lead">Fill in the adjective. The English says which one; the noun says which form: masculine, feminine or plural, with the article or without.</p>
+  <div class="settings" id="adjSettings">
+    <div class="seg" role="group" aria-label="Singular or plural" data-group="number">
+      <button type="button" data-val="sg">Singular</button>
+      <button type="button" data-val="pl">Plural</button>
+      <button type="button" data-val="all">Both</button>
+    </div>
+    <div>
+      <p class="lbl">Adjective set</p>
+      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+    </div>
+    <details class="more">
+      <summary id="moreSummary">Groups</summary>
+      <div class="settings">
+        <p class="lbl">Groups (none picked = all)</p>
+        <div class="chipset" id="groups" role="group" aria-label="Groups"></div>
+      </div>
+    </details>
+  </div>
+
+  <div class="panel" id="quiz"></div>
+  <p class="note">Adjectives follow the noun and agree with it: dar kbira, a big house. With the on both words it is a phrase, d-dar l-kbira, the big house; on the noun only it is a sentence, d-dar kbira, the house is big. machi makes it negative. Many of these adjectives are not from the book, so check them with a speaker. <a href="rules.html#gender">Agreement rules</a></p>
+</div>
+<script type="module" src="assets/adjectives.js"></script>
+</body>
+</html>
