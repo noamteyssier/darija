@@ -6,7 +6,7 @@ First time: uv run --with playwright playwright install chromium
 import pytest
 from playwright.sync_api import sync_playwright
 
-PAGES = ["index.html", "verbs.html", "match.html", "blank.html", "nouns.html", "prepositions.html", "numbers.html", "words.html", "questions.html", "sentences.html", "dictionary.html", "rules.html"]
+PAGES = ["index.html", "verbs.html", "match.html", "blank.html", "nouns.html", "adjectives.html", "prepositions.html", "numbers.html", "words.html", "questions.html", "sentences.html", "dictionary.html", "rules.html"]
 VIEWPORTS = {"desktop": {"width": 1280, "height": 800}, "mobile": {"width": 375, "height": 812}}
 
 
@@ -108,3 +108,26 @@ def test_pwa_installable_and_offline(browser, base_url):
     page.goto(f"{base_url}/verbs.html", wait_until="load")
     assert page.locator("#top .brand").count() == 1
     ctx.close()
+
+
+def test_adjective_drill(browser, base_url):
+    """Every question has a blank, its answer among the options, and a form table after answering."""
+    page = browser.new_page()
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    page.goto(f"{base_url}/adjectives.html", wait_until="networkidle")
+    page.click('.seg[data-group="script"] button[data-val="latin"]')
+    for name in ["Everyday", "Extended"]:
+        page.click(f'#levels button:has-text("{name}")')
+    for _ in range(20):
+        assert "___" in page.locator('[data-q="ask"]').inner_text()
+        assert page.locator(".opt").count() == 4
+        assert page.locator('.opt[data-ok="1"]').count() == 1
+        page.locator(".opt").first.click()
+        assert page.locator('[data-q="after"] .row.asked').count() == 1
+        page.click('[data-q="next"]')
+    page.click('.seg[data-group="number"] button[data-val="pl"]')
+    for _ in range(10):
+        page.locator(".opt").first.click()
+        assert page.locator('[data-q="after"] .row.asked .p').inner_text() in ("plural", "the + pl.")
+        page.click('[data-q="next"]')
+    page.close()
