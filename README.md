@@ -55,6 +55,10 @@ which lists each verb with its "I" present and past form.
    - `data/raw/verb_notes.json`: corrections, exclusions and better glosses, keyed by the book's spelling.
    - `data/raw/verb_tags.json`: levels (Starter, Everyday; everything else is Extended) and topics.
 3. `scripts/build_nouns.py` turns `data/raw/nouns.json` into `data/nouns.json`.
+   Every noun has a topic and every adjective a group (size, feeling, taste, color, origin...); both have a level (Starter, Everyday, Extended)
+   from how high their French and Spanish equivalents rank in subtitle frequency lists, adjusted by hand for Moroccan staples.
+   Entries without `src` are not from the book and should be checked with a speaker. Only the book's adjectives are drilled on the
+   Nouns page; the rest show in the dictionary until an adjectives page uses them.
 4. `scripts/build_examples.py` writes example sentences to `data/examples/<id>.json`. It runs headless
    Claude Code (`claude -p`, Sonnet 5.5) on the logged-in plan and keeps the raw output in
    `data/raw/examples/`. A stopped run resumes where it left off; `--ids kteb,chaf --redo` rewrites

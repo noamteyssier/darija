@@ -3,30 +3,34 @@ import { quiz, formTable } from './quiz.js';
 
 header();
 const st = load('nouns-set', { module: 'mine', owners: OWNER.map((_, i) => i) });
-const { nouns: NOUNS, adjectives: ADJS } = await getJSON('data/nouns.json');
+const { nouns: NOUNS, adjectives: ALL_ADJS } = await getJSON('data/nouns.json');
+// Only the book's adjectives are drilled here; the rest wait for an adjectives page.
+const ADJS = ALL_ADJS.filter(a => a.src);
 const A = Object.fromEntries(ADJS.map(a => [a.id, a]));
 
 // Which noun topics each adjective makes sense with.
-const ALL = ['family', 'body', 'home', 'clothes', 'things', 'places', 'animal'];
+const ALL = ['family', 'people', 'body', 'home', 'clothes', 'things', 'transport', 'places', 'nature', 'animal', 'work'];
 const FOOD = ['food'];
-const STUFF = ['home', 'clothes', 'things'];
+const STUFF = ['home', 'clothes', 'things', 'transport'];
+const HUMAN = ['family', 'people'];
 const ADJ_FOR = {
   kbir: [...ALL, ...FOOD], sghir: [...ALL, ...FOOD], zwin: [...ALL, 'abstract'], mzyan: [...ALL, ...FOOD, 'abstract', 'time'], khayb: [...ALL, ...FOOD, 'abstract', 'time'],
-  twil: ['family', 'clothes', 'time'], qsir: ['family', 'clothes', 'time'],
-  jdid: [...STUFF, 'places', 'time'], qdim: [...STUFF, 'places'],
+  twil: [...HUMAN, 'clothes', 'time'], qsir: [...HUMAN, 'clothes', 'time'],
+  jdid: [...STUFF, 'places', 'work', 'time'], qdim: [...STUFF, 'places', 'work'],
   nqi: ['body', ...STUFF, 'places', 'animal'], mussekh: ['body', ...STUFF, 'places', 'animal'],
-  ghali: [...STUFF, ...FOOD], rkhis: [...STUFF, ...FOOD], b3id: ['places'], qrib: ['places'], '7lu': ['family'], bsit: ['abstract'],
-  fer7an: ['family'], meskin: ['family', 'animal'], '3iyan': ['family', 'animal'], ji3an: ['family', 'animal'], mchghul: ['family'], mrid: ['family', 'animal'],
+  ghali: [...STUFF, ...FOOD], rkhis: [...STUFF, ...FOOD], b3id: ['places'], qrib: ['places'], '7lu': HUMAN, bsit: ['abstract', 'work'],
+  fer7an: HUMAN, meskin: [...HUMAN, 'animal'], '3iyan': [...HUMAN, 'animal'], ji3an: [...HUMAN, 'animal'], mchghul: HUMAN, mrid: [...HUMAN, 'animal'],
   byed: [...STUFF, 'animal'], k7el: [...STUFF, 'animal'], '7mer': STUFF, zreq: STUFF, khder: STUFF, sfer: STUFF,
 };
-const NO_AGREE = new Set(['bba', 'mmi', 'khu', 'khet', 'chems', 'ch3er']);
+// Kin words that already mean "my", mass nouns and things there is only one of.
+const NO_AGREE = new Set(['bba', 'mmi', 'khu', 'khet', 'chems', 'ch3er', 'nas', 'bolis', 'bnadm', 'denya', 'sma', 'qmer', 'chta', 'ri7', 'telj', '3afya', 'ard', 'dem']);
 const adjsFor = n => ADJS.filter(a => (ADJ_FOR[a.id] || []).includes(n.topic));
 
 const first = en => en.split(' / ')[0];
 function enPlural(en) {
   const m = first(en).match(/^([^(]*?)\s*(\(.*\))?$/);
   const w = m[1], tail = m[2] ? ' ' + m[2] : '';
-  const irr = { man: 'men', woman: 'women', child: 'children', fish: 'fish', foot: 'feet', knife: 'knives', shoes: 'shoes', pants: 'pants', 'small shop': 'small shops', 'sheet of paper': 'sheets of paper' };
+  const irr = { man: 'men', woman: 'women', child: 'children', fish: 'fish', foot: 'feet', knife: 'knives', shoes: 'shoes', pants: 'pants', 'small shop': 'small shops', 'sheet of paper': 'sheets of paper', sheep: 'sheep', mouse: 'mice', tooth: 'teeth' };
   const p = irr[w] || (/[^aeiou]y$/.test(w) ? w.slice(0, -1) + 'ies' : /(s|sh|ch|x)$/.test(w) ? w + 'es' : w + 's');
   return p + tail;
 }

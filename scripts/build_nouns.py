@@ -18,6 +18,7 @@ SUF_C = ["i", "ek", "u", "ha", "na", "kum", "hum"]  # after a consonant
 SUF_V = ["ya", "k", "h", "ha", "na", "kum", "hum"]  # after a vowel
 AR_C = ["ي", "ك", "و", "ها", "نا", "كم", "هم"]
 AR_V = ["يا", "ك", "ه", "ها", "نا", "كم", "هم"]
+LEVELS = {"1": "Starter", "2": "Everyday", "3": "Extended"}
 DYAL_L = ["dyal" + s for s in ["i", "ek", "u", "ha", "na", "kum", "hum"]]
 DYAL_A = ["ديال" + s for s in AR_C]
 
@@ -54,7 +55,7 @@ def main():
     for n in src["nouns"]:
         dl, da = definite(n["lat"], n["ar"])
         e = {"id": lat(n["lat"]), "lat": lat(n["lat"]), "ar": n["ar"], "en": n["en"], "g": n["g"],
-             "topic": n["topic"], "poss": n["poss"], "def": {"lat": dl, "ar": da}}
+             "topic": n["topic"], "level": n["level"], "poss": n["poss"], "def": {"lat": dl, "ar": da}}
         if n.get("pl"):
             pdl, pda = definite(n["pl"], n["plar"])
             e["pl"] = {"lat": lat(n["pl"]), "ar": n["plar"], "def": {"lat": pdl, "ar": pda}}
@@ -74,11 +75,14 @@ def main():
         forms = [a["m"], a["f"], a["pl"]]
         e = {"id": lat(a["m"]), "en": a["en"], "lat": [lat(f) for f in forms], "ar": a["ar"],
              "def": {"lat": [definite(f, x)[0] for f, x in zip(forms, a["ar"])],
-                     "ar": ["ال" + x for x in a["ar"]]}, "src": a["src"]}
+                     "ar": ["ال" + x for x in a["ar"]]}, "group": a["group"], "level": a["level"]}
         if a.get("human"):
             e["human"] = True
+        if "src" in a:
+            e["src"] = a["src"]
         adjs.append(e)
     body = canon_fields({"nouns": nouns, "adjectives": adjs}, load(), ("id", "lat"), NOUN_KEEP)
+    body = {"levels": LEVELS, **body}
     out = json.dumps(body, ensure_ascii=False, separators=(",", ":"))
     out = out.replace('},{"id"', '},\n{"id"')
     (ROOT / "data/nouns.json").write_text(out + "\n")
