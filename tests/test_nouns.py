@@ -53,6 +53,25 @@ class Nouns(unittest.TestCase):
 
     def test_stem_before_ending(self):
         self.assertEqual(N["3mer"]["mine"]["lat"][:3], ["3mri", "3mrek", "3mru"])
+        self.assertEqual(N["sder"]["mine"]["lat"][:3], ["sedri", "sedrek", "sedru"])
+        self.assertEqual(N["reqba"]["mine"]["lat"][0], "rqebti")
+
+    def test_every_topic_has_enough_words(self):
+        counts = {}
+        for n in N.values():
+            counts[n["topic"]] = counts.get(n["topic"], 0) + 1
+        for t, c in counts.items():
+            self.assertGreaterEqual(c, 18, t)
+
+    def test_plural_only(self):
+        self.assertEqual(N["waldin"]["mine"]["lat"][0], "waldiya")
+        self.assertNotIn("dyal", N["waldin"])
+        self.assertNotIn("pl", N["nwader"])
+        self.assertEqual(N["druj"]["def"]["lat"], "d-druj")
+
+    def test_ids_unique(self):
+        ids = [n["id"] for n in D["nouns"]]
+        self.assertEqual(len(ids), len(set(ids)))
 
 
 if __name__ == "__main__":
