@@ -229,7 +229,7 @@
   },
   "sqqṭ|sqqṭ|sqqṭt": {
    "exclude": true,
-   "why": "not suitable for the app: sexual violence / reproduction topics"
+   "why": "not suitable for the app: abortion"
   },
   "xnq|xnq|xnqt": {
    "exclude": true,
@@ -270,6 +270,22 @@
   "mṣṣ|mṣṣ|mṣṣit": {
    "exclude": true,
    "why": "not suitable for the app: sexual connotation"
+  },
+  "smmem|smmem|smmemt": {
+   "exclude": true,
+   "why": "not suitable for the app: poisoning"
+  },
+  "tsmmem|tsmmem|tsmmemt": {
+   "exclude": true,
+   "why": "not suitable for the app: poisoning"
+  },
+  "dbн|dbн|dbнt": {
+   "exclude": true,
+   "why": "not suitable for the app: slaughter"
+  },
+  "tgrrع|tgrrع|tgrrعt": {
+   "exclude": true,
+   "why": "not suitable for the app: crude"
   }
  }
 }
