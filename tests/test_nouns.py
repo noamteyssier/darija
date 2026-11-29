@@ -35,6 +35,25 @@ class Nouns(unittest.TestCase):
             self.assertEqual(len(a["lat"]), 3)
             self.assertEqual(len(a["ar"]), 3)
 
+    def test_tags(self):
+        topics = {"family", "people", "body", "home", "clothes", "things", "food", "places", "transport", "nature", "animal", "work", "time", "abstract"}
+        groups = {"size", "quality", "condition", "state", "feeling", "character", "taste", "color", "origin", "place"}
+        self.assertEqual(D["levels"], {"1": "Starter", "2": "Everyday", "3": "Extended"})
+        self.assertEqual(len(N), len(D["nouns"]))
+        self.assertEqual(len(A), len(D["adjectives"]))
+        for n in N.values():
+            self.assertIn(n["topic"], topics, n["id"])
+            self.assertIn(n["level"], (1, 2, 3), n["id"])
+        for a in A.values():
+            self.assertIn(a["group"], groups, a["id"])
+            self.assertIn(a["level"], (1, 2, 3), a["id"])
+        self.assertEqual(N["tumubil"]["topic"], "transport")
+        self.assertEqual(N["muchkil"]["level"], 1)
+        self.assertEqual(A["meghribi"]["lat"], ["meghribi", "meghribiya", "mgharba"])
+
+    def test_stem_before_ending(self):
+        self.assertEqual(N["3mer"]["mine"]["lat"][:3], ["3mri", "3mrek", "3mru"])
+
 
 if __name__ == "__main__":
     unittest.main()
