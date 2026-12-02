@@ -96,6 +96,13 @@ function why({ a, n, f, p }, { k, def }) {
   if (f === 'def') s += ' With the on both words it is a phrase, the ' + enAdj(a, n) + ' ' + nounEn(n) + '. With the on the noun only, it would be a sentence.';
   if (f === 'pred' || f === 'pl') s += ' The article goes on the noun only: that makes it a sentence.';
   if (f === 'neg') s += ' machi makes an adjective negative; ma...ch is for verbs.';
+  // The noun with the looks the same in both, so put the phrase and the sentence side by side.
+  if ((f === 'def' || f === 'pred' || f === 'pl') && !KIN.has(n.id)) {
+    const pl = k === 2, adj = enAdj(a, n);
+    const noun = pl ? n.pl.def.lat : n.def.lat, en = pl ? enPlural(nounEn(n)) : nounEn(n);
+    s += ' Compare: ' + noun + ' ' + a.def.lat[k] + ' = the ' + adj + ' ' + en
+      + ' · ' + noun + ' ' + a.lat[k] + ' = the ' + en + (pl ? ' are ' : ' is ') + adj + '.';
+  }
   return s;
 }
 
