@@ -2,7 +2,7 @@
 // The answer has to agree with the noun (masculine, feminine, plural) and take the article or not.
 import { $, PRON, header, load, bindSeg, esc, getJSON, shuffle } from './common.js';
 import { quiz, formTable } from './quiz.js';
-import { nounsFor, isHuman, pluralOk, enAdj, PRED_ONLY, KIN, first, enPlural, article } from './adjectives-data.js';
+import { nounsFor, isHuman, pluralOk, enAdj, PRED_ONLY, KIN, first, enPlural, article, openersFor } from './adjectives-data.js';
 
 header();
 const set = load('adjectives-set', { levels: ['1'], groups: [], number: 'all' });
@@ -51,7 +51,7 @@ function build() {
     for (const n of shuffle(nounsFor(a, NOUNS))) {
       for (const f of framesFor(a, n)) if (numOk(f)) (byFrame[f] ||= []).length < PER_FRAME && byFrame[f].push(n);
     }
-    const items = Object.entries(byFrame).flatMap(([f, ns]) => ns.map(n => ({ a, n, f, key: f + '|' + a.id + '|' + n.id })));
+    const items = Object.entries(byFrame).flatMap(([f, ns]) => ns.map(n => ({ a, n, f, o: f === 'def' ? shuffle(openersFor(n))[0] : null, key: f + '|' + a.id + '|' + n.id })));
     if (a.human && numOk('pron')) {
       const ps = shuffle(Object.keys(PRON_FORM).map(Number)).filter(p => set.number === 'all' || (PRON_FORM[p] === 2) === (set.number === 'pl'));
       items.push(...ps.slice(0, 3).map(p => ({ a, p, f: 'pron', key: 'pron|' + a.id + '|' + p })));
@@ -71,14 +71,17 @@ const NOUN_EN = { weld: 'boy', bent: 'girl' };
 const nounEn = n => NOUN_EN[n.id] || first(n.en);
 
 // The phrase around the blank, in both scripts, and its English.
-function frame({ a, n, f, p }) {
+function frame({ a, n, f, p, o }) {
   if (f === 'pron') return { lat: PRON[p].lat + ' ___', ar: PRON[p].ar + ' ___', en: PRON_EN[p] + ' ' + enAdj(a, { topic: 'people' }) };
   const adj = enAdj(a, n), noun = nounEn(n);
   const kin = KIN.has(n.id);
   const subj = kin ? { lat: n.mine.lat[0], ar: n.mine.ar[0], en: 'my ' + noun } : { lat: n.def.lat, ar: n.def.ar, en: 'the ' + noun };
   switch (f) {
     case 'ind': return { lat: n.lat + ' ___', ar: n.ar + ' ___', en: article(adj + ' ' + noun) };
-    case 'def': return { lat: n.def.lat + ' ___', ar: n.def.ar + ' ___', en: 'the ' + adj + ' ' + noun };
+    // In a sentence ("I saw the big house") so it cannot be read as "the house is big".
+    case 'def': return o
+      ? { lat: o.lat + ' ' + n.def.lat + ' ___', ar: o.ar + (o.glue ? '' : ' ') + n.def.ar + ' ___', en: o.en + ' the ' + adj + ' ' + noun }
+      : { lat: n.def.lat + ' ___', ar: n.def.ar + ' ___', en: 'the ' + adj + ' ' + noun };
     case 'pred': return { lat: subj.lat + ' ___', ar: subj.ar + ' ___', en: subj.en + ' is ' + adj };
     case 'neg': return { lat: subj.lat + ' ' + MACHI.lat + ' ___', ar: subj.ar + ' ' + MACHI.ar + ' ___', en: subj.en + ' is not ' + adj };
     case 'pl': return { lat: n.pl.def.lat + ' ___', ar: n.pl.def.ar + ' ___', en: 'the ' + enPlural(nounEn(n)) + ' are ' + adj };
@@ -96,6 +99,13 @@ function why({ a, n, f, p }, { k, def }) {
   if (f === 'def') s += ' With the on both words it is a phrase, the ' + enAdj(a, n) + ' ' + nounEn(n) + '. With the on the noun only, it would be a sentence.';
   if (f === 'pred' || f === 'pl') s += ' The article goes on the noun only: that makes it a sentence.';
   if (f === 'neg') s += ' machi makes an adjective negative; ma...ch is for verbs.';
+  // The noun with the looks the same in both, so put the phrase and the sentence side by side.
+  if ((f === 'def' || f === 'pred' || f === 'pl') && !KIN.has(n.id)) {
+    const pl = k === 2, adj = enAdj(a, n);
+    const noun = pl ? n.pl.def.lat : n.def.lat, en = pl ? enPlural(nounEn(n)) : nounEn(n);
+    s += ' Compare: ' + noun + ' ' + a.def.lat[k] + ' = the ' + adj + ' ' + en
+      + ' · ' + noun + ' ' + a.lat[k] + ' = the ' + en + (pl ? ' are ' : ' is ') + adj + '.';
+  }
   return s;
 }
 

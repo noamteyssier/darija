@@ -146,10 +146,30 @@ export const NO_AGREE = new Set(['chems', 'ch3er', 'nas', 'bolis', 'bnadm', 'den
 // Kin words that already mean "my" or sound odd with the article: drilled as "my brother is tired".
 export const KIN = new Set(['bba', 'mmi', 'khu', 'khet', '3emm', '3emma', 'khal', 'khala', 'jedd', 'jedda', '7fid', '7fida', 'nsib', 'nsiba', 'khtib', 'khtiba']);
 
-const fits = (a, n) => {
-  const f = FIT[a.id] || [];
-  return !f.includes('-' + n.id) && (f.includes(n.id) || f.includes(n.topic));
-};
+const inList = (f, n) => !f.includes('-' + n.id) && (f.includes(n.id) || f.includes(n.topic));
+const fits = (a, n) => inList(FIT[a.id] || [], n);
+// Sentences to put "the big house" in, so it cannot be read as "the house is big" (d-dar l-kbira vs d-dar kbira).
+// Each opener is the same for every noun ("I saw", "I bought"), so only the adjective changes.
+// The list says which nouns it fits, the same way FIT does. glue: the Arabic is written onto the noun (فالدار).
+const FIXED = ['-bit', '-bab', '-7emmam', '-kuzina', '-salon', '-chebbak', '-7it', '-du', '-sta7', '-druj', '-tabeq', '-zbel'];
+const PORTABLE = ['things', 'home', 'clothes', ...FIXED];
+export const OPENERS = [
+  { lat: 'chft', ar: 'شفت', en: 'I saw', fit: [...HUMAN, 'animal', 'places', 'transport', 'nature', 'home', 'things', 'clothes', '-sfer', '-benzin', '-permi', '-flus', '-derhem'] },
+  { lat: 'kan3ref', ar: 'كنعرف', en: 'I know', fit: [...HUMAN, 'abstract', 'work'] },
+  { lat: 'hdert m3a', ar: 'هضرت مع', en: 'I talked with', fit: HUMAN },
+  { lat: 'tsennit', ar: 'تسنيت', en: 'I waited for', fit: [...HUMAN, 'tobis', 'taksi', 'qetar', 'tram', 'tayara', 'babbur'] },
+  { lat: 'bghit', ar: 'بغيت', en: 'I want', fit: [...PORTABLE, 'food', 'work', '-sebbura', '-qism', 'tumubil', 'bichklita', 'motor', 'dar'] },
+  { lat: 'chrit', ar: 'شريت', en: 'I bought', fit: [...PORTABLE, 'food', 'tumubil', 'bichklita', 'motor', 'kamyon', 'dar', '-flus', '-derhem'] },
+  { lat: 'jbt', ar: 'جبت', en: 'I brought', fit: [...PORTABLE, 'food', '-dar'] },
+  { lat: 'lbest', ar: 'لبست', en: 'I wore', fit: ['clothes'] },
+  { lat: 'klit', ar: 'كليت', en: 'I ate', fit: [...DISHES, ...FRUIT] },
+  { lat: 'chrebt', ar: 'شربت', en: 'I drank', fit: DRINKS },
+  { lat: 'qrit', ar: 'قريت', en: 'I read', fit: ['ktab', 'qisa', 'khbar', 'jarida', 'taqrir', 'werqa'] },
+  { lat: 'skent f', ar: 'سكنت ف', en: 'I lived in', glue: true, fit: ['dar', 'bit', 'mdina', 'zenqa', 'blad', 'duwwar', '7uma', 'derb', 'otil'] },
+  { lat: 'f', ar: 'ف', en: 'in', glue: true, fit: ['time', '-sa3a', '-dqiqa'] },
+];
+export const openersFor = n => OPENERS.filter(o => inList(o.fit, n));
+
 export const isHuman = n => n.topic === 'family' || n.topic === 'people';
 export const adjsFor = (n, adjs) => (NO_AGREE.has(n.id) ? [] : adjs.filter(a => fits(a, n)));
 export const nounsFor = (a, nouns) => nouns.filter(n => !NO_AGREE.has(n.id) && fits(a, n));
