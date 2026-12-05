@@ -1,0 +1,18 @@
+[package]
+name = "darija-desktop"
+version = "0.1.0"
+edition = "2021"
+description = "Native desktop prototype of Darija Drills, built on GPUI"
+publish = false
+
+[dependencies]
+gpui = "0.2.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+dirs = "5"
+anyhow = "1"
+
+# gpui 0.2.2 pulls xattr 0.2.3 (through its http client), which no longer builds against current libc.
+[patch.crates-io]
+xattr = { path = "vendor/xattr" }
