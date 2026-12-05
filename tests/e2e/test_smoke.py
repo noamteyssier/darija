@@ -63,12 +63,15 @@ def test_prepositions_drill(browser, base_url):
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(f"{base_url}/prepositions.html", wait_until="networkidle")
 
-    # Module 1: Meanings & Direction
+    # Module 1: Where is it? A sentence with the preposition blanked, never two right options.
     assert page.locator(".module").count() == 4
-    assert page.locator(".opt").count() >= 3
-    page.locator(".opt").first.click()
-    assert page.locator('[data-q="next"]').is_visible()
-    page.click('[data-q="next"]')
+    for _ in range(40):
+        assert "___" in page.locator('[data-q="ask"]').inner_text()
+        opts = page.locator(".opt").all_inner_texts()
+        assert len(opts) == 4 and len(set(opts)) == 4, opts
+        page.locator(".opt").first.click()
+        assert page.locator(".opt.right").count() == 1
+        page.click('[data-q="next"]')
 
     # Module 2: Pronoun endings
     page.click('.module[data-id="endings"]')
