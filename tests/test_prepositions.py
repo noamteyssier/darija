@@ -93,6 +93,15 @@ class TestPrepositions(unittest.TestCase):
         for bad in ("s'h", "k'h", "g'h"):
             self.assertNotIn(bad, text)
 
+    def test_where_drill_notes_exist(self):
+        # assets/prepositions.js "Where is it?" takes each preposition's note from this data, by id.
+        import re
+        js = (ROOT / "assets/prepositions.js").read_text(encoding="utf-8")
+        where = js[js.index("const WHERE"):js.index("const SYN")]
+        for line in re.findall(r"\n  '?[\w-]+'?: \{.*", where):
+            m = re.search(r"data: '([^']+)'", line) or re.match(r"\n  '?([\w-]+)", line)
+            self.assertIn(m.group(1), self.preps, line)
+
     def test_idioms(self):
         for im in self.idioms:
             self.assertTrue(im["id"])

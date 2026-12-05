@@ -11,7 +11,7 @@ What the site drills today, what is missing, and which new drills are worth buil
 | Match | pairs of words, both directions |
 | Nouns | possessive endings, `dyal`, the article, gender, plurals, noun + adjective agreement |
 | Adjectives | the adjective form that agrees with a noun or pronoun |
-| Prepositions | pronoun endings (`m3aya`, `fih`), verb collocations, idioms |
+| Prepositions | where things are (`l-far te7t t-tbla`), pronoun endings (`m3aya`, `fih`), verb collocations, idioms |
 | Numbers | whole numbers and fractions, both directions |
 | Time & place, Questions | word lists both directions, with examples |
 | Sentences, Dictionary, Rules | reference: 33k sentences, every word, grammar notes |

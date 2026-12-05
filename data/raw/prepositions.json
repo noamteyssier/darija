@@ -443,6 +443,54 @@
       ]
     },
     {
+      "id": "f_west",
+      "lat": "f west",
+      "ar": "فوسط",
+      "en": "in the middle of",
+      "type": "locative",
+      "with_pronouns": false,
+      "note": "west is the middle: f west d-dar, in the middle of the house. The same root gives westani, the middle one.",
+      "examples": [
+        { "lat": "n-nkhla f west s-sa7a", "ar": "النخلة فوسط الساحة", "en": "The palm tree is in the middle of the square" }
+      ]
+    },
+    {
+      "id": "dayr_b",
+      "lat": "dayr b",
+      "ar": "داير بـ",
+      "en": "around",
+      "type": "locative",
+      "with_pronouns": false,
+      "note": "dayr (going round) agrees with what surrounds: dayr after a masculine noun, dayra after a feminine one: l-7it dayr b d-dar, l-ghaba dayra b d-duwwar.",
+      "examples": [
+        { "lat": "l-7it dayr b d-dar", "ar": "الحيط داير بالدار", "en": "The wall is around the house" }
+      ]
+    },
+    {
+      "id": "3la_limen",
+      "lat": "3la limen d",
+      "ar": "على ليمن د",
+      "en": "to the right of",
+      "type": "locative",
+      "with_pronouns": false,
+      "note": "3la limen is on the right; add d (of) before the noun: 3la limen d l-benka.",
+      "examples": [
+        { "lat": "l-kafi 3la limen d l-benka", "ar": "الكافي على ليمن د البنكة", "en": "The café is to the right of the bank" }
+      ]
+    },
+    {
+      "id": "3la_liser",
+      "lat": "3la liser d",
+      "ar": "على ليسر د",
+      "en": "to the left of",
+      "type": "locative",
+      "with_pronouns": false,
+      "note": "3la liser is on the left; add d (of) before the noun: 3la liser d l-benka.",
+      "examples": [
+        { "lat": "l-farmasyan 3la liser d l-mesjid", "ar": "الفرماسيان على ليسر د المسجد", "en": "The pharmacy is to the left of the mosque" }
+      ]
+    },
+    {
       "id": "b-sabab",
       "lat": "b-sabab",
       "ar": "بسبب",
