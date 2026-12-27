@@ -223,3 +223,16 @@ input:disabled{opacity:.75}
 .datatable td:first-child{white-space:normal}
 .datatable a{color:var(--fg)}
 .row .p small{display:block; font-size:.78rem; opacity:.8}
+
+/* Progress in the current set, above every drill */
+.setbox{margin-block:8px}
+.setbox summary{font-variant-numeric:tabular-nums}
+.setbox summary b{color:var(--fg)}
+.setbar{display:flex; gap:2px; height:6px; margin-top:8px; border-radius:3px; overflow:hidden; background:var(--line)}
+.setbar i{display:block}
+.setbar .solid{background:var(--good)}
+.setbar .shaky{background:var(--weak)}
+.setlist{margin-top:10px; max-height:320px; overflow-y:auto}
+.setlist .row .p a{display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:0 10px; font-weight:700; text-decoration:none}
+.setlist .row .ar{font-size:1.2rem}
+.setlist .row .f{flex:none}

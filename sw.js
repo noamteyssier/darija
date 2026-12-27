@@ -1,6 +1,6 @@
 // Offline cache. Everything same-origin is served from cache and refreshed in the background,
 // so a deploy shows up on the next launch. Bump CACHE only to drop old entries (renamed or removed files).
-const CACHE = 'darija-v8';
+const CACHE = 'darija-v9';
 const CORE = [
   './', 'index.html', 'verbs.html', 'match.html', 'blank.html', 'nouns.html', 'adjectives.html', 'prepositions.html', 'numbers.html',
   'words.html', 'questions.html', 'sentences.html', 'dictionary.html', 'rules.html', 'order.html', 'progress.html', 'manifest.webmanifest', 'content/about.md', 'content/install.md',
