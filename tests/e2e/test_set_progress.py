@@ -72,3 +72,49 @@ def test_hidden_without_words(browser, base_url):
     page.click('.module[data-id="idioms"]')
     assert page.locator('[data-q="set"]').is_hidden()
     ctx.close()
+
+
+# A repeatable Math.random, so the draw is the same on every run.
+SEEDED = "let s = 7; Math.random = () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };"
+
+
+DRILLS = ["match", "verbs", "blank", "adjectives", "order", "nouns", "prepositions", "numbers", "words", "questions"]
+# Miss every other question until the whole set has come up (or, for idioms, which are not dictionary words, every item).
+PLAY = """max => {
+  const progress = () => {
+    const m = document.querySelector('[data-q="settext"]').textContent.match(/(\\d+) of (\\d+)/);
+    if (m) return m.slice(1).map(Number);
+    const saved = JSON.parse(localStorage.getItem('darija:preps-idioms') || '{"weights":{}}');
+    return [Object.keys(saved.weights).length, parseInt(document.querySelector('[data-s="pool"]').textContent)];
+  };
+  let n = 0;
+  while (n < max && progress()[0] < progress()[1]) {
+    const tile = document.querySelector('.bank .wtile');
+    if (tile) { tile.click(); document.querySelector('[data-q="build"]').click(); }
+    else document.querySelector(n % 2 ? '.opt[data-ok="1"]' : '.opt:not([data-ok="1"])').click();
+    document.querySelector('[data-q="next"]').click();
+    n++;
+  }
+  return [n, ...progress()];
+}"""
+
+
+@pytest.mark.parametrize("name", DRILLS)
+def test_new_words_come_up_despite_misses(browser, base_url, name):
+    """Misses must not keep the rest of the set from coming up (quiz.js: FRESH)."""
+    ctx = browser.new_context()
+    ctx.add_init_script(SEEDED)
+    page = ctx.new_page()
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    page.goto(f"{base_url}/{name}.html", wait_until="networkidle")
+    modules = page.locator(".module")
+    for i in range(max(1, modules.count())):
+        if modules.count():
+            modules.nth(i).click()
+        asked, seen, total = page.evaluate(PLAY, 150)
+        assert total > 0
+        if total <= 70:  # the big noun sets take longer than this test plays
+            assert seen == total and asked <= 2 * total, f"module {i}: {seen} of {total} after {asked} questions"
+        else:
+            assert seen >= 80, f"module {i}: {seen} of {total} after {asked} questions"
+    ctx.close()

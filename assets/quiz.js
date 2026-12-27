@@ -2,13 +2,16 @@
 // Missed items get heavier and come back more often; weights are saved per drill.
 // A drill can pass traits(item) (e.g. pronoun, tense, verb type): then misses weigh the traits (weight = sqrt of their product), not the item.
 import { $, prefs, disp, norm, shuffle, load, bindSeg, scriptSeg, esc, history, today } from './common.js';
-import { record, forget, setProgress, setList, loadNames } from './wordstats.js';
+import { record, forget, tally, setProgress, setList, loadNames } from './wordstats.js';
 
 const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="right">0</b>/<b data-s="total">0</b></span><span>Streak <b data-s="streak">0</b></span><span>Best <b data-s="best">0</b></span><span>Weak <b data-s="weak">0</b></span><span>All time <b data-s="all">0</b> · <b data-s="acc">–</b></span><span data-s="pool"></span><a class="statlink" href="progress.html">Progress</a></div>';
 // Average score and coverage of the words in the current set (this drill only); opens to the list of words.
 const SETBOX = '<details class="more setbox" data-q="set" hidden><summary><span class="settext" data-q="settext"></span><span class="setbar" aria-hidden="true"><i class="solid"></i><i class="shaky"></i></span></summary>'
   + '<p class="note">Average score of the words you have practiced in this drill, each word counting the same; the list starts with the weakest. Green: right at least 80% of the time. Orange: less. Gray: not practiced yet.</p><div class="setlist" data-q="setlist"></div></details>';
 const MISSES = 30; // recent misses kept per drill for the Progress page
+// Missed items can outweigh the words that have not come up yet, so with this chance the next item is one with a word
+// that is new in this drill, until the whole set has come up.
+const FRESH = 0.5;
 
 // Every answer is also counted in the shared history (common.js): per day and per drill, so "Today" survives a reload
 // and the Progress page can chart it. saved.all is this drill's all-time [right, total]; saved.misses its latest misses.
@@ -90,10 +93,18 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
     q('setlist').innerHTML = setList(name, setWords);
   });
 
+  // Items with a word that has not come up in this drill. Where no item stands for a dictionary word (idioms), the items themselves.
+  function unseen(cs) {
+    if (cs.some(c => words(c).length)) return cs.filter(c => words(c).some(w => !tally(w, name)[1]));
+    return traits ? [] : cs.filter(c => !(c.key in saved.weights));
+  }
+
   function pick() {
     let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
-    if (retry && Math.random() < retry) { const missed = cs.filter(c => weight(c) > 1.5); if (missed.length) cs = missed; }
+    const missed = Math.random() < retry ? cs.filter(c => weight(c) > 1.5) : [];
+    if (missed.length) cs = missed;
+    else if (Math.random() < FRESH) { const fresh = unseen(cs); if (fresh.length) cs = fresh; }
     let total = 0;
     cs.forEach(c => { total += weight(c); });
     let r = Math.random() * total;
