@@ -2,7 +2,7 @@
 // Missed items get heavier and come back more often; weights are saved per drill.
 // A drill can pass traits(item) (e.g. pronoun, tense, verb type): then misses weigh the traits (weight = sqrt of their product), not the item.
 import { $, prefs, disp, norm, shuffle, load, bindSeg, scriptSeg, esc, history, today } from './common.js';
-import { record, forget, setProgress, setList, loadNames } from './wordstats.js';
+import { record, forget, tally, setProgress, setList, loadNames } from './wordstats.js';
 
 const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="right">0</b>/<b data-s="total">0</b></span><span>Streak <b data-s="streak">0</b></span><span>Best <b data-s="best">0</b></span><span>Weak <b data-s="weak">0</b></span><span>All time <b data-s="all">0</b> · <b data-s="acc">–</b></span><span data-s="pool"></span><a class="statlink" href="progress.html">Progress</a></div>';
 // Average score and coverage of the words in the current set (this drill only); opens to the list of words.
@@ -14,9 +14,11 @@ const MISSES = 30; // recent misses kept per drill for the Progress page
 // and the Progress page can chart it. saved.all is this drill's all-time [right, total]; saved.misses its latest misses.
 // retry (0-1): in a big pool a missed item's extra weight is lost among thousands, so with this chance the next item
 // is drawn from the missed ones (weight > 1.5) directly.
+// fresh (0-1): missed items can outweigh the words that have not come up yet, so with this chance the next item is one
+// whose words are all new in this drill, until the whole set has come up.
 // words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js),
 // and the words of the whole pool are the set whose progress is shown.
-export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
+export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0, fresh = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -93,7 +95,9 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
   function pick() {
     let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
-    if (retry && Math.random() < retry) { const missed = cs.filter(c => weight(c) > 1.5); if (missed.length) cs = missed; }
+    const unseen = fresh && Math.random() < fresh ? cs.filter(c => { const ws = words(c); return ws.length && ws.every(w => !tally(w, name)[1]); }) : [];
+    if (unseen.length) cs = unseen;
+    else if (retry && Math.random() < retry) { const missed = cs.filter(c => weight(c) > 1.5); if (missed.length) cs = missed; }
     let total = 0;
     cs.forEach(c => { total += weight(c); });
     let r = Math.random() * total;

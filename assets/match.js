@@ -82,7 +82,7 @@ function render({ x, t, dir }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'match', pool, render, words: ({ x, t }) => [t.dict + '/' + x.id] });
+const q = quiz($('quiz'), { name: 'match', pool, render, words: ({ x, t }) => [t.dict + '/' + x.id], fresh: 0.5 });
 
 function chip(label, n, on, onClick) {
   const b = document.createElement('button');

@@ -72,3 +72,32 @@ def test_hidden_without_words(browser, base_url):
     page.click('.module[data-id="idioms"]')
     assert page.locator('[data-q="set"]').is_hidden()
     ctx.close()
+
+
+# A repeatable Math.random, so the draw is the same on every run.
+SEEDED = "let s = 7; Math.random = () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };"
+
+
+def test_new_words_come_up_despite_misses(browser, base_url):
+    """Missing every other question must not keep the rest of the set from coming up (match.js: fresh)."""
+    ctx = browser.new_context()
+    ctx.add_init_script(SEEDED)
+    page = match_page(ctx, base_url, {})
+    page.click("details.more:has(#topics) > summary")
+    page.click('#topics button:has-text("Moving around")')
+    page.click('#levels button:has-text("Everyday")')
+    total = int(text(page).split(" of ")[1].split()[0])
+    assert total > 20
+    asked = page.evaluate("""max => {
+      const seen = () => document.querySelector('[data-q="settext"]').textContent.match(/(\\d+) of (\\d+)/).slice(1).map(Number);
+      let n = 0;
+      while (n < max && seen()[0] < seen()[1]) {
+        document.querySelector(n % 2 ? '.opt[data-ok="1"]' : '.opt:not([data-ok="1"])').click();
+        document.querySelector('[data-q="next"]').click();
+        n++;
+      }
+      return n;
+    }""", 1000)
+    print(total, asked)
+    assert total < asked <= 2 * total, f"{asked} questions to see {total} words"
+    ctx.close()
