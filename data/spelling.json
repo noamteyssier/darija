@@ -590,7 +590,7 @@
    "counts": {
     "chhal": 286,
     "chehal": 83,
-    "chal": 20
+    "chal": 28
    }
   },
   "chhar": {
@@ -674,7 +674,7 @@
    "by": "schwa",
    "counts": {
     "cheklat": 18,
-    "chklat": 12,
+    "chklat": 16,
     "chkklat": 3,
     "chkelat": 0
    }
@@ -713,7 +713,7 @@
   "cherjem": {
    "by": "corpus",
    "counts": {
-    "cherjem": 33,
+    "cherjem": 38,
     "chrjm": 12,
     "chrjem": 8
    }
@@ -721,7 +721,7 @@
   "chta": {
    "by": "corpus",
    "counts": {
-    "chta": 90,
+    "chta": 97,
     "cheta": 7
    }
   },

@@ -26,6 +26,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+from build_verbs import one_ch
 from spelling import canon, clean_ar, load, prompt_words
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,7 +55,7 @@ TENSE_EN = {"past": "past", "pres": "present (habitual / ongoing)", "fut": "futu
 STYLE = """You write example sentences for learners of Moroccan Arabic (Casablanca / Rabat Darija).
 
 Arabizi spelling, as used on the site: lowercase ASCII only, no accents. 3 = ع, 7 = ح (always:
-b7er, 7efla, m7etta), q = ق, gh = غ, kh = خ, ch = ش (never sh), 2 is never used, 9 is never used
+b7er, 7efla, m7etta), q = ق, gh = غ, kh = خ, ch = ش (never sh, never doubled: mech, not mechch), 2 is never used, 9 is never used
 (write q). u, never o or ou, except in French loanwords (t-tobis, s-salon). Spell words out in full
 (daba, not db). The article takes a hyphen and assimilates before sun letters (l-ktab, d-dar,
 ch-chems, t-tumubil, r-rbat). The prepositions f, l, b, mn, 3la are separate words before the noun
@@ -100,10 +101,10 @@ SCHEMA = {
 
 
 def negate(lat, ar, t):
-    """ma + form + ch; the future's ghadi takes the ch (same rule as negate in assets/verbs-data.js)."""
+    """ma + form + ch (a form ending in ch takes no second one); the future's ghadi takes the ch (same rule as negate in assets/verbs-data.js)."""
     if t == "fut":
         return "ma " + lat.replace("ghadi ", "ghadich ", 1), "ما " + ar.replace("غادي ", "غاديش ", 1)
-    return "ma " + lat + "ch", "ما " + ar + "ش"
+    return one_ch("ma " + lat + "ch"), "ما " + ar + "ش"
 
 
 def forms(v, t):

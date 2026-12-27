@@ -29,26 +29,26 @@ const RENAMED = {
   // verbs
   'shreb': 'chreb',
   'shref': 'chref',
-  'neshshet': 'nechchet',
+  'neshshet': 'nechet',
   'shedd': 'chedd',
   'tshetter': 'tchetter',
   'mshet': 'mchet',
   'shra': 'chra',
   'nqesh': 'nqech',
-  'gheshsh': 'ghechch',
+  'gheshsh': 'ghech',
   'shmet': 'chmet',
   'shre7': 'chre7',
   'tshekka': 'tchekka',
   'tshawer': 'tchawer',
   'khsha': 'khcha',
   'shte7': 'chte7',
-  't3eshsha': 't3echcha',
+  't3eshsha': 't3echa',
   'ktashef': 'ktachef',
   'naqesh': 'naqech',
   'sherreb': 'cherreb',
   'nshef': 'nchef',
-  'neshshef': 'nechchef',
-  '7eshshem': '7echchem',
+  'neshshef': 'nechef',
+  '7eshshem': '7echem',
   '7shem': '7chem',
   'shejje3': 'chejje3',
   'shbe3': 'chbe3',
@@ -66,25 +66,25 @@ const RENAMED = {
   'tshabeh': 'tchabeh',
   'shbeh': 'chbeh',
   'rshem': 'rchem',
-  'reshshe7': 'rechche7',
+  'reshshe7': 'reche7',
   'sharek': 'charek',
-  'qeshsher': 'qechcher',
-  'tqeshsher': 'tqechcher',
+  'qeshsher': 'qecher',
+  'tqeshsher': 'tqecher',
   'riyesh': 'riyech',
   'shellel': 'chellel',
   'tshawef': 'tchawef',
   'duwesh': 'duwech',
   'terresh': 'terrech',
   'shemm': 'chemm',
-  'reshsh': 'rechch',
-  'feshshesh': 'fechchech',
+  'reshsh': 'rech',
+  'feshshesh': 'fechech',
   "s'her": 'sher',
   'sheffer': 'cheffer',
-  'tmeshsha': 'tmechcha',
+  'tmeshsha': 'tmecha',
   'tshemmesh': 'tchemmech',
   '3ash': '3ach',
   'shetteb': 'chetteb',
-  'qeshsheb': 'qechcheb',
+  'qeshsheb': 'qecheb',
   'shiyer': 'chiyer',
   'shhed': 'chhed',
   'teshten': 'techten',
@@ -98,7 +98,7 @@ const RENAMED = {
   'tebsil': 'tbsil',
   'tlfaza': 'telfaza',
   'medrasa': 'mdrasa',
-  'meshsh': 'mechch',
+  'meshsh': 'mech',
   'shher': 'chher', // also a word
   'shems': 'chems',
   'sukkar': 'sukar',
@@ -136,6 +136,21 @@ const RENAMED = {
   'c|9|thlla|f': 'c|9|thla|f',
   'c|21|shark|f': 'c|21|chark|f',
   'c|30|tleb|men': 'c|30|tleb|mn',
+  // a doubled ch is written once
+  '7echchem': '7echem',
+  '7echchumi': '7echumi',
+  'fechchech': 'fechech',
+  'ghechch': 'ghech',
+  'mechch': 'mech',
+  'nechchef': 'nechef',
+  'nechchet': 'nechet',
+  'qechcheb': 'qecheb',
+  'qechcher': 'qecher',
+  'rechch': 'rech',
+  'rechche7': 'reche7',
+  't3echcha': 't3echa',
+  'tmechcha': 'tmecha',
+  'tqechcher': 'tqecher',
 };
 
 // Saved weights are keyed by drill keys that embed ids ('mine|khu|0', 'shaf|pres|1'); stars hold bare ids.
@@ -149,6 +164,13 @@ function migrate(p) {
     const w = {};
     for (const k of Object.keys(p.weights)) { const n = renameKey(k); if (!(n in p.weights) || n === k) w[n] = p.weights[k]; }
     p.weights = w;
+  }
+  // The Adjectives page keeps a weight per adjective as 'a' + id.
+  if (p.traits && typeof p.traits === 'object') {
+    for (const k of Object.keys(p.traits)) {
+      const id = k[0] === 'a' && RENAMED[k.slice(1)];
+      if (id) { p.traits['a' + id] ??= p.traits[k]; delete p.traits[k]; }
+    }
   }
 }
 
@@ -188,7 +210,7 @@ export function disp(lat, ar, script = prefs.script) {
 }
 export function both(lat, ar) { return disp(lat, ar, 'both'); }
 
-// Answer matching ignores schwa (e), doubled letters, hyphens, apostrophes and spaces,
+// Answer matching ignores schwa (e), doubled letters (chch too), hyphens, apostrophes and spaces,
 // and accepts the book's letters (š x ġ ع н) alongside arabizi.
 export function norm(s) {
   return String(s).toLowerCase().normalize('NFC')
@@ -196,7 +218,7 @@ export function norm(s) {
     .replace(/ع(?=[a-z])/g, '3').replace(/(?<=[a-z0-9])ع/g, '3')
     .normalize('NFD').replace(/[̀-ًͯ-ٰٟ]/g, '')
     .replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ا').replace(/ڭ|گ/g, 'ك')
-    .replace(/ch/g, 'sh').replace(/ou/g, 'u').replace(/9/g, 'q')
+    .replace(/ch/g, 'sh').replace(/(sh)+/g, 'sh').replace(/ou/g, 'u').replace(/9/g, 'q')
     .replace(/e/g, '')
     .replace(/[^a-z0-9؀-ۿ]/g, '')
     .replace(/(.)\1+/g, '$1');

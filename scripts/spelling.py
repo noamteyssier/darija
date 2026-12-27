@@ -3,7 +3,7 @@
     python3 scripts/spelling.py --doda DIR [--atlaset DIR]   recount the corpora -> data/raw/spelling_counts.json
     python3 scripts/spelling.py                               counts -> data/spelling.json
 
-Letters are fixed rules: ch for ش (what most Moroccans write), q not 9, kh not 5, u not o or ou
+Letters are fixed rules: ch for ش (what most Moroccans write), never doubled (mech, not mechch), q not 9, kh not 5, u not o or ou
 (French loanwords listed under "keep" in data/raw/spelling.json keep o). Everything else, mainly schwa (e) and doubled
 letters, is a count: spellings that differ only there are one word, and the one native writers use
 most wins when it has at least MIN hits and RATIO times the runner-up. Otherwise the one that
@@ -18,6 +18,8 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+
+from build_verbs import one_ch
 
 ROOT = Path(__file__).resolve().parent.parent
 COUNTS = ROOT / "data/raw/spelling_counts.json"
@@ -36,11 +38,12 @@ ATLASET = ("atlasia/Social_Media_Darija_DS", "atlasia/facebook_darija_dataset", 
 def site(t):
     """Corpus token -> the site's letters."""
     t = t.lower().replace("-", "").replace("sh", "ch").replace("9", "q").replace("5", "kh")
-    return vowels(t).replace("ss", "s")  # French ss keeps an s from sounding like z
+    return letters(t).replace("ss", "s")  # French ss keeps an s from sounding like z
 
 
-def vowels(stem):
-    """u, never o or ou: kolchi -> kulchi, moudir -> mudir, sowt -> sut."""
+def letters(stem):
+    """u, never o or ou: kolchi -> kulchi, moudir -> mudir, sowt -> sut. One ch, never chch: mechch -> mech."""
+    stem = one_ch(stem)
     if "o" not in stem:
         return stem
     s = re.sub(r"o+u?|ou", "u", stem)
@@ -152,7 +155,7 @@ def verb_forms():
     for v in json.loads((ROOT / "data/verbs.json").read_text())["verbs"]:
         for t in ("past", "pres"):
             for f in v[t]["lat"]:
-                out |= {f, f + "ch", f.removeprefix("ka"), *f.split(), *(split(w)[1] for w in f.split())}  # kandenn blli
+                out |= {f, one_ch(f + "ch"), f.removeprefix("ka"), *f.split(), *(split(w)[1] for w in f.split())}  # kandenn blli
     return out | {"ghadi", "ghadich"}
 
 
@@ -213,7 +216,7 @@ def table_force(c, skip, ours):
 def build(c):
     manual = json.loads(MANUAL.read_text())
     skip = verb_forms() | {w for pair in manual["distinct"] for w in pair} | set(manual["keep"])
-    ours = Counter(vowels(split(t)[1]) for s in site_text(raw=True) for t in WORD.findall(s.lower()))
+    ours = Counter(letters(split(t)[1]) for s in site_text(raw=True) for t in WORD.findall(s.lower()))
     # spellings the site used before canon() rewrote them, so a rebuild keeps their entries
     seen = set(ours) | {v for e in (json.loads(OUT.read_text())["words"] if OUT.exists() else {}).values() for v in e["counts"]}
     groups = defaultdict(set)
@@ -268,7 +271,7 @@ def canon(text, spelling, keep=()):
         art, stem = split(tok.lower())
         if tok != tok.lower() or tok in keep:  # names (Thomas), book letters (meT3am)
             return tok
-        new = stem if stem in keep else tab.get(stem) or tab.get(vowels(stem), vowels(stem))  # loanwords keep their letters, not a wrong article
+        new = stem if stem in keep else tab.get(stem) or tab.get(letters(stem), letters(stem))  # loanwords keep their letters, not a wrong article
         right = article(new) if art[:-1] in SUN else art  # d-dar, ch-chems, l- otherwise
         return tok if (new, right) == (stem, art) else right + new
     return WORD.sub(fix, text)
@@ -311,7 +314,7 @@ def canon_fields(x, spelling, keys=("lat",), keep=()):
 def prompt_words(n=120):
     """The n most used words that the example writers have spelled another way."""
     words = load()["words"]
-    c = Counter(vowels(split(t)[1]) for s in site_text(raw=True) for t in WORD.findall(s.lower()))
+    c = Counter(letters(split(t)[1]) for s in site_text(raw=True) for t in WORD.findall(s.lower()))
     slipped = {w: sum(c[v] for v in e["counts"] if v != w) for w, e in words.items()}
     return sorted((w for w in words if slipped[w]), key=lambda w: -(c[w] + slipped[w]))[:n]
 
