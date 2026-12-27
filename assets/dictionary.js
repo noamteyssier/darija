@@ -1,35 +1,53 @@
+// Dictionary: one list of every word. The type (verb, noun...) is a filter and the first tag on each entry.
 import { $, PRON, OWNER, prefs, header, load, bindSeg, both, norm, esc, getJSON, toggleStar } from './common.js';
 import { say, english, FRACTIONS, clock, theHour } from './numbers-data.js';
 import { loadVerbs, loadExamples, exampleTable, TENSE, KINDS, isStrong, glossOf } from './verbs-data.js';
 
 header();
-const st = load('dict', { what: 'verbs', level: 'all', tense: 'pres', tag: '' });
+const st = load('dict', { type: 'all', level: 'all', tense: 'pres', tag: '' });
+delete st.what; // saves from when each word type was its own list
 const [vdata, ndata, pdata, wdata, qdata] = await Promise.all([loadVerbs(), getJSON('data/nouns.json'), getJSON('data/prepositions.json'), getJSON('data/words.json'), getJSON('data/questions.json')]);
 const PAGE = 60;
-let shown = PAGE, open = null, q = '';
+let shown = PAGE, open = null, q = ''; // open: the key of the open entry, 'verbs/kteb'
+// Types: the name used in links and saved state -> the tag. Only levels: true types have Starter / Everyday / Extended.
+const TYPES = {
+  verbs: { tag: 'verb', levels: true, stars: true },
+  nouns: { tag: 'noun', levels: true },
+  adjs: { tag: 'adjective', levels: true },
+  preps: { tag: 'preposition' },
+  words: { tag: 'word' },
+  nums: { tag: 'number' },
+};
 
 // dictionary.html#verbs/kteb opens that entry (links from the Sentences page).
-const [hashWhat, hashId] = decodeURIComponent(location.hash.slice(1)).split('/');
-if (hashId && ['verbs', 'nouns', 'adjs', 'preps', 'words', 'nums'].includes(hashWhat)) { st.what = hashWhat; st.tag = ''; open = hashId; if (hashWhat === 'verbs') { st.level = 'all'; await loadExamples(hashId); } }
+// The key is cut at the first slash only: ids can hold one (nums/num-1/2).
+const linked = decodeURIComponent(location.hash.slice(1));
+const [hashType, hashId] = [linked.split('/')[0], linked.slice(linked.indexOf('/') + 1)];
+if (linked.includes('/') && hashId && TYPES[hashType]) {
+  st.type = hashType; st.tag = ''; st.level = 'all'; open = linked;
+  if (hashType === 'verbs') await loadExamples(hashId);
+}
 
 // 0 a whole gloss matches, 1 a word matches, 2 a word starts with the query, 3 contains it,
 // -1 no match. So "go" puts mcha before tle3 (go up), and "house" puts dar before husband.
-function score(texts) {
-  const n = norm(q);
+const normed = new Map(); // norm() of every word searched so far: the whole dictionary is scored on each key press
+const fast = s => { let x = normed.get(s); if (x === undefined) normed.set(s, x = norm(s)); return x; };
+function score(texts, n) {
   if (!n) return 0;
   let best = -1;
   const keep = s => { if (s >= 0 && (best < 0 || s < best)) best = s; };
   for (const t of texts) {
-    for (const g of String(t).split(' / ')) if (norm(g) === n) keep(0);
+    for (const g of String(t).split(' / ')) if (fast(g) === n) keep(0);
     for (const w of String(t).split(/[\s/(),]+/)) {
-      const x = norm(w);
+      const x = fast(w);
       keep(x === n ? 1 : x.startsWith(n) ? 2 : x.includes(n) ? 3 : -1);
     }
   }
   return best;
 }
-function ranked(list, texts) {
-  return list.map(x => [score(texts(x)), x]).filter(([s]) => s >= 0).sort((a, b) => a[0] - b[0]).map(([, x]) => x);
+function search(items) {
+  const n = norm(q);
+  return n ? items.map(x => [score(x.texts, n), x]).filter(([s]) => s >= 0).sort((a, b) => a[0] - b[0]).map(([, x]) => x) : items;
 }
 
 function table(title, labels, lat, ar) {
@@ -38,10 +56,9 @@ function table(title, labels, lat, ar) {
 }
 
 function verbItems() {
-  return ranked(vdata.verbs.filter(v => st.level === 'star' ? prefs.stars.includes(v.id) : st.level === 'all' || String(v.level) === st.level),
-    v => [v.lat, v.ar, v.en, v.id]).map(v => ({
-    id: v.id, lat: v.lat, ar: v.ar, en: v.en, star: true,
-    badges: [[isStrong(v) ? 'strong' : 'weak', KINDS[v.kind].name], ['l' + v.level, vdata.levels[v.level]], ...v.topics.map(t => ['', vdata.topics[t]])],
+  return vdata.verbs.map(v => ({
+    id: v.id, lat: v.lat, ar: v.ar, en: v.en, level: v.level, texts: [v.lat, v.ar, v.en, v.id],
+    tags: [[isStrong(v) ? 'strong' : 'weak', KINDS[v.kind].name], ...v.topics.map(t => ['', vdata.topics[t]])],
     body: () => {
       const k = KINDS[v.kind];
       let h = '<p class="kind"><strong>' + esc(k.name[0].toUpperCase() + k.name.slice(1)) + '.</strong> ' + esc(k.text) + '</p>';
@@ -60,9 +77,9 @@ function verbItems() {
 }
 
 function nounItems() {
-  return ranked(ndata.nouns, n => [n.lat, n.ar, n.en, n.pl ? n.pl.lat : '']).map(n => ({
-    id: n.id, lat: n.lat, ar: n.ar, en: n.en,
-    badges: [[n.g === 'f' ? 'weak' : 'strong', n.g === 'f' ? 'feminine' : 'masculine'], ['l' + n.level, ndata.levels[n.level]], ['', n.topic]],
+  return ndata.nouns.map(n => ({
+    id: n.id, lat: n.lat, ar: n.ar, en: n.en, level: n.level, texts: [n.lat, n.ar, n.en, n.pl ? n.pl.lat : ''],
+    tags: [[n.g === 'f' ? 'weak' : 'strong', n.g === 'f' ? 'feminine' : 'masculine'], ['', n.topic]],
     body: () => {
       let h = '<div class="table"><h2>forms</h2>'
         + '<div class="row"><span class="p">the</span><span class="f">' + both(n.def.lat, n.def.ar) + '</span></div>'
@@ -78,17 +95,18 @@ function nounItems() {
 }
 
 function adjItems() {
-  return ranked(ndata.adjectives, a => [...a.lat, ...a.ar, a.en]).map(a => ({
-    id: a.id, lat: a.lat[0], ar: a.ar[0], en: a.en, badges: [['l' + a.level, ndata.levels[a.level]], ['', a.group]],
+  return ndata.adjectives.map(a => ({
+    id: a.id, lat: a.lat[0], ar: a.ar[0], en: a.en, level: a.level, texts: [...a.lat, ...a.ar, a.en],
+    tags: [['', a.group]],
     body: () => table('forms', [{ lat: 'masculine', ar: '', en: '' }, { lat: 'feminine', ar: '', en: '' }, { lat: 'plural', ar: '', en: '' }], a.lat, a.ar)
       + '<p class="note">' + (a.src ? 'Source: ' + esc(a.src) : 'Not in the book; check with a speaker.') + '</p>',
   }));
 }
 
 function prepItems() {
-  return ranked(pdata.prepositions, p => [p.lat, p.ar, p.en, p.type, ...(p.pronouns ? p.pronouns.lat : [])]).map(p => ({
-    id: p.id, lat: p.lat, ar: p.ar, en: p.en,
-    badges: [['strong', p.type]],
+  return pdata.prepositions.map(p => ({
+    id: p.id, lat: p.lat, ar: p.ar, en: p.en, texts: [p.lat, p.ar, p.en, p.type, ...(p.pronouns ? p.pronouns.lat : [])],
+    tags: [['strong', p.type]],
     body: () => {
       let h = '';
       if (p.note) h += '<p class="kind">' + esc(p.note) + '</p>';
@@ -110,9 +128,9 @@ const NUMS = [...Array(21).keys(), ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 10)
 const NUM_ADD = n => (n < 20 ? 0 : n < 100 ? 5 : n < 1000 ? 21 : 500);
 function numberItems() {
   const items = [...NUMS.map(n => ({ n, ...say(n), en: english(n) + ' (' + n + ')' })), ...FRACTIONS.map(f => ({ ...f, n: f.sym, en: f.en + ' (' + f.sym + ')' }))];
-  return ranked(items, x => [x.lat, x.ar, x.en]).map(x => ({
-    id: 'num-' + x.n, lat: x.lat, ar: x.ar, en: x.en,
-    badges: [['strong', x.sym ? 'fraction' : x.n < 21 ? 'number' : x.n < 100 ? 'tens' : x.n < 1000 ? 'hundreds' : 'thousands']],
+  return items.map(x => ({
+    id: 'num-' + x.n, lat: x.lat, ar: x.ar, en: x.en, texts: [x.lat, x.ar, x.en],
+    tags: x.n < 21 ? [] : [['strong', x.sym ? 'fraction' : x.n < 100 ? 'tens' : x.n < 1000 ? 'hundreds' : 'thousands']],
     body: () => {
       if (x.sym) return '<p class="note">Does not change form.</p>';
       const m = x.n + NUM_ADD(x.n), e = say(m);
@@ -138,16 +156,17 @@ const CLOCK = Array.from({ length: 12 }, (_, i) => {
 });
 const QUESTIONS = qdata.words.map(w => ({ ...w, id: 'q-' + w.id, group: 'question' }));
 function wordItems() {
-  return ranked([...wdata.words, ...QUESTIONS, ...CLOCK], w => [w.lat, w.ar, w.en, GROUP[w.group] || 'question', SUB[w.id] || '', ...(w.rows ? w.rows.flat().map(r => r.en) : [])]).map(w => w.rows ? ({
-    id: w.id, lat: w.lat, ar: w.ar, en: w.en,
-    badges: [['strong', 'time of day']],
+  const texts = w => [w.lat, w.ar, w.en, GROUP[w.group] || 'question', SUB[w.id] || '', ...(w.rows ? w.rows.flat().map(r => r.en) : [])];
+  return [...wdata.words, ...QUESTIONS, ...CLOCK].map(w => w.rows ? ({
+    id: w.id, lat: w.lat, ar: w.ar, en: w.en, texts: texts(w),
+    tags: [['strong', 'time of day']],
     body: () => '<div class="table"><h2>' + esc(w.en) + ' · am / pm</h2>' + w.rows.map(([a, p]) =>
       '<div class="row"><span class="p">' + esc(a.en) + '</span><span class="f">' + both(a.lat, a.ar) + '</span></div>'
       + '<div class="row"><span class="p">' + esc(p.en) + '</span><span class="f">' + both(p.lat, p.ar) + '</span></div>').join('') + '</div>'
       + '<p class="note">Noon is <strong>z-zwal</strong> and midnight is <strong>nus l-lil</strong>. Check the times of day with a speaker.</p>',
   }) : ({
-    id: w.id, lat: w.lat, ar: w.ar, en: w.en,
-    badges: [['strong', GROUP[w.group] || 'question'], ...(SUB[w.id] ? [['strong', SUB[w.id]]] : [])],
+    id: w.id, lat: w.lat, ar: w.ar, en: w.en, texts: texts(w),
+    tags: [['strong', GROUP[w.group] || 'question'], ...(SUB[w.id] ? [['strong', SUB[w.id]]] : [])],
     body: () => {
       if (w.s) return '<p class="kind">' + esc(w.note) + '</p><div class="table"><h2>examples</h2>' + w.s.map(s => '<div class="row"><span class="p">' + esc(s.en) + '</span><span class="f">' + both(s.lat.replace(/[{}]/g, ''), s.ar.replace(/[{}]/g, '')) + '</span></div>').join('') + '</div>';
       let h = '';
@@ -158,35 +177,52 @@ function wordItems() {
   }));
 }
 
+// Every entry, tagged with its type and level. "All" is sorted by the English; a single type keeps its own order (by topic, by size).
+const ITEMS = Object.entries({ verbs: verbItems, nouns: nounItems, adjs: adjItems, preps: prepItems, words: wordItems, nums: numberItems })
+  .flatMap(([type, make]) => make().map(it => ({
+    ...it, type, key: type + '/' + it.id,
+    badges: [['type', TYPES[type].tag], ...(it.level ? [['l' + it.level, ndata.levels[it.level]]] : []), ...it.tags],
+  })));
+const digit = it => /^\d/.test(it.en); // clock times go last
+const BY_ENGLISH = [...ITEMS].sort((a, b) => digit(a) - digit(b) || a.en.localeCompare(b.en, 'en', { sensitivity: 'base', numeric: true }));
+const same = (a, b) => a.toLowerCase() === b.toLowerCase(); // verb topics are "People", noun topics "people"
+
+function inFilters() {
+  const typed = st.type === 'all' ? BY_ENGLISH : ITEMS.filter(it => it.type === st.type);
+  if (st.level === 'all' || (st.type !== 'all' && !TYPES[st.type].levels)) return typed;
+  return typed.filter(it => (st.level === 'star' ? TYPES[it.type].stars && prefs.stars.includes(it.id) : String(it.level) === st.level));
+}
+
 function render(focusId) {
-  let items = st.what === 'verbs' ? verbItems() : st.what === 'nouns' ? nounItems() : st.what === 'adjs' ? adjItems() : st.what === 'words' ? wordItems() : st.what === 'nums' ? numberItems() : prepItems();
-  const total = st.what === 'verbs' ? vdata.verbs.length : st.what === 'nouns' ? ndata.nouns.length : st.what === 'adjs' ? ndata.adjectives.length : st.what === 'words' ? wdata.words.length + QUESTIONS.length : st.what === 'nums' ? NUMS.length + FRACTIONS.length : pdata.prepositions.length;
-  const tags = [...new Set(items.flatMap(it => it.badges.map(b => b[1])))].sort();
-  if (!tags.includes(st.tag)) st.tag = '';
-  if (st.tag) items = items.filter(it => it.badges.some(b => b[1] === st.tag));
-  const tf = $('tagFilters');
-  $('tagBox').hidden = !tags.length;
+  const base = inFilters();
+  const tags = new Map(); // lower-case tag -> [name, how many]
+  for (const it of base) for (const [, t] of it.tags) { const k = t.toLowerCase(); tags.set(k, [tags.get(k)?.[0] ?? t, (tags.get(k)?.[1] ?? 0) + 1]); }
+  if (!tags.has(st.tag.toLowerCase())) st.tag = '';
+  const items = search(st.tag ? base.filter(it => it.tags.some(([, t]) => same(t, st.tag))) : base);
+  $('tagBox').hidden = !tags.size;
   $('tagSummary').textContent = st.tag ? 'Tags (' + st.tag + ')' : 'Tags';
-  tf.innerHTML = tags.map(t => '<button type="button" aria-pressed="' + (t === st.tag) + '" data-tag="' + esc(t) + '">' + esc(t) + '</button>').join('');
-  $('verbFilters').hidden = st.what !== 'verbs';
-  $('count').textContent = items.length + ' of ' + total;
-  const at = items.findIndex(it => it.id === open);
+  $('tagFilters').innerHTML = [...tags.values()].sort((a, b) => a[0].localeCompare(b[0])).map(([t, n]) =>
+    '<button type="button" aria-pressed="' + same(t, st.tag) + '" data-tag="' + esc(t) + '">' + esc(t) + '<small>' + n + '</small></button>').join('');
+  $('levelFilters').hidden = st.type !== 'all' && !TYPES[st.type].levels;
+  $('starFilter').hidden = st.type !== 'all' && !TYPES[st.type].stars;
+  $('count').textContent = items.length + ' of ' + (st.type === 'all' ? ITEMS.length : ITEMS.filter(it => it.type === st.type).length) + ' words';
+  const at = items.findIndex(it => it.key === open);
   if (at >= shown) shown = at + 1;
   const box = $('list');
   box.innerHTML = '';
-  if (!items.length) { box.innerHTML = '<p class="note">Nothing matches. Try another spelling.</p>'; $('more').hidden = true; return; }
+  if (!items.length) { box.innerHTML = '<p class="note">Nothing matches. Try another spelling' + (st.type === 'all' && st.level === 'all' && !st.tag ? '' : ' or fewer filters') + '.</p>'; $('more').hidden = true; return; }
   let toFocus = null;
   for (const it of items.slice(0, shown)) {
-    const isOpen = open === it.id;
+    const isOpen = open === it.key;
     const el = document.createElement('div');
     el.className = 'vitem' + (isOpen ? ' open' : '');
     el.innerHTML = '<div class="vrow"><button type="button" class="vhead" aria-expanded="' + isOpen + '"><span class="vmain">' + both(it.lat, it.ar) + '</span>'
       + '<span class="vside"><span class="en">' + esc(it.en) + '</span><span class="badges">' + it.badges.map(([c, t]) => '<span class="badge ' + c + '">' + esc(t) + '</span>').join('') + '</span></span></button>'
-      + (it.star ? '<button type="button" class="star" aria-label="Star ' + esc(it.lat) + '" aria-pressed="' + prefs.stars.includes(it.id) + '">★</button>' : '') + '</div>';
+      + (TYPES[it.type].stars ? '<button type="button" class="star" aria-label="Star ' + esc(it.lat) + '" aria-pressed="' + prefs.stars.includes(it.id) + '">★</button>' : '') + '</div>';
     el.querySelector('.vhead').addEventListener('click', async () => {
-      open = isOpen ? null : it.id;
-      if (open && st.what === 'verbs') await loadExamples(it.id);
-      render(it.id);
+      open = isOpen ? null : it.key;
+      if (open && it.type === 'verbs') await loadExamples(it.id);
+      render(it.key);
     });
     const star = el.querySelector('.star');
     if (star) star.addEventListener('click', () => star.setAttribute('aria-pressed', String(toggleStar(it.id))));
@@ -194,10 +230,10 @@ function render(focusId) {
       const b = document.createElement('div');
       b.className = 'vbody';
       b.innerHTML = it.body();
-      b.querySelectorAll('[data-tense]').forEach(t => t.addEventListener('click', () => { st.tense = t.dataset.tense; st.save(); render(it.id); }));
+      b.querySelectorAll('[data-tense]').forEach(t => t.addEventListener('click', () => { st.tense = t.dataset.tense; st.save(); render(it.key); }));
       el.appendChild(b);
     }
-    if (focusId === it.id) toFocus = el.querySelector('.vhead');
+    if (focusId === it.key) toFocus = el.querySelector('.vhead');
     box.appendChild(el);
   }
   $('more').hidden = items.length <= shown;
@@ -207,10 +243,15 @@ function render(focusId) {
 $('tagFilters').addEventListener('click', e => {
   const t = e.target.closest('[data-tag]');
   if (!t) return;
-  st.tag = st.tag === t.dataset.tag ? '' : t.dataset.tag;
+  st.tag = same(st.tag, t.dataset.tag) ? '' : t.dataset.tag;
   st.save(); shown = PAGE; open = null; render();
 });
-bindSeg($('filters'), st, () => { st.save(); shown = PAGE; open = null; render(); });
+bindSeg($('filters'), st, k => {
+  // Only verbs have stars: leaving them drops the ★ filter.
+  if (k === 'type' && st.level === 'star' && st.type !== 'all' && !TYPES[st.type].stars) { $('filters').querySelector('[data-group="level"] [data-val="all"]').click(); return; }
+  st.save(); shown = PAGE; open = null; render();
+});
 $('search').addEventListener('input', e => { q = e.target.value; shown = PAGE; render(); });
 $('more').addEventListener('click', () => { shown += PAGE; render(); });
 render();
+if (open) document.querySelector('.vitem.open')?.scrollIntoView({ block: 'start' });

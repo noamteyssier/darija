@@ -28,6 +28,7 @@ manifest.webmanifest, sw.js  PWA manifest and offline cache
 content/*.md           markdown for the home page's About and Install sections
 assets/                shared CSS and ES modules (common.js, quiz.js, one module per page; adjectives-data.js says which adjectives fit which nouns)
                        quiz.js counts every answer per day and drill in localStorage (darija:history), which progress.html charts;
+                       dictionary.js lists every word together, each tagged with its type (verb, noun...)
                        order.js builds word-order questions from data/sentences.json
 data/verbs.json        706 verbs with full past and present paradigms (generated)
 data/nouns.json        nouns and adjectives with possessive, dyal, definite and plural forms (generated)
