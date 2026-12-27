@@ -19,7 +19,10 @@
 <div class="wrap">
   <header id="top"></header>
   <div class="card" id="filters">
-    <div class="seg" role="group" aria-label="Word kind" data-group="what">
+    <label for="search">Search every word by English, arabizi or Arabic</label>
+    <input type="search" id="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="e.g. write, kteb, كتب">
+    <div class="seg" role="group" aria-label="Word type" data-group="type">
+      <button type="button" data-val="all">All</button>
       <button type="button" data-val="verbs">Verbs</button>
       <button type="button" data-val="nouns">Nouns</button>
       <button type="button" data-val="adjs">Adjectives</button>
@@ -27,15 +30,13 @@
       <button type="button" data-val="words">Words</button>
       <button type="button" data-val="nums">Numbers</button>
     </div>
-    <label for="search">Search by English, arabizi or Arabic</label>
-    <input type="search" id="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="e.g. write, kteb, كتب">
-    <div id="verbFilters" class="settings">
+    <div id="levelFilters" class="settings">
       <div class="seg" role="group" aria-label="Level" data-group="level">
         <button type="button" data-val="all">All</button>
         <button type="button" data-val="1">Starter</button>
         <button type="button" data-val="2">Everyday</button>
         <button type="button" data-val="3">Extended</button>
-        <button type="button" data-val="star">★</button>
+        <button type="button" data-val="star" id="starFilter" aria-label="Starred verbs">★</button>
       </div>
     </div>
     <details class="more" id="tagBox">
