@@ -58,7 +58,7 @@ function render({ v, e, a }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'blank', pool: () => poolCache, render, traits: c => ['p' + c.e.p, 't' + c.e.t, 'k' + c.v.kind, 'n' + (c.e.neg ? 1 : 0)] });
+const q = quiz($('quiz'), { name: 'blank', pool: () => poolCache, render, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.e.p, 't' + c.e.t, 'k' + c.v.kind, 'n' + (c.e.neg ? 1 : 0)] });
 
 const counts = pred => VERBS.filter(pred).length;
 function chip(label, n, on, onClick) {

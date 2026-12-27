@@ -70,7 +70,7 @@ function start() {
   $('dir').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.val === st.dir)));
   $('introText').innerHTML = m.intro;
   cache = null;
-  q = quiz($('quiz'), { name: 'questions-' + st.module, pool: () => (cache ||= m.pool()), render: m.render });
+  q = quiz($('quiz'), { name: 'questions-' + st.module, pool: () => (cache ||= m.pool()), render: m.render, words: ({ w }) => ['words/q-' + w.id] });
   q.next();
 }
 $('dir').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { st.dir = b.dataset.val; st.save(); start(); }));

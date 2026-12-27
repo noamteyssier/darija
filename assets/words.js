@@ -7,7 +7,7 @@ const st = load('words-set', { module: 'time', dir: 'ar-en' });
 const { words: WORDS } = await getJSON('data/words.json');
 
 // Round times only (on the hour, half past, quarters), every hour of the day.
-const TIMES = Array.from({ length: 24 }, (_, h) => [0, 30, 15, 45].map(m => ({ m, ...clock(h, m) }))).flat();
+const TIMES = Array.from({ length: 24 }, (_, h) => [0, 30, 15, 45].map(m => ({ h, m, ...clock(h, m) }))).flat();
 
 const SEASONS = WORDS.filter(w => ['ch-chta', 'r-rbi3', 's-sif', 'l-khrif'].includes(w.id));
 const BY = g => WORDS.filter(w => w.group === g);
@@ -109,6 +109,7 @@ function start() {
     name: 'words-' + st.module,
     pool: () => (cache ||= m.pool()),
     render: m.render,
+    words: ({ w, t }) => ['words/' + (w ? w.id : 'clock-' + (t.h % 12 || 12))],
   });
   q.next();
 }

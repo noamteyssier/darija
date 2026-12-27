@@ -61,7 +61,7 @@ function render({ v, t, i, neg }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'verbs', pool, render, traits: c => ['p' + c.i, 't' + c.t, 'k' + c.v.kind, 'n' + (c.neg ? 1 : 0)] });
+const q = quiz($('quiz'), { name: 'verbs', pool, render, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.i, 't' + c.t, 'k' + c.v.kind, 'n' + (c.neg ? 1 : 0)] });
 
 function counts(pred) { return VERBS.filter(pred).length; }
 function chip(label, n, on, onClick) {
