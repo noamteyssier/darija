@@ -165,6 +165,13 @@ function migrate(p) {
     for (const k of Object.keys(p.weights)) { const n = renameKey(k); if (!(n in p.weights) || n === k) w[n] = p.weights[k]; }
     p.weights = w;
   }
+  // Per-word results (wordstats.js) are keyed by dictionary link: 'verbs/chaf'.
+  if (p.words && typeof p.words === 'object') {
+    for (const k of Object.keys(p.words)) {
+      const i = k.indexOf('/'), id = RENAMED[k.slice(i + 1)];
+      if (id) { p.words[k.slice(0, i + 1) + id] ??= p.words[k]; delete p.words[k]; }
+    }
+  }
   // The Adjectives page keeps a weight per adjective as 'a' + id.
   if (p.traits && typeof p.traits === 'object') {
     for (const k of Object.keys(p.traits)) {

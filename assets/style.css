@@ -125,6 +125,8 @@ input:disabled{opacity:.75}
 .vbody{padding:0 14px 14px; display:flex; flex-direction:column; gap:12px}
 .vbody .kind{margin:0; font-size:.9rem; color:var(--muted)}
 .vbody .kind strong{color:var(--fg)}
+.yours .p a{color:var(--fg)}
+.yours .score small{color:var(--muted); font-weight:400; margin-inline-start:6px; font-variant-numeric:tabular-nums}
 .vbody .row .f .lat{font-weight:700}
 [data-q="after"]:not([hidden]){display:flex; flex-direction:column; gap:12px}
 .row.ex{display:flex; flex-direction:column; align-items:stretch; gap:2px}

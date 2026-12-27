@@ -152,11 +152,13 @@ const MODULES = {
     pool: wherePool,
     render: whereRender,
     traits: c => ['p' + c.pid],
+    words: c => ['preps/' + (WHERE[c.pid].data || c.pid)],
   },
   endings: {
     n: 2, title: 'Pronoun endings', sub: 'm3aya, lih, fiha, mna, 3ndkum, blak...',
     intro: '<p>Prepositions attach pronoun suffixes, but with distinct sound changes: <strong>l</strong> becomes <em>liya, lik, lih...</em>; <strong>f</strong> becomes <em>fiya, fik...</em>; <strong>mn</strong> doubles the n: <em>mni, mnek, mna...</em>; <strong>3la</strong> becomes <em>3liya, 3lik...</em>; <strong>bin</strong> adds -at- in the plural: <em>binatna, binatkum, binathum</em>.</p>',
     pool: () => PREPS.filter(p => p.with_pronouns).flatMap(p => st.prons.map(i => ({ p, i, key: 'e|' + p.id + '|' + i }))),
+    words: ({ p }) => ['preps/' + p.id],
     render: ({ p, i }) => {
       const pron = PREP_PRONS[i];
       const correctLat = p.pronouns.lat[i];
@@ -188,6 +190,7 @@ const MODULES = {
     n: 3, title: 'Verb collocations', sub: 'fkkr f, qllb 3la, tlaqa m3a, khaf mn, sm7 l...',
     intro: '<p>Many Darija verbs require a specific preposition: you think <em>in</em> something (<strong>fkkr f</strong>), look <em>on</em> something (<strong>qllb 3la</strong>), and joke <em>with</em> someone (<strong>de7k m3a</strong>) but mock / laugh <em>at</em> someone with <strong>de7k 3la</strong>.</p>',
     pool: () => COLLOCS.map((c, idx) => ({ c, key: 'c|' + idx + '|' + c.verb + '|' + c.prep })),
+    words: ({ c }) => { const p = PREPS.find(x => x.id === c.prep || x.lat === c.prep); return p ? ['preps/' + p.id] : []; },
     render: ({ c }) => {
       const verbObj = { lat: c.verb, ar: c.verbAr };
       const prepChoice = PREP_MAP[c.prep] || { lat: c.prep, ar: c.prepAr };
@@ -300,6 +303,7 @@ function start() {
     pool: () => (cache ||= m.pool()),
     render: m.render,
     traits: m.traits,
+    words: m.words,
   });
   q.next();
 }

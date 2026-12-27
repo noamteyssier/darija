@@ -20,6 +20,9 @@ export function say(n) {
   return { lat: parts.map(p => p[0]).join(' w '), ar: parts.map(p => p[1]).join(' و ') };
 }
 
+// The numbers with their own dictionary entry: 0-20, tens, hundreds, thousands. The rest are built from these (see Rules).
+export const ROUND = [...Array(21).keys(), ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 10), 200, ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 100), 2000, ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 1000)];
+
 const EN_UNITS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
 const EN_TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
 // English name for the round numbers the dictionary lists: 0-19, tens, hundreds, thousands.

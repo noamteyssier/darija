@@ -10,6 +10,7 @@ const set = load('order-set', { kind: 'v', len: 'short', levels: ['1'], extra: '
 const [{ s: ROWS }, vdata, pdata, ndata] = await Promise.all([getJSON('data/sentences.json'), getJSON('data/verbs.json'), getJSON('data/prepositions.json'), getJSON('data/nouns.json')]);
 const VERB = new Map(vdata.verbs.map(v => [v.id, v]));
 const KIND = { v: 'Verbs', p: 'Prepositions', w: 'Time & place', q: 'Questions' };
+const DICT = { v: 'verbs', p: 'preps', w: 'words', q: 'words' }; // the sentence counts for the entry it is an example of
 const LEN = { short: [3, 4], medium: [5, 6], long: [7, 9], all: [3, 9] };
 
 const words = s => s.trim().split(/\s+/);
@@ -97,7 +98,7 @@ function render({ r }) {
 }
 
 const q = quiz($('quiz'), {
-  name: 'order', pool, render, retry: 0.25, modes: ['Tiles', 'Type'],
+  name: 'order', pool, render, words: ({ r }) => [DICT[r[3]] + '/' + r[4]], retry: 0.25, modes: ['Tiles', 'Type'],
 });
 
 function chip(label, n, on, onClick) {

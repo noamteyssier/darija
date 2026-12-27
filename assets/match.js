@@ -15,10 +15,10 @@ const topicsOf = (xs, key) => Object.fromEntries([...new Set(xs.map(x => x[key])
 // "son / boy" and "teacher (m)" are shown whole; any of the meanings, without the note, is accepted.
 const meanings = en => en.split(' / ').map(s => s.replace(/\s*\(.*\)$/, '').trim());
 
-// Each word type: its items, filters, and how one item reads in English and Darija.
+// Each word type: its name in dictionary links (dict), items, filters, and how one item reads in English and Darija.
 const TYPES = {
   verb: {
-    label: 'Verb set', what: 'verbs', items: vdata.verbs, levels: vdata.levels, topics: vdata.topics, stars: true,
+    label: 'Verb set', dict: 'verbs', what: 'verbs', items: vdata.verbs, levels: vdata.levels, topics: vdata.topics, stars: true,
     topicsOf: v => v.topics, key: v => v.id,
     darija: v => ({ lat: v.lat, ar: v.ar }),
     gloss: glossOf,
@@ -27,7 +27,7 @@ const TYPES = {
     after: v => exampleTable(v, { script: prefs.script, max: 3 }),
   },
   noun: {
-    label: 'Noun set', what: 'nouns', items: ndata.nouns, levels: ndata.levels, topics: topicsOf(ndata.nouns, 'topic'),
+    label: 'Noun set', dict: 'nouns', what: 'nouns', items: ndata.nouns, levels: ndata.levels, topics: topicsOf(ndata.nouns, 'topic'),
     topicsOf: n => [n.topic], key: n => 'n|' + n.id,
     darija: n => ({ lat: n.lat, ar: n.ar }),
     gloss: n => n.en,
@@ -38,7 +38,7 @@ const TYPES = {
       n.pl ? [n.ar, n.def.ar, n.pl.ar, n.pl.def.ar] : [n.ar, n.def.ar], 0),
   },
   adj: {
-    label: 'Adjective set', what: 'adjectives', items: ndata.adjectives, levels: ndata.levels, topics: topicsOf(ndata.adjectives, 'group'),
+    label: 'Adjective set', dict: 'adjs', what: 'adjectives', items: ndata.adjectives, levels: ndata.levels, topics: topicsOf(ndata.adjectives, 'group'),
     topicsOf: a => [a.group], key: a => 'a|' + a.id,
     darija: a => ({ lat: a.lat[0], ar: a.ar[0] }),
     gloss: a => a.en,
@@ -82,7 +82,7 @@ function render({ x, t, dir }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'match', pool, render });
+const q = quiz($('quiz'), { name: 'match', pool, render, words: ({ x, t }) => [t.dict + '/' + x.id] });
 
 function chip(label, n, on, onClick) {
   const b = document.createElement('button');

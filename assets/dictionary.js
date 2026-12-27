@@ -1,6 +1,7 @@
 // Dictionary: one list of every word. The type (verb, noun...) is a filter and the first tag on each entry.
 import { $, PRON, OWNER, prefs, header, load, bindSeg, both, norm, esc, getJSON, toggleStar } from './common.js';
-import { say, english, FRACTIONS, clock, theHour } from './numbers-data.js';
+import { say, english, FRACTIONS, ROUND, clock, theHour } from './numbers-data.js';
+import { wordTable } from './wordstats.js';
 import { loadVerbs, loadExamples, exampleTable, TENSE, KINDS, isStrong, glossOf } from './verbs-data.js';
 
 header();
@@ -123,11 +124,9 @@ function prepItems() {
   }));
 }
 
-// Round numbers only: 0-20, tens, hundreds, thousands. The rest are built from these (see Rules).
-const NUMS = [...Array(21).keys(), ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 10), 200, ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 100), 2000, ...[3, 4, 5, 6, 7, 8, 9, 10].map(i => i * 1000)];
 const NUM_ADD = n => (n < 20 ? 0 : n < 100 ? 5 : n < 1000 ? 21 : 500);
 function numberItems() {
-  const items = [...NUMS.map(n => ({ n, ...say(n), en: english(n) + ' (' + n + ')' })), ...FRACTIONS.map(f => ({ ...f, n: f.sym, en: f.en + ' (' + f.sym + ')' }))];
+  const items = [...ROUND.map(n => ({ n, ...say(n), en: english(n) + ' (' + n + ')' })), ...FRACTIONS.map(f => ({ ...f, n: f.sym, en: f.en + ' (' + f.sym + ')' }))];
   return items.map(x => ({
     id: 'num-' + x.n, lat: x.lat, ar: x.ar, en: x.en, texts: [x.lat, x.ar, x.en],
     tags: x.n < 21 ? [] : [['strong', x.sym ? 'fraction' : x.n < 100 ? 'tens' : x.n < 1000 ? 'hundreds' : 'thousands']],
@@ -216,6 +215,7 @@ function render(focusId) {
     const isOpen = open === it.key;
     const el = document.createElement('div');
     el.className = 'vitem' + (isOpen ? ' open' : '');
+    el.dataset.key = it.key;
     el.innerHTML = '<div class="vrow"><button type="button" class="vhead" aria-expanded="' + isOpen + '"><span class="vmain">' + both(it.lat, it.ar) + '</span>'
       + '<span class="vside"><span class="en">' + esc(it.en) + '</span><span class="badges">' + it.badges.map(([c, t]) => '<span class="badge ' + c + '">' + esc(t) + '</span>').join('') + '</span></span></button>'
       + (TYPES[it.type].stars ? '<button type="button" class="star" aria-label="Star ' + esc(it.lat) + '" aria-pressed="' + prefs.stars.includes(it.id) + '">★</button>' : '') + '</div>';
@@ -229,7 +229,7 @@ function render(focusId) {
     if (isOpen) {
       const b = document.createElement('div');
       b.className = 'vbody';
-      b.innerHTML = it.body();
+      b.innerHTML = wordTable(it.key) + it.body();
       b.querySelectorAll('[data-tense]').forEach(t => t.addEventListener('click', () => { st.tense = t.dataset.tense; st.save(); render(it.key); }));
       el.appendChild(b);
     }

@@ -181,6 +181,7 @@ function start() {
     name: 'nouns-' + st.module,
     pool: () => (cache ||= m.pool()),
     render: m.render,
+    words: ({ n, a }) => [...(n ? ['nouns/' + n.id] : []), ...(a ? ['adjs/' + a.id] : [])],
   });
   q.next();
 }

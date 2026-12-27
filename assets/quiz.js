@@ -2,6 +2,7 @@
 // Missed items get heavier and come back more often; weights are saved per drill.
 // A drill can pass traits(item) (e.g. pronoun, tense, verb type): then misses weigh the traits (weight = sqrt of their product), not the item.
 import { $, prefs, disp, norm, shuffle, load, bindSeg, scriptSeg, esc, history, today } from './common.js';
+import { record, forget } from './wordstats.js';
 
 const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="right">0</b>/<b data-s="total">0</b></span><span>Streak <b data-s="streak">0</b></span><span>Best <b data-s="best">0</b></span><span>Weak <b data-s="weak">0</b></span><span>All time <b data-s="all">0</b> · <b data-s="acc">–</b></span><span data-s="pool"></span><a class="statlink" href="progress.html">Progress</a></div>';
 const MISSES = 30; // recent misses kept per drill for the Progress page
@@ -10,7 +11,8 @@ const MISSES = 30; // recent misses kept per drill for the Progress page
 // and the Progress page can chart it. saved.all is this drill's all-time [right, total]; saved.misses its latest misses.
 // retry (0-1): in a big pool a missed item's extra weight is lost among thousands, so with this chance the next item
 // is drawn from the missed ones (weight > 1.5) directly.
-export function quiz(root, { name, pool, render, onSettings, traits, noMode, modes, retry = 0 }) {
+// words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js).
+export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -204,6 +206,7 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode, mod
     const [r, t] = d[name] || [0, 0];
     d[name] = [r + (good ? 1 : 0), t + 1];
     saved.save(); history.save();
+    record(name, words(item), good);
     stats();
   }
 
@@ -308,7 +311,7 @@ export function quiz(root, { name, pool, render, onSettings, traits, noMode, mod
     b.textContent = 'Reset progress for this drill';
     saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; sess.streak = 0;
     for (const d of Object.values(history.days)) delete d[name];
-    saved.save(); history.save(); next();
+    saved.save(); history.save(); forget(name); next();
   });
 
   return { next, weight };
