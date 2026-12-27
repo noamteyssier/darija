@@ -9,16 +9,17 @@ const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="righ
 const SETBOX = '<details class="more setbox" data-q="set" hidden><summary><span class="settext" data-q="settext"></span><span class="setbar" aria-hidden="true"><i class="solid"></i><i class="shaky"></i></span></summary>'
   + '<p class="note">Average score of the words you have practiced in this drill, each word counting the same; the list starts with the weakest. Green: right at least 80% of the time. Orange: less. Gray: not practiced yet.</p><div class="setlist" data-q="setlist"></div></details>';
 const MISSES = 30; // recent misses kept per drill for the Progress page
+// Missed items can outweigh the words that have not come up yet, so with this chance the next item is one with a word
+// that is new in this drill, until the whole set has come up.
+const FRESH = 0.5;
 
 // Every answer is also counted in the shared history (common.js): per day and per drill, so "Today" survives a reload
 // and the Progress page can chart it. saved.all is this drill's all-time [right, total]; saved.misses its latest misses.
 // retry (0-1): in a big pool a missed item's extra weight is lost among thousands, so with this chance the next item
 // is drawn from the missed ones (weight > 1.5) directly.
-// fresh (0-1): missed items can outweigh the words that have not come up yet, so with this chance the next item is one
-// whose words are all new in this drill, until the whole set has come up.
 // words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js),
 // and the words of the whole pool are the set whose progress is shown.
-export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0, fresh = 0 }) {
+export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -92,12 +93,18 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
     q('setlist').innerHTML = setList(name, setWords);
   });
 
+  // Items with a word that has not come up in this drill. Where no item stands for a dictionary word (idioms), the items themselves.
+  function unseen(cs) {
+    if (cs.some(c => words(c).length)) return cs.filter(c => words(c).some(w => !tally(w, name)[1]));
+    return traits ? [] : cs.filter(c => !(c.key in saved.weights));
+  }
+
   function pick() {
     let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
-    const unseen = fresh && Math.random() < fresh ? cs.filter(c => { const ws = words(c); return ws.length && ws.every(w => !tally(w, name)[1]); }) : [];
-    if (unseen.length) cs = unseen;
-    else if (retry && Math.random() < retry) { const missed = cs.filter(c => weight(c) > 1.5); if (missed.length) cs = missed; }
+    const missed = Math.random() < retry ? cs.filter(c => weight(c) > 1.5) : [];
+    if (missed.length) cs = missed;
+    else if (Math.random() < FRESH) { const fresh = unseen(cs); if (fresh.length) cs = fresh; }
     let total = 0;
     cs.forEach(c => { total += weight(c); });
     let r = Math.random() * total;
