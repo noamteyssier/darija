@@ -2,23 +2,27 @@
 // Missed items get heavier and come back more often; weights are saved per drill.
 // A drill can pass traits(item) (e.g. pronoun, tense, verb type): then misses weigh the traits (weight = sqrt of their product), not the item.
 import { $, prefs, disp, norm, shuffle, load, bindSeg, scriptSeg, esc, history, today } from './common.js';
-import { record, forget } from './wordstats.js';
+import { record, forget, setProgress, setList, loadNames } from './wordstats.js';
 
 const STATS = '<div class="stats" aria-live="polite"><span>Today <b data-s="right">0</b>/<b data-s="total">0</b></span><span>Streak <b data-s="streak">0</b></span><span>Best <b data-s="best">0</b></span><span>Weak <b data-s="weak">0</b></span><span>All time <b data-s="all">0</b> · <b data-s="acc">–</b></span><span data-s="pool"></span><a class="statlink" href="progress.html">Progress</a></div>';
+// Average score and coverage of the words in the current set (this drill only); opens to the list of words.
+const SETBOX = '<details class="more setbox" data-q="set" hidden><summary><span class="settext" data-q="settext"></span><span class="setbar" aria-hidden="true"><i class="solid"></i><i class="shaky"></i></span></summary>'
+  + '<p class="note">Average score of the words you have practiced in this drill, each word counting the same; the list starts with the weakest. Green: right at least 80% of the time. Orange: less. Gray: not practiced yet.</p><div class="setlist" data-q="setlist"></div></details>';
 const MISSES = 30; // recent misses kept per drill for the Progress page
 
 // Every answer is also counted in the shared history (common.js): per day and per drill, so "Today" survives a reload
 // and the Progress page can chart it. saved.all is this drill's all-time [right, total]; saved.misses its latest misses.
 // retry (0-1): in a big pool a missed item's extra weight is lost among thousands, so with this chance the next item
 // is drawn from the missed ones (weight > 1.5) directly.
-// words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js).
+// words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js),
+// and the words of the whole pool are the set whose progress is shown.
 export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
   let item = null, view = null, answered = false, ok = false, lastKey = '', tab = null;
 
-  root.innerHTML = STATS
+  root.innerHTML = STATS + SETBOX
     + '<div class="settings">' + (noMode ? '' : '<div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>')
     + scriptSeg() + '</div>'
     + '<section class="card" aria-live="polite">'
@@ -65,8 +69,26 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
     s('weak').textContent = traits
       ? weakTraits(p)
       : p.filter(c => weight(c) > 1.5).length;
-    s('pool').textContent = p.length + ' in this set';
+    s('pool').textContent = p.length.toLocaleString() + ' questions in this set';
+    showSet(p);
   }
+
+  let setOf = null, setWords = []; // the pool the words were last gathered from: drills keep the same array until a filter changes
+  function showSet(p) {
+    if (p !== setOf) { setOf = p; setWords = [...new Set(p.flatMap(words))]; }
+    q('set').hidden = !setWords.length;
+    if (!setWords.length) return;
+    const g = setProgress(name, setWords);
+    q('settext').innerHTML = 'This set: ' + (g.seen ? '<b>' + g.average + '%</b> average · ' : '') + '<b>' + g.seen + '</b> of ' + g.total + ' practiced';
+    root.querySelector('.setbar .solid').style.width = (100 * g.solid) / g.total + '%';
+    root.querySelector('.setbar .shaky').style.width = (100 * (g.seen - g.solid)) / g.total + '%';
+    if (q('set').open) q('setlist').innerHTML = setList(name, setWords);
+  }
+  q('set').addEventListener('toggle', async () => {
+    if (!q('set').open) return;
+    await loadNames();
+    q('setlist').innerHTML = setList(name, setWords);
+  });
 
   function pick() {
     let cs = pool().filter(c => c.key !== lastKey);
