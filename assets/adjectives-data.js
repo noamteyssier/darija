@@ -83,7 +83,7 @@ export const FIT = {
   munasib: ['weqt', 'blasa', 'mew3id', 'taman', 'khdma', 'kswa', '7ala', 'tariqa', 'dar', 'klma', 'fursa', 'otil'],
   '7aqiqi': ['qisa', 'khbar', '7ub', 'sbab', 'muchkil', 'smiya', 'fer7a', 'ntija', 'sdaqa', 'flus'],
   // feeling
-  m3esseb: HUMAN, mfeqqes: HUMAN, mkhlu3: LIVING, '7echchumi': HUMAN, ghayer: [...HUMAN, '-tfel', '-tefla', '-deri'], msdum: HUMAN, mhmum: HUMAN, nadem: HUMAN,
+  m3esseb: HUMAN, mfeqqes: HUMAN, mkhlu3: LIVING, '7echumi': HUMAN, ghayer: [...HUMAN, '-tfel', '-tefla', '-deri'], msdum: HUMAN, mhmum: HUMAN, nadem: HUMAN,
   // condition
   khaser: [...FOOD_ALL, '-ma', '-mel7', '-sukar', '-zit', '-3sel', '-atay', '-qehwa'],
   tayeb: [...DISHES, ...FRUIT, 'khudra', 'maticha', 'djaj', 'l7em', '7ut', '-ftur', '-ghda', '-3cha', '-sandwich', '-khubz'],

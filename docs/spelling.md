@@ -59,6 +59,12 @@ in `data/raw/spelling.json`, which `canon()` leaves alone.
 French habits are not counted as variants: `ss` written to keep an `s` from sounding like `z`
 (`madrassa`) counts as `s`, and a final `e` (`tajine`) never wins.
 
+**A doubled ش is one `ch`**: `mech` (cat), `t3echa` (have dinner), never `mechch`. Two digraphs in a row are hard to
+read. This is a choice, not a count: the corpora have both (`qchcher` 14, `qcher` 3; `tmcha` 6, `tmchcha` 3). The same goes for the `ch` of a negative after a verb that ends in `ch`: `ma 3ach`
+(he didn't live), not `ma 3achch`. The Arabic still writes both letters there (ما عاشش). `one_ch()` in
+`scripts/build_verbs.py` and `addCh()` in `assets/verbs-data.js` apply it. The article keeps its hyphen, so
+`ch-chems` is not affected.
+
 ## Vowels and doubled letters: counted
 
 Spellings that differ only in schwa (`e`) or in doubled letters are one word. The spelling written

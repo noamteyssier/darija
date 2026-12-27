@@ -36,6 +36,8 @@ class Full(unittest.TestCase):
     def test_negation(self):
         self.assertEqual(negate("ktebt", "كتبت", "past"), ("ma ktebtch", "ما كتبتش"))
         self.assertEqual(negate("ghadi nkteb", "غادي نكتب", "fut"), ("ma ghadich nkteb", "ما غاديش نكتب"))
+        self.assertEqual(negate("3ach", "عاش", "past"), ("ma 3ach", "ما عاشش"))
+        self.assertEqual(negate("kanghech", "كنغش", "pres"), ("ma kanghech", "ما كنغشش"))
         neg = [s for s in slots(V["kteb"], full=True) if s["neg"] and s["tense"] == "fut"]
         self.assertTrue(all(s["lat"].startswith("ma ghadich ") for s in neg))
 

@@ -3,6 +3,7 @@
 // is mixed in so the drill checks the form as well as the order.
 import { $, PRON, prefs, header, load, bindSeg, esc, getJSON, shuffle } from './common.js';
 import { quiz } from './quiz.js';
+import { addCh } from './verbs-data.js';
 
 header();
 const set = load('order-set', { kind: 'v', len: 'short', levels: ['1'], extra: 'on' });
@@ -45,7 +46,7 @@ function extraWord(toks, row, ar) {
         for (const forms of verbForms(v, ar)) {
           if (!forms.includes(base)) continue;
           const other = shuffle(forms.filter(f => f && f !== base));
-          if (other.length) return other[0] + suf;
+          if (other.length) return !suf ? other[0] : ar ? other[0] + suf : addCh(other[0]);
         }
       }
     }

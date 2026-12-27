@@ -39,6 +39,10 @@ class Canon(unittest.TestCase):
         self.assertEqual(sp.canon("l-moudir", S), "l-mudir")
         self.assertEqual(sp.site("wach 9al chi 5bar"), "wach qal chi khbar")
 
+    def test_one_ch(self):
+        self.assertEqual(sp.canon("l-mechch f ch-chems", S), "l-mech f ch-chems")
+        self.assertEqual(sp.canon("ma kanghechchch", S), "ma kanghech")
+
     def test_and(self):
         self.assertEqual(sp.canon("khuya u sa7bu", S), "khuya w sa7bu")
 
@@ -113,6 +117,22 @@ class SiteData(unittest.TestCase):
         bad = {t for s in sp.site_text() for t in sp.WORD.findall(s.lower())
                if re.search(r"9|ou", t) or ("o" in t and sp.split(t)[1] not in keep)}
         self.assertEqual(sorted(bad), [])
+
+
+class OneCh(unittest.TestCase):
+    def test_no_doubled_ch(self):
+        """chch is written nowhere the site reads, except as an old id in RENAMED (assets/common.js)."""
+        files = [*ROOT.glob("*.html"), *ROOT.glob("assets/*.js"), *ROOT.glob("content/*.md"),
+                 *(f for f in ROOT.glob("data/**/*.json") if f.parent != ROOT / "data/raw/examples")]
+        bad = set()
+        for f in files:
+            text = f.read_text()
+            if f.name == "common.js":
+                text = re.sub(r"^  '[^']*': ", "", text, flags=re.M)
+                text = text.replace("(chch too)", "")
+            if "chch" in text or "chch" in f.stem:
+                bad.add(f.name)
+        self.assertEqual(bad, set())
 
 
 # English words that are also variants in the map; the notes mix English and arabizi

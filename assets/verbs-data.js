@@ -18,11 +18,14 @@ export const KINDS = {
   irregular: { name: 'irregular', text: 'The stem changes in a way the patterns above do not predict. Learn the table.' },
 };
 
+// The ch of a negative. A form that already ends in ch takes no second one in arabizi (ma 3ach); Arabic writes both (ما عاشش).
+export const addCh = lat => lat.replace(/(ch)*$/, 'ch');
+
 // Negation wraps the verb: ma + form + ch (ma ktebtch). The future's ghadi takes the ch: ma ghadich nkteb.
 const ma = x => ({ lat: 'ma ' + x.lat, ar: 'ما ' + x.ar });
 const ch = (x, t) => (t === 'fut'
   ? { lat: x.lat.replace(/^ghadi /, 'ghadich '), ar: x.ar.replace(/^غادي /, 'غاديش ') }
-  : { lat: x.lat + 'ch', ar: x.ar + 'ش' });
+  : { lat: addCh(x.lat), ar: x.ar + 'ش' });
 export const negate = (x, t) => ma(ch(x, t));
 // The contracted future (ghankteb) is negated like any other verb: ma ghanktebch.
 // The two half-negations learners produce by mistake: ma without ch, and ch without ma.

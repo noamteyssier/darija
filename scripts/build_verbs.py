@@ -110,6 +110,12 @@ def v_form(cform):
     return rest + last
 
 
+def one_ch(s):
+    """A doubled ش is written with one ch (mech, t3echa), also where the ch of ma ... ch meets a verb
+    ending in ch (ma 3ach). See docs/spelling.md."""
+    return re.sub("(?:ch){2,}", "ch", s)
+
+
 def lat(pc_syll):
     """Book letters -> arabizi. A real k+h or g+h gets an apostrophe so it can't be
     read as the digraphs kh / gh (ش is ch, so s+h is just sh: sher, stay up late)."""
@@ -119,7 +125,7 @@ def lat(pc_syll):
         out.append(LAT.get(c, c))
         if c in "kg" and s[i + 1:i + 2] == "h":
             out.append("'")
-    return "".join(out)
+    return one_ch("".join(out))
 
 
 def ar(pc):
