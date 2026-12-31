@@ -1,5 +1,5 @@
 // Progress: answers per day (the shared history from common.js) and each drill's all-time totals and recent misses.
-import { header, history, today, disp, esc, prefs } from './common.js';
+import { header, history, today, disp, esc, prefs, duration, timingTable } from './common.js';
 
 header();
 const DAYS = 30;
@@ -128,6 +128,17 @@ document.getElementById('drills').innerHTML = drills.length
       return '<tr><td><a href="' + esc(d.page || 'index.html') + '">' + esc(label(d)) + '</a></td><td>' + fmt(t[1]) + '</td><td>' + fmt(d.all[1]) + '</td><td>' + pct(d.all) + '</td><td>' + fmt(d.best || 0) + '</td><td>' + ago(d.last) + '</td></tr>';
     }).join('') + '</tbody></table>'
   : '<p class="note">No answers yet. Pick a drill on the <a href="./">home page</a>; every answer counts from then on.</p>';
+
+const rounds = drills.flatMap(d => (d.rounds || []).map(round => ({ ...round, drill: label(d) })))
+  .sort((a, b) => b.at - a.at);
+document.getElementById('roundTimes').innerHTML = rounds.length ? rounds.map(r => {
+  const total = r.times.reduce((sum, row) => sum + row.ms, 0);
+  const date = new Date(r.at).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  return '<details class="more"><summary>' + esc(r.drill) + (r.review ? ' · Review' : '')
+    + '<small>' + esc(date) + ' · ' + r.times.filter(row => row.good).length + '/' + r.times.length
+    + ' correct · ' + esc(duration(total / r.times.length)) + ' average</small></summary>'
+    + timingTable(r.times) + '</details>';
+}).join('') : '<p class="note">Choose 5, 10 or 25 questions in a drill’s settings to record a round.</p>';
 
 // Recent misses across drills: what was asked and the right answer.
 const misses = drills.flatMap(d => (d.misses || []).map(m => ({ ...m, d }))).sort((a, b) => b.t - a.t).slice(0, 15);

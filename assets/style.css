@@ -345,3 +345,19 @@ input:disabled{opacity:.75}
 .finish{display:grid; gap:12px; text-align:center; padding:12px 2px}
 .finish h2{margin:0; font:700 1.6rem var(--display); outline:none}
 .finish p{font:700 1.15rem var(--body); color:var(--accent); margin:0 0 10px}
+
+.verdict{display:flex; justify-content:space-between; gap:8px; align-items:center}
+.verdict span,.elapsed{font-variant-numeric:tabular-nums; font-weight:700; color:var(--fg); font-size:.92rem}
+.breakdown{text-align:start; margin-top:8px}
+.breakdown h3{margin:0; font:700 1.12rem var(--display)}
+[data-q="pace"],#roundTimes small{display:block; margin-top:4px; color:var(--muted); font-size:.87rem}
+.times{list-style:none; margin:6px 0 0; padding:0}
+.times li{display:grid; grid-template-columns:2ch minmax(0,1fr) auto; gap:6px 10px; padding:10px 0; align-items:baseline; --result:#99c6ab}
+.times .miss-time{--result:#ff9987}
+.ordinal{color:var(--muted); font-size:.85rem}
+.timed-prompt{overflow-wrap:anywhere; font-size:.95rem}
+.elapsed span{color:var(--result)}
+.track{grid-column:2/-1; background:var(--line); border-radius:5px}
+.track i{display:block; height:5px; background:var(--result); border-radius:5px}
+#roundTimes{display:grid; gap:8px; grid-template-columns:minmax(0,1fr)}
+#roundTimes summary{overflow-wrap:anywhere; color:var(--fg)}
