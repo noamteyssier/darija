@@ -363,6 +363,7 @@ export function timingTable(rows) {
     '<li class="' + (r.good ? 'hit-time' : 'miss-time') + '">'
     + '<span class="ordinal">' + (i + 1) + '</span><span class="timed-prompt" dir="auto">' + esc(r.prompt) + '</span>'
     + '<span class="elapsed"><span role="img" aria-label="' + (r.good ? 'Correct' : 'Incorrect') + '">' + (r.good ? '✓' : '×') + '</span> ' + esc(duration(r.ms)) + '</span>'
+    + (r.previous == null ? '' : '<small class="prior">Previous attempt · ' + esc(duration(r.previous)) + '</small>')
     + '<span class="track" aria-hidden="true"><i style="width:' + Math.max(1, 100 * r.ms / longest) + '%"></i></span></li>'
   ).join('') + '</ol>';
 }

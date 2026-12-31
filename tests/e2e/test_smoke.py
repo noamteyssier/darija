@@ -301,3 +301,38 @@ def test_round_active_time(browser, base_url):
     assert page.locator("#roundTimes details[open] li").count() == 5
     assert page.evaluate("document.body.scrollWidth <= innerWidth")
     page.close()
+
+
+@pytest.mark.parametrize("perfect", [True, False])
+def test_slowest_review(browser, base_url, perfect):
+    page = browser.new_page(viewport=VIEWPORTS["mobile"])
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    page.add_init_script("window.ms = 0; performance.now = () => window.ms")
+    page.goto(f"{base_url}/numbers.html")
+    page.click("#setup > summary")
+    page.click('[data-group="roundSize"] [data-val="5"]')
+    page.click("#done")
+    page.wait_for_function("!document.querySelector('#setup').open")
+    prompts = []
+    for i, seconds in enumerate([1, 5, 2, 4, 3]):
+        prompts.append(page.locator(".word").inner_text())
+        page.evaluate("n => ms += n * 1000", seconds)
+        page.locator(f'.opt[data-ok="{int(perfect or i != 1)}"]').first.click()
+        page.click('[data-q="next"]')
+    if perfect:
+        assert page.locator('[data-q="include"]').is_hidden()
+        assert "3 slowest" in page.locator('[data-q="retry"]').inner_text()
+    else:
+        page.check('[data-q="slow"]')
+        assert "4 questions" in page.locator('[data-q="retry"]').inner_text()
+    page.click('[data-q="retry"]')
+    order = [1, 3, 4] if perfect else [1, 3, 4, 2]
+    for i in order:
+        assert page.locator(".word").inner_text() == prompts[i]
+        page.evaluate("ms += 500")
+        page.click('.opt[data-ok="1"]')
+        page.click('[data-q="next"]')
+    assert page.locator(".prior").count() == len(order)
+    assert "5.0s" in page.locator(".prior").first.inner_text()
+    assert page.locator('[data-q="retry"]').is_hidden()
+    page.close()

@@ -64,6 +64,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     + '<section class="card" aria-live="polite">'
     + '<div class="round" data-q="round" hidden><span data-q="step"></span><progress data-q="meter" aria-label="Questions answered"></progress></div>'
     + '<div class="finish" data-q="finish" hidden><h2 data-q="score" tabindex="-1"></h2><p data-q="summary"></p>'
+    + '<label class="include-slow" data-q="include" hidden><input type="checkbox" data-q="slow"><span data-q="includeLabel"></span></label>'
     + '<button class="btn" type="button" data-q="retry"></button><button class="btn" type="button" data-q="again">Start another round</button>'
     + '<section class="breakdown"><h3>Answer times</h3><div data-q="pace"></div><div data-q="times"></div></section></div>'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
@@ -140,6 +141,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   let limit, review, completed, right;
   const misses = new Map();
   const seen = new Set();
+  const slowest = new Map();
 
   const times = [];
   let elapsed = 0, started = null;
@@ -162,7 +164,18 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     const word = q('word').querySelector('.lat')?.textContent || q('word').textContent;
     const prompt = [word, view.ask.lat || view.ask.en].filter(Boolean);
     if (name === 'verbs') prompt.push(q('chip').firstChild.textContent);
-    times.push({ prompt: [...new Set(prompt)].join(' · '), ms: Math.round(elapsed), good });
+    const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(elapsed), good };
+    const previous = review?.[completed];
+    if (previous) row.previous = previous.ms;
+    times.push(row);
+    // Keep the question itself in memory only. A miss takes priority if a small set repeats.
+    const entry = { item, ms: row.ms };
+    if (!good) {
+      misses.set(item.key, entry);
+      slowest.delete(item.key);
+    } else if (!review && !misses.has(item.key) && row.ms > (slowest.get(item.key)?.ms ?? -1)) {
+      slowest.set(item.key, entry);
+    }
     if (times.length === limit) {
       const round = { at: Date.now(), review: !!review, times: times.slice() };
       saved.rounds = [round, ...(saved.rounds || [])].slice(0, 5);
@@ -175,6 +188,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     limit = review ? review.length : Number(prefs.roundSize);
     completed = right = 0;
     misses.clear();
+    slowest.clear();
     seen.clear();
     q('finish').hidden = true;
     next();
@@ -198,16 +212,32 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     const total = times.reduce((sum, r) => sum + r.ms, 0);
     q('pace').textContent = duration(total) + ' total · ' + duration(total / limit) + ' average';
     q('times').innerHTML = timingTable(times);
-    q('retry').hidden = !misses.size;
-    q('retry').textContent = 'Review ' + misses.size + (misses.size === 1 ? ' mistake' : ' mistakes');
-    q('again').classList.toggle('ghost', !!misses.size);
+    const slow = [...slowest.values()].sort((a, b) => b.ms - a.ms).slice(0, 3);
+    const count = slow.length;
+    const label = count === 1 ? 'the slowest correct answer' : 'the ' + count + ' slowest correct answers';
+    q('include').hidden = !count || !misses.size;
+    q('includeLabel').textContent = 'Include ' + label;
+    q('slow').checked = false;
+    const updateRetry = () => {
+      const extra = q('slow').checked ? count : 0;
+      q('retry').textContent = !misses.size ? 'Retry ' + label
+        : extra ? 'Review ' + (misses.size + extra) + ' questions'
+        : 'Review ' + misses.size + (misses.size === 1 ? ' mistake' : ' mistakes');
+    };
+    q('slow').onchange = updateRetry;
+    updateRetry();
+    q('retry').hidden = !misses.size && !count;
+    q('retry').onclick = () => {
+      const extras = q('slow').checked || !misses.size ? slow : [];
+      startRound([...misses.values(), ...extras]);
+    };
+    q('again').classList.toggle('ghost', !q('retry').hidden);
     q('score').focus();
   }
-  q('retry').onclick = () => startRound([...misses.values()]);
   q('again').onclick = () => startRound();
 
   function pick() {
-    if (review) return review[completed];
+    if (review) return review[completed].item;
     let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
     if (limit) {
@@ -356,7 +386,6 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       completed++;
       seen.add(item.key);
       if (good) right++;
-      else misses.set(item.key, item);
       updateRound();
     }
     if (traits) {
@@ -392,8 +421,10 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     fb.className = 'fb ' + (good ? 'good' : 'bad');
     const tip = !good && view.explain?.(attempt);
     const whyContent = tip ? esc(tip) : view.whyHtml || (view.why ? esc(view.why) : '');
+    const time = times.at(-1);
+    const before = time?.previous == null ? '' : ' · was ' + duration(time.previous);
     fb.innerHTML = '<div class="verdict"><strong>' + (good ? 'Correct' : 'Correct answer') + '</strong>'
-      + (limit ? '<span data-q="duration">' + esc(duration(times.at(-1).ms)) + '</span>' : '') + '</div>'
+      + (limit ? '<span data-q="duration">' + esc(duration(time.ms) + before) + '</span>' : '') + '</div>'
       + '<div class="ans">' + show(view.answer.lat, view.answer.ar) + '</div>'
       + (whyContent ? '<div class="why">' + whyContent + '</div>' : '');
     fb.hidden = false;

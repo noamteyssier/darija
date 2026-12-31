@@ -361,3 +361,8 @@ input:disabled{opacity:.75}
 .track i{display:block; height:5px; background:var(--result); border-radius:5px}
 #roundTimes{display:grid; gap:8px; grid-template-columns:minmax(0,1fr)}
 #roundTimes summary{overflow-wrap:anywhere; color:var(--fg)}
+
+.include-slow{display:flex; align-items:center; justify-content:center; gap:10px; min-height:44px; cursor:pointer; color:var(--fg); font-size:.94rem; text-align:start}
+.include-slow input{width:20px; height:20px; margin:0; accent-color:var(--accent); flex:none}
+.times .prior{grid-column:2/-1; color:var(--muted); font-size:.82rem}
+.verdict{flex-wrap:wrap}
