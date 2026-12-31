@@ -15,52 +15,59 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-
-  <div class="settings" id="verbSettings">
-    <div class="seg" role="group" aria-label="Tense" data-group="tense">
-      <button type="button" data-val="past">Past</button>
-      <button type="button" data-val="pres">Present</button>
-      <button type="button" data-val="fut">Future</button>
-      <button type="button" data-val="all">All</button>
-    </div>
-    <div class="seg" role="group" aria-label="Positive or negative" data-group="polarity">
-      <button type="button" data-val="pos">Positive</button>
-      <button type="button" data-val="neg">Negative</button>
-      <button type="button" data-val="all">Both</button>
-    </div>
-    <div>
-      <p class="lbl">Verb set</p>
-      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
-    </div>
-    <details class="more">
-      <summary id="pronSummary">Pronouns (8 of 8)</summary>
-      <div class="settings">
-        <div class="chipset" id="prons" role="group" aria-label="Pronouns"></div>
-        <button class="btn ghost" type="button" id="pronAll">Select all</button>
+  <details class="setup" id="setup">
+    <summary><span><b>Verb practice</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings" id="verbSettings">
+      <div class="seg" role="group" aria-label="Tense" data-group="tense">
+        <button type="button" data-val="past">Past</button>
+        <button type="button" data-val="pres">Present</button>
+        <button type="button" data-val="fut">Future</button>
+        <button type="button" data-val="all">All</button>
       </div>
-    </details>
-    <details class="more">
-      <summary id="moreSummary">More filters</summary>
-      <div class="settings">
-        <div>
-          <p class="lbl">Topics (none picked = all)</p>
-          <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
-        </div>
-        <div class="seg" role="group" aria-label="Verb type" data-group="vtype">
-          <button type="button" data-val="strong">Regular</button>
-          <button type="button" data-val="weak">Weak</button>
-          <button type="button" data-val="all">Both</button>
-        </div>
-        <p class="note">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
+      <div class="seg" role="group" aria-label="Positive or negative" data-group="polarity">
+        <button type="button" data-val="pos">Positive</button>
+        <button type="button" data-val="neg">Negative</button>
+        <button type="button" data-val="all">Both</button>
       </div>
-    </details>
-  </div>
-
+      <div>
+        <p class="lbl">Verb set</p>
+        <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+      </div>
+      <details class="more">
+        <summary id="pronSummary">Pronouns (8 of 8)</summary>
+        <div class="settings">
+          <div class="chipset" id="prons" role="group" aria-label="Pronouns"></div>
+          <button class="btn ghost" type="button" id="pronAll">Select all</button>
+        </div>
+      </details>
+      <details class="more">
+        <summary id="moreSummary">More filters</summary>
+        <div class="settings">
+          <div>
+            <p class="lbl">Topics (none picked = all)</p>
+            <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
+          </div>
+          <div class="seg" role="group" aria-label="Verb type" data-group="vtype">
+            <button type="button" data-val="strong">Regular</button>
+            <button type="button" data-val="weak">Weak</button>
+            <button type="button" data-val="all">Both</button>
+          </div>
+          <p class="note">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
+        </div>
+      </details>
+    </div>
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
   <div class="panel" id="quiz"></div>
-  <p class="note">Forms follow general Casablanca / Rabat Darija. Arabizi: 3 for ع, 7 for ح, ch for ش, gh for غ, kh for خ, q for ق (see docs/spelling.md). Future is ghadi plus the present without ka-. Negative is ma + verb + ch (ma ktebtch); the future is ma ghadich nkteb. nta and nti sound the same in the past.</p>
+  <details class="about" id="practiceHelp">
+    <summary>Lesson notes and progress</summary>
+    <p class="note">Forms follow general Casablanca / Rabat Darija. Arabizi: 3 for ع, 7 for ح, ch for ش, gh for غ, kh for خ, q for ق. Future is ghadi plus the present without ka-. Negative is ma + verb + ch (ma ktebtch); the future is ma ghadich nkteb. nta and nti sound the same in the past.</p>
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/verbs.js"></script>
 </body>

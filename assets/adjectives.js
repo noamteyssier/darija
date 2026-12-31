@@ -139,7 +139,9 @@ function render(it) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'adjectives', pool: () => poolCache, render, words: c => ['adjs/' + c.a.id], traits: c => ['a' + c.a.id, 'f' + c.f, 'k' + slotOf(c).k] });
+const q = quiz($('quiz'), { name: 'adjectives',
+  describe: () => [set.levels.map(l => LEVELS[l]).join(' + '), set.groups.length && 'Filtered', $('adjSettings').querySelector('[aria-pressed=true]')?.textContent],
+   pool: () => poolCache, render, words: c => ['adjs/' + c.a.id], traits: c => ['a' + c.a.id, 'f' + c.f, 'k' + slotOf(c).k] });
 
 function chip(label, n, on, onClick) {
   const b = document.createElement('button');

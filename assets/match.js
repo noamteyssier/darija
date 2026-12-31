@@ -82,7 +82,9 @@ function render({ x, t, dir }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'match', pool, render, words: ({ x, t }) => [t.dict + '/' + x.id] });
+const q = quiz($('quiz'), { name: 'match',
+  describe: () => [T().what, F().levels.map(l => T().levels[l]).join(' + '), F().starred && 'Starred', F().topics.length && 'Filtered', { 'ar-en': 'Darija → English', 'en-ar': 'English → Darija', both: 'Both directions' }[set.dir], prefs.mode === 'choose' && set.choices + ' choices'],
+   pool, render, words: ({ x, t }) => [t.dict + '/' + x.id] });
 
 function chip(label, n, on, onClick) {
   const b = document.createElement('button');

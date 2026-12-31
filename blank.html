@@ -15,45 +15,52 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-
-  <div class="settings" id="blankSettings">
-    <div class="seg" role="group" aria-label="Tense" data-group="tense">
-      <button type="button" data-val="past">Past</button>
-      <button type="button" data-val="pres">Present</button>
-      <button type="button" data-val="fut">Future</button>
-      <button type="button" data-val="all">All</button>
-    </div>
-    <div class="seg" role="group" aria-label="Positive or negative" data-group="polarity">
-      <button type="button" data-val="pos">Positive</button>
-      <button type="button" data-val="neg">Negative</button>
-      <button type="button" data-val="all">Both</button>
-    </div>
-    <div>
-      <p class="lbl">Verb set</p>
-      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
-    </div>
-    <details class="more">
-      <summary id="moreSummary">More filters</summary>
-      <div class="settings">
-        <div>
-          <p class="lbl">Topics (none picked = all)</p>
-          <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
-        </div>
-        <div class="seg" role="group" aria-label="Verb type" data-group="vtype">
-          <button type="button" data-val="strong">Regular</button>
-          <button type="button" data-val="weak">Weak</button>
-          <button type="button" data-val="all">Both</button>
-        </div>
-        <p class="note">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
+  <details class="setup" id="setup">
+    <summary><span><b>Fill in the blank</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings" id="blankSettings">
+      <div class="seg" role="group" aria-label="Tense" data-group="tense">
+        <button type="button" data-val="past">Past</button>
+        <button type="button" data-val="pres">Present</button>
+        <button type="button" data-val="fut">Future</button>
+        <button type="button" data-val="all">All</button>
       </div>
-    </details>
-  </div>
-
+      <div class="seg" role="group" aria-label="Positive or negative" data-group="polarity">
+        <button type="button" data-val="pos">Positive</button>
+        <button type="button" data-val="neg">Negative</button>
+        <button type="button" data-val="all">Both</button>
+      </div>
+      <div>
+        <p class="lbl">Verb set</p>
+        <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+      </div>
+      <details class="more">
+        <summary id="moreSummary">More filters</summary>
+        <div class="settings">
+          <div>
+            <p class="lbl">Topics (none picked = all)</p>
+            <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
+          </div>
+          <div class="seg" role="group" aria-label="Verb type" data-group="vtype">
+            <button type="button" data-val="strong">Regular</button>
+            <button type="button" data-val="weak">Weak</button>
+            <button type="button" data-val="all">Both</button>
+          </div>
+          <p class="note">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
+        </div>
+      </details>
+    </div>
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
   <div class="panel" id="quiz"></div>
-  <p class="note">Sentences come from the verb examples, written by Claude, so check them with a speaker. Pick the verb and the conjugation that fit the person, tense and polarity. Negative is ma + verb + ch; the future is ghadi plus the present without ka-.</p>
+  <details class="about" id="practiceHelp">
+    <summary>Lesson notes and progress</summary>
+    <p class="note">Sentences come from the verb examples, written by Claude, so check them with a speaker. Pick the verb and the conjugation that fit the person, tense and polarity. Negative is ma + verb + ch; the future is ghadi plus the present without ka-.</p>
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/blank.js"></script>
 </body>

@@ -277,7 +277,7 @@ export function header() {
   const cur = el.querySelector('nav.tabs a[aria-current="page"]');
   if (cur && cur.offsetLeft > 0) {
     const nav = el.querySelector('nav.tabs');
-    nav.scrollLeft = cur.offsetLeft - (nav.clientWidth - cur.clientWidth) / 2;
+    nav.scrollLeft = cur.offsetLeft - nav.offsetLeft - (nav.clientWidth - cur.clientWidth) / 2;
   }
 }
 

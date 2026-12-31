@@ -47,6 +47,7 @@ def test_negative_verb_drill(browser, base_url):
     page = browser.new_page()
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(f"{base_url}/verbs.html", wait_until="networkidle")
+    page.click("#setup > summary")
     page.click('.seg[data-group="polarity"] button[data-val="neg"]')
     page.click('.seg[data-group="script"] button[data-val="latin"]')
     for _ in range(12):
@@ -74,6 +75,7 @@ def test_prepositions_drill(browser, base_url):
         page.click('[data-q="next"]')
 
     # Module 2: Pronoun endings
+    page.click("#setup > summary")
     page.click('.module[data-id="endings"]')
     assert page.locator("#pronBox").is_visible()
     assert page.locator(".opt").count() >= 3
@@ -118,6 +120,7 @@ def test_adjective_drill(browser, base_url):
     page = browser.new_page()
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(f"{base_url}/adjectives.html", wait_until="networkidle")
+    page.click("#setup > summary")
     page.click('.seg[data-group="script"] button[data-val="latin"]')
     for name in ["Everyday", "Extended"]:
         page.click(f'#levels button:has-text("{name}")')
@@ -143,6 +146,7 @@ def test_match_word_types(browser, base_url, kind):
     page.on("pageerror", lambda e: problems.append(str(e)))
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(f"{base_url}/match.html", wait_until="networkidle")
+    page.click("#setup > summary")
     page.click(f'.seg[data-group="type"] button[data-val="{kind}"]')
     label = {"verb": "Verb set", "noun": "Noun set", "adj": "Adjective set"}[kind]
     assert page.locator("#setLabel").text_content() == label

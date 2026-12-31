@@ -30,6 +30,7 @@ SOLVE = """async () => {
 
 def test_order_drill(browser, base_url):
     page = open_page(browser, base_url, "order.html")
+    page.click("#setup > summary")
     page.click('.seg[data-group="script"] button[data-val="latin"]')
     for i in range(10):
         n = page.locator(".bank .wtile").count()
@@ -54,6 +55,7 @@ def test_order_drill(browser, base_url):
 
 def test_order_no_extra_and_arabic(browser, base_url):
     page = open_page(browser, base_url, "order.html")
+    page.click("#setup > summary")
     page.click('.seg[data-group="extra"] button[data-val="off"]')
     page.click('.seg[data-group="script"] button[data-val="latin"]')
     for _ in range(3):

@@ -180,6 +180,7 @@ function start() {
   q = quiz($('quiz'), {
     name: 'nouns-' + st.module,
     pool: () => (cache ||= m.pool()),
+    describe: () => [m.title, hasOwners() && st.owners.length < OWNER.length && st.owners.length + ' possessors'],
     render: m.render,
     words: ({ n, a }) => [...(n ? ['nouns/' + n.id] : []), ...(a ? ['adjs/' + a.id] : [])],
   });

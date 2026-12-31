@@ -42,6 +42,7 @@ def test_every_drill_counts_real_words(browser, base_url):
     drills = set()
     for name in DRILLS:
         page = open_page(ctx, base_url, name + ".html")
+        page.click("#setup > summary")
         if name == "numbers":
             page.fill("#hiN", "20")  # numbers with their own entry
             page.press("#hiN", "Tab")
@@ -87,6 +88,7 @@ def test_right_wrong_and_reset(browser, base_url):
     got = [by["match"] for by in saved(page, "wordstats")["words"].values() if "match" in by]
     assert (sum(r for r, _ in got), sum(t for _, t in got)) == (2, 3)
     page.reload(wait_until="networkidle")
+    page.click("#practiceHelp > summary")
     page.click('[data-q="reset"]')
     page.click('[data-q="reset"]')
     assert saved(page, "wordstats")["words"] == {"verbs/kteb": {"verbs": [1, 1]}}, "only this drill is forgotten"

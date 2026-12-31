@@ -108,6 +108,7 @@ function start() {
   q = quiz($('quiz'), {
     name: 'words-' + st.module,
     pool: () => (cache ||= m.pool()),
+    describe: () => [m.title, { 'ar-en': 'Darija → English', 'en-ar': 'English → Darija', both: 'Both directions' }[st.dir]],
     render: m.render,
     words: ({ w, t }) => ['words/' + (w ? w.id : 'clock-' + (t.h % 12 || 12))],
   });

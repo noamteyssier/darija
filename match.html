@@ -15,53 +15,61 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-
-  <div class="settings" id="matchSettings">
-    <div>
-      <p class="lbl">Word type</p>
-      <div class="seg" role="group" aria-label="Word type" data-group="type">
-        <button type="button" data-val="verb">Verbs</button>
-        <button type="button" data-val="noun">Nouns</button>
-        <button type="button" data-val="adj">Adjectives</button>
-      </div>
-    </div>
-    <div>
-      <p class="lbl">Direction</p>
-      <div class="seg" role="group" aria-label="Direction" data-group="dir">
-        <button type="button" data-val="en-ar">English → Darija</button>
-        <button type="button" data-val="ar-en">Darija → English</button>
-        <button type="button" data-val="both">Both</button>
-      </div>
-    </div>
-    <div>
-      <p class="lbl">Choices (when choosing)</p>
-      <div class="seg" role="group" aria-label="Number of choices" data-group="choices">
-        <button type="button" data-val="3">3</button>
-        <button type="button" data-val="4">4</button>
-        <button type="button" data-val="5">5</button>
-        <button type="button" data-val="6">6</button>
-      </div>
-    </div>
-    <div>
-      <p class="lbl" id="setLabel">Verb set</p>
-      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
-    </div>
-    <details class="more">
-      <summary id="moreSummary">More filters</summary>
-      <div class="settings">
-        <div>
-          <p class="lbl">Topics (none picked = all)</p>
-          <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
+  <details class="setup" id="setup">
+    <summary><span><b>Match</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings" id="matchSettings">
+      <div>
+        <p class="lbl">Word type</p>
+        <div class="seg" role="group" aria-label="Word type" data-group="type">
+          <button type="button" data-val="verb">Verbs</button>
+          <button type="button" data-val="noun">Nouns</button>
+          <button type="button" data-val="adj">Adjectives</button>
         </div>
-        <p class="note" id="starNote">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
       </div>
-    </details>
-  </div>
-
+      <div>
+        <p class="lbl">Direction</p>
+        <div class="seg" role="group" aria-label="Direction" data-group="dir">
+          <button type="button" data-val="en-ar">English → Darija</button>
+          <button type="button" data-val="ar-en">Darija → English</button>
+          <button type="button" data-val="both">Both</button>
+        </div>
+      </div>
+      <div>
+        <p class="lbl">Choices (when choosing)</p>
+        <div class="seg" role="group" aria-label="Number of choices" data-group="choices">
+          <button type="button" data-val="3">3</button>
+          <button type="button" data-val="4">4</button>
+          <button type="button" data-val="5">5</button>
+          <button type="button" data-val="6">6</button>
+        </div>
+      </div>
+      <div>
+        <p class="lbl" id="setLabel">Verb set</p>
+        <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+      </div>
+      <details class="more">
+        <summary id="moreSummary">More filters</summary>
+        <div class="settings">
+          <div>
+            <p class="lbl">Topics (none picked = all)</p>
+            <div class="chipset" id="topics" role="group" aria-label="Topics"></div>
+          </div>
+          <p class="note" id="starNote">Star verbs in the <a href="dictionary.html">dictionary</a> to build your own set.</p>
+        </div>
+      </details>
+    </div>
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
   <div class="panel" id="quiz"></div>
+  <details class="about" id="practiceHelp">
+    <summary>Practice and progress</summary>
+
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/match.js"></script>
 </body>
