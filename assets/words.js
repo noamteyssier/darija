@@ -72,6 +72,8 @@ const MODULES = {
         small: true,
         ask: { lat: '' },
         plain: !toAr,
+        typeLabel: toAr ? null : 'Type the time with am or pm, noon or midnight',
+        accept: toAr ? [] : t.en === 'noon' ? ['12:00 pm'] : t.en === 'midnight' ? ['12:00 am'] : [],
         answer: toAr ? { lat: t.lat, ar: t.ar } : { lat: t.en, ar: '' },
         options: others.map(o => (toAr ? { lat: o.lat, ar: o.ar } : { lat: o.en, ar: '' })),
       };

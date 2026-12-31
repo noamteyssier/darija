@@ -19,7 +19,33 @@ const FRESH = 0.5;
 // is drawn from the missed ones (weight > 1.5) directly.
 // words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js),
 // and the words of the whole pool are the set whose progress is shown.
-export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
+// Darija spelling rules collapse repeated characters. Keep English, times and digits separate.
+function englishKey(text) {
+  return text.normalize('NFKC').toLowerCase().trim()
+    .replace(/[٠-٩]/g, d => String(d.charCodeAt(0) - 0x660))
+    .replace(/⁄/g, '/').replace(/\s*\/\s*/g, '/')
+    .replace(/[.!?]+$/, '').replace(/\s+/g, ' ').replace(/(\d)\s*([ap])\.?m$/, '$1 $2m');
+}
+
+export function matchesTyped(view, attempt) {
+  const answers = [view.answer.lat, view.answer.ar, ...(view.accept || [])].filter(Boolean);
+  if (!view.plain) {
+    const key = norm(attempt);
+    return !!key && answers.some(a => norm(a) === key);
+  }
+  const key = englishKey(attempt);
+  if (!key) return false;
+  return answers.some(a => {
+    if (englishKey(a) === key) return true;
+    // A slash with spaces separates glosses. Keep fractions like 1/2 intact.
+    return a.split(' / ').some(part => {
+      const bare = part.replace(/\s*\([^)]*\)/g, '');
+      return [part, bare].some(s => englishKey(s) === key);
+    });
+  });
+}
+
+export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -27,7 +53,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   let item = null, view = null, answered = false, ok = false, lastKey = '', tab = null;
 
   const settingsBox = $('answerSettings');
-  settingsBox.innerHTML = '<div class="settings">' + (noMode ? '' : '<div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>')
+  settingsBox.innerHTML = '<div class="settings"><div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>'
     + scriptSeg() + '</div>';
   root.innerHTML = STATS + SETBOX
     + '<section class="card" aria-live="polite">'
@@ -118,7 +144,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('main').hidden = !item;
     q('empty').hidden = !!item;
     const labels = describe().filter(Boolean);
-    if (!noMode) labels.push(prefs.mode === 'type' ? 'Type' : modes?.[0] || 'Choose');
+    labels.push(prefs.mode === 'type' ? 'Type' : modes?.[0] || 'Choose');
     labels.push({ latin: 'Latin', arabic: 'عربي', both: 'Both scripts' }[prefs.script]);
     $('selection').textContent = labels.join(' · ');
     $('done').disabled = !item;
@@ -159,10 +185,10 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     if (!item) return;
     const opts = q('opts'), form = q('form');
     opts.innerHTML = '';
-    if (view.tiles && (prefs.mode === 'choose' || noMode)) {
+    if (view.tiles && prefs.mode === 'choose') {
       form.hidden = true; opts.hidden = false;
       buildTiles(opts);
-    } else if (prefs.mode === 'choose' || noMode || view.chooseOnly) {
+    } else if (prefs.mode === 'choose') {
       form.hidden = true; opts.hidden = false;
       const seen = new Set([view.answer.lat]);
       const items = [{ ...view.answer, ok: true }];
@@ -183,7 +209,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     } else {
       opts.hidden = true; form.hidden = false;
       const inp = q('answer');
-      q('typelbl').textContent = view.typeLabel || 'Type it in arabizi or Arabic script';
+      q('typelbl').textContent = view.typeLabel || (view.plain ? 'Type one English meaning' : 'Type it in arabizi or Arabic script');
+      inp.inputMode = view.inputMode || 'text';
       inp.value = ''; inp.disabled = false; q('check').hidden = false;
     }
     stats();
@@ -308,17 +335,16 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     e.preventDefault();
     if (answered) return;
     attempt = q('answer').value.trim();
-    const val = norm(attempt);
-    if (!val) return;
+    if (!attempt) return;
     answered = true;
-    const good = [view.answer.lat, view.answer.ar, ...(view.accept || [])].some(c => (view.exact ? c === q('answer').value.trim() : norm(c) === val));
+    const good = matchesTyped(view, attempt);
     q('answer').disabled = true; q('check').hidden = true;
     grade(good); result(good);
   });
   q('next').addEventListener('click', () => {
     next();
     if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start' });
-    if (prefs.mode === 'type' && !noMode) { try { q('answer').focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+    if (prefs.mode === 'type') { try { q('answer').focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
   });
 
   // Swipe left on the card to go to the next question once answered (touch screens).
@@ -353,7 +379,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       draw();
       root.querySelectorAll('.opt').forEach(b => { b.innerHTML = show(b.dataset.lat, b.dataset.ar); });
       result(ok, false);
-    } else next();
+    } else next(answered ? null : item);
     if (onSettings) onSettings(k);
   });
   document.body.dataset.script = prefs.script;

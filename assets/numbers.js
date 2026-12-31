@@ -21,6 +21,8 @@ function renderFraction({ f }) {
     small: !toAr,
     ask: { lat: '' },
     plain: !toAr,
+    typeLabel: toAr ? null : 'Type a fraction or its English name',
+    accept: toAr ? [] : [f.sym, f.en, 'one ' + f.en, 'a ' + f.en],
     answer: toAr ? { lat: f.lat, ar: f.ar } : { lat: label(f), ar: '' },
     options: others.map(o => (toAr ? { lat: o.lat, ar: o.ar } : { lat: label(o), ar: '' })),
   };
@@ -42,8 +44,9 @@ function render({ n, f }) {
     small: !toAr,
     ask: { lat: '' },
     plain: !toAr,
-    exact: !toAr,
-    accept: n === 2 ? ['tnin', 'تنين'] : [],
+    inputMode: toAr ? 'text' : 'numeric',
+    typeLabel: toAr ? null : 'Type the number in digits',
+    accept: toAr && n === 2 ? ['tnin', 'تنين'] : [],
     answer: toAr ? a : { lat: String(n), ar: '' },
     options: near.map(m => (toAr ? say(m) : { lat: String(m), ar: '' })),
   };
@@ -51,7 +54,7 @@ function render({ n, f }) {
 
 const q = quiz($('quiz'), { name: 'numbers',
   describe: () => [set.kind === 'fractions' ? 'Fractions' : set.min + '–' + set.max, set.dir === 'en-ar' ? 'English → Darija' : 'Darija → English'],
-   pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []), noMode: true });
+   pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []) });
 bindSeg($('numSettings'), set, () => { set.save(); cache = null; $('rangeBox').hidden = set.kind === 'fractions'; q.next(); });
 
 // Sliders are logarithmic (with 0 at the far left) so 10-20 is as easy to set as 100-5000; the boxes take exact values.

@@ -22,7 +22,7 @@ const TYPES = {
     topicsOf: v => v.topics, key: v => v.id,
     darija: v => ({ lat: v.lat, ar: v.ar }),
     gloss: glossOf,
-    accept: v => [v.en, glossOf(v).replace(/ \(\+.*\)$/, ''), 'to ' + v.en],
+    accept: v => [...meanings(v.en).flatMap(s => [s, 'to ' + s]), v.en, glossOf(v).replace(/ \(\+.*\)$/, ''), 'to ' + v.en],
     prep: v => loadExamples(v.id),
     after: v => exampleTable(v, { script: prefs.script, max: 3 }),
   },
@@ -75,7 +75,9 @@ function render({ x, t, dir }) {
     plain: !toAr,
     answer: toAr ? word : { lat: gloss, ar: '' },
     options: others.map(o => (toAr ? t.darija(o) : { lat: t.gloss(o), ar: '' })),
-    accept: toAr ? [] : t.accept(x),
+    accept: toAr
+      ? t.items.filter(o => o.id !== x.id && t.gloss(o) === gloss).flatMap(o => [t.darija(o).lat, t.darija(o).ar])
+      : t.accept(x),
     typeLabel: toAr ? 'Type it in arabizi or Arabic script' : 'Type the English meaning',
     max: Number(set.choices),
     after: () => t.after(x),
