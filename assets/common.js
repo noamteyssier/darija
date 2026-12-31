@@ -204,7 +204,7 @@ export function today(d = new Date()) {
 }
 
 // Display preference shared by all pages.
-export const prefs = load('prefs', { script: 'both', mode: 'choose', stars: [] });
+export const prefs = load('prefs', { script: 'both', mode: 'choose', roundSize: '0', stars: [] });
 
 export function esc(s) {
   return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

@@ -54,9 +54,15 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
 
   const settingsBox = $('answerSettings');
   settingsBox.innerHTML = '<div class="settings"><div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>'
-    + scriptSeg() + '</div>';
+    + scriptSeg()
+    + '<div><p class="lbl">Questions per round</p><div class="seg" role="group" aria-label="Questions per round" data-group="roundSize">'
+    + ['5', '10', '25', '0'].map(n => '<button type="button" data-val="' + n + '">' + (n === '0' ? 'Endless' : n) + '</button>').join('')
+    + '</div></div><p class="note">Changing the set or round length starts a new round. Your answers still count toward daily progress.</p></div>';
   root.innerHTML = STATS + SETBOX
     + '<section class="card" aria-live="polite">'
+    + '<div class="round" data-q="round" hidden><span data-q="step"></span><progress data-q="meter" aria-label="Questions answered"></progress></div>'
+    + '<div class="finish" data-q="finish" hidden><h2 data-q="score" tabindex="-1"></h2><p data-q="summary"></p>'
+    + '<button class="btn" type="button" data-q="retry"></button><button class="btn" type="button" data-q="again">Start another round</button></div>'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
     + '<div class="chips"><span class="chip" data-q="chip"></span><span class="gloss" data-q="gloss"></span></div>'
     + '<div class="word" data-q="word"></div><p class="ask" data-q="ask"></p>'
@@ -127,9 +133,53 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     return traits ? [] : cs.filter(c => !(c.key in saved.weights));
   }
 
+  // Rounds are local to the current set. Every answer still goes through grade().
+  let limit, review, completed, right;
+  const misses = new Map();
+  const seen = new Set();
+
+  function startRound(queue = null) {
+    review = queue;
+    limit = review ? review.length : Number(prefs.roundSize);
+    completed = right = 0;
+    misses.clear();
+    seen.clear();
+    q('finish').hidden = true;
+    next();
+  }
+
+  function updateRound() {
+    q('round').hidden = !limit || !item;
+    if (!limit || !item) return;
+    q('step').textContent = (review ? 'Review ' : 'Question ') + (completed + (answered ? 0 : 1)) + ' of ' + limit;
+    q('meter').max = limit;
+    q('meter').value = completed;
+  }
+
+  function finishRound() {
+    answered = false;
+    q('main').hidden = true;
+    q('round').hidden = true;
+    q('finish').hidden = false;
+    q('score').textContent = (review ? 'Review' : 'Round') + ' complete';
+    q('summary').textContent = right + ' of ' + limit + ' correct · ' + Math.round(100 * right / limit) + '%';
+    q('retry').hidden = !misses.size;
+    q('retry').textContent = 'Review ' + misses.size + (misses.size === 1 ? ' mistake' : ' mistakes');
+    q('again').classList.toggle('ghost', !!misses.size);
+    q('score').focus();
+  }
+  q('retry').onclick = () => startRound([...misses.values()]);
+  q('again').onclick = () => startRound();
+
   function pick() {
+    if (review) return review[completed];
     let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
+    if (limit) {
+      const remaining = cs.filter(c => !seen.has(c.key));
+      if (remaining.length) cs = remaining;
+      else seen.clear();
+    }
     const missed = Math.random() < retry ? cs.filter(c => weight(c) > 1.5) : [];
     if (missed.length) cs = missed;
     else if (Math.random() < FRESH) { const fresh = unseen(cs); if (fresh.length) cs = fresh; }
@@ -140,13 +190,17 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     return cs[cs.length - 1];
   }
 
-  function draw() {
-    q('main').hidden = !item;
-    q('empty').hidden = !!item;
+  function updateSelection() {
     const labels = describe().filter(Boolean);
     labels.push(prefs.mode === 'type' ? 'Type' : modes?.[0] || 'Choose');
     labels.push({ latin: 'Latin', arabic: 'عربي', both: 'Both scripts' }[prefs.script]);
     $('selection').textContent = labels.join(' · ');
+  }
+
+  function draw() {
+    updateSelection();
+    q('main').hidden = !item;
+    q('empty').hidden = !!item;
     $('done').disabled = !item;
     $('done').textContent = item ? 'Done' : 'No matches. Adjust your filters';
     if (!item) {
@@ -182,6 +236,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     lastKey = item ? item.key : '';
     q('fb').hidden = true; q('after').hidden = true; q('next').hidden = true;
     draw();
+    updateRound();
     if (!item) return;
     const opts = q('opts'), form = q('form');
     opts.innerHTML = '';
@@ -258,6 +313,13 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   }
 
   function grade(good) {
+    if (limit) {
+      completed++;
+      seen.add(item.key);
+      if (good) right++;
+      else misses.set(item.key, item);
+      updateRound();
+    }
     if (traits) {
       for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
     } else {
@@ -312,6 +374,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     box.hidden = !after.length;
     const nb = q('next');
     nb.hidden = false;
+    nb.textContent = limit && completed === limit ? 'See results →' : 'Next →';
     if (reveal) {
       nb.focus({ preventScroll: true });
       if (nb.getBoundingClientRect().bottom > window.innerHeight - 12) {
@@ -342,11 +405,14 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('answer').disabled = true; q('check').hidden = true;
     grade(good); result(good);
   });
-  q('next').addEventListener('click', () => {
+  function advance() {
+    if (!answered) return;
+    if (limit && completed === limit) return finishRound();
     next();
     if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start' });
     if (prefs.mode === 'type') { try { q('answer').focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
-  });
+  }
+  q('next').onclick = advance;
 
   // Swipe left on the card to go to the next question once answered (touch screens).
   // Ignores mostly-vertical drags (scrolling) and swipes that start in a horizontally scrollable area, e.g. a wide table.
@@ -364,7 +430,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     if (!sw) return;
     const t = e.changedTouches[0], dx = t.clientX - sw.x, dy = t.clientY - sw.y;
     sw = null;
-    if (answered && dx < -60 && Math.abs(dx) > 1.5 * Math.abs(dy)) next();
+    if (answered && dx < -60 && Math.abs(dx) > 1.5 * Math.abs(dy)) advance();
   }, { passive: true });
   card.addEventListener('touchcancel', () => { sw = null; }, { passive: true });
 
@@ -375,12 +441,18 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   bindSeg(settingsBox, prefs, k => {
     prefs.save();
     document.body.dataset.script = prefs.script;
+    if (k === 'roundSize') return startRound();
+    if (!q('finish').hidden) {
+      updateSelection();
+      return;
+    }
     if (k === 'script' && item) {
       if (!answered) return next(item);
       draw();
       root.querySelectorAll('.opt').forEach(b => { b.innerHTML = show(b.dataset.lat, b.dataset.ar); });
       result(ok, false);
-    } else next(answered ? null : item);
+    } else if (answered) advance();
+    else next(item);
     if (onSettings) onSettings(k);
   });
   document.body.dataset.script = prefs.script;
@@ -397,10 +469,10 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     b.textContent = 'Reset progress for this drill';
     saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; sess.streak = 0;
     for (const d of Object.values(history.days)) delete d[name];
-    saved.save(); history.save(); forget(name); next();
+    saved.save(); history.save(); forget(name); startRound();
   });
 
-  return { next, weight };
+  return { next: startRound, weight };
 }
 
 // Table of forms shown after an answer.

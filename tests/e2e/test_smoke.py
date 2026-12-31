@@ -222,3 +222,29 @@ def test_home_practice(browser, base_url):
     page.click("#resume")
     assert page.url.endswith("/numbers.html")
     page.close()
+
+
+def test_round_and_review(browser, base_url):
+    page = browser.new_page(viewport=VIEWPORTS["mobile"])
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    page.goto(f"{base_url}/numbers.html")
+    page.click("#setup > summary")
+    page.click('[data-group="roundSize"] [data-val="5"]')
+    page.click("#done")
+    prompts = []
+    for i in range(5):
+        prompts.append(page.locator(".word").inner_text())
+        page.locator(f'.opt[data-ok="{int(i != 1)}"]').first.click()
+        page.click('[data-q="next"]')
+    assert len(set(prompts)) == 5
+    assert "4 of 5" in page.locator(".finish").inner_text()
+    page.click('[data-q="retry"]')
+    assert page.locator(".word").inner_text() == prompts[1]
+    page.click('.opt[data-ok="1"]')
+    page.click('[data-q="next"]')
+    assert "1 of 1" in page.locator(".finish").inner_text()
+    assert page.locator('[data-q="retry"]').is_hidden()
+    page.click('[data-q="again"]')
+    assert page.locator(".round").inner_text() == "Question 1 of 5"
+    assert page.locator('[data-s="total"]').inner_text() == "6"
+    page.close()
