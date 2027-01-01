@@ -32,6 +32,17 @@
   <section class="card">
     <h2 class="h">Round times</h2>
     <p class="note">Your last five completed rounds per drill, including reviews. Times exclude feedback, Settings and background tabs.</p>
+    <div id="roundFilters" class="settings" hidden>
+      <select class="btn ghost" id="roundDrill" aria-label="Drill">
+        <option value="">All drills</option>
+      </select>
+      <div class="seg" role="group" aria-label="Round type" data-group="type">
+        <button data-val="all">All</button>
+        <button data-val="round">Rounds</button>
+        <button data-val="review">Reviews</button>
+      </div>
+      <button class="btn ghost" id="clearRounds" hidden>Clear filters</button>
+    </div>
     <div id="roundTimes"></div>
   </section>
   <section class="card">

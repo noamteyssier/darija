@@ -1,5 +1,5 @@
 // Progress: answers per day (the shared history from common.js) and each drill's all-time totals and recent misses.
-import { header, history, today, disp, esc, prefs, duration, timingTable } from './common.js';
+import { header, history, today, disp, esc, prefs, bindSeg, duration, timingTable } from './common.js';
 
 header();
 const DAYS = 30;
@@ -129,16 +129,45 @@ document.getElementById('drills').innerHTML = drills.length
     }).join('') + '</tbody></table>'
   : '<p class="note">No answers yet. Pick a drill on the <a href="./">home page</a>; every answer counts from then on.</p>';
 
-const rounds = drills.flatMap(d => (d.rounds || []).map(round => ({ ...round, drill: label(d) })))
+const rounds = drills.flatMap(d => (d.rounds || []).map(round => ({ ...round, drill: label(d), key: d.name })))
   .sort((a, b) => b.at - a.at);
-document.getElementById('roundTimes').innerHTML = rounds.length ? rounds.map(r => {
+function roundDetails(r) {
   const total = r.times.reduce((sum, row) => sum + row.ms, 0);
   const date = new Date(r.at).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   return '<details class="more"><summary>' + esc(r.drill) + (r.review ? ' · Review' : '')
     + '<small>' + esc(date) + ' · ' + r.times.filter(row => row.good).length + '/' + r.times.length
     + ' correct · ' + esc(duration(total / r.times.length)) + ' average</small></summary>'
     + timingTable(r.times) + '</details>';
-}).join('') : '<p class="note">Choose 5, 10 or 25 questions in a drill’s settings to record a round.</p>';
+}
+
+const roundTimes = document.getElementById('roundTimes');
+if (!rounds.length) {
+  roundTimes.innerHTML = '<p class="note">Choose 5, 10 or 25 questions in a drill’s settings to record a round.</p>';
+} else {
+  const filters = document.getElementById('roundFilters');
+  const drill = document.getElementById('roundDrill');
+  const clear = document.getElementById('clearRounds');
+  const state = { type: 'all' };
+  for (const [key, name] of new Map(rounds.map(r => [r.key, r.drill]))) {
+    drill.add(new Option(name, key));
+  }
+  function showRounds() {
+    const matches = rounds.filter(r => (!drill.value || r.key === drill.value)
+      && (state.type === 'all' || state.type === (r.review ? 'review' : 'round')));
+    clear.hidden = !drill.value && state.type === 'all';
+    roundTimes.innerHTML = matches.length ? matches.map(roundDetails).join('')
+      : '<p class="note" role="status">No results match these filters. Try another drill or clear the filters.</p>';
+  }
+  bindSeg(filters, state, showRounds);
+  drill.addEventListener('change', showRounds);
+  clear.addEventListener('click', () => {
+    drill.value = '';
+    filters.querySelector('[data-val="all"]').click();
+    drill.focus();
+  });
+  filters.hidden = false;
+  showRounds();
+}
 
 // Recent misses across drills: what was asked and the right answer.
 const misses = drills.flatMap(d => (d.misses || []).map(m => ({ ...m, d }))).sort((a, b) => b.t - a.t).slice(0, 15);
