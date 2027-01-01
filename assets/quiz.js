@@ -69,7 +69,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     + '<section class="breakdown"><h3>Answer times</h3><div data-q="pace"></div><div data-q="times"></div></section></div>'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
     + '<div class="chips"><span class="chip" data-q="chip"></span><span class="gloss" data-q="gloss"></span></div>'
-    + '<div class="word" tabindex="-1" data-q="word"></div><p class="ask" data-q="ask"></p>'
+    + '<div class="word" tabindex="-1" data-q="word"></div><p class="ask" tabindex="-1" data-q="ask"></p>'
     + '<div class="opts" data-q="opts"></div>'
     + '<form class="type" data-q="form" autocomplete="off" hidden><label for="response" data-q="typelbl">Type it in arabizi or Arabic script</label>'
     + '<input type="text" id="response" dir="auto" data-q="answer" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'
@@ -264,7 +264,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
 
   function focusQuestion() {
     if (!item || $('setup').open) return;
-    const target = prefs.mode === 'type' ? q('answer') : q('word');
+    const prompt = q('word').textContent.trim() ? q('word') : q('ask');
+    const target = prefs.mode === 'type' ? q('answer') : prompt;
     target.focus({ preventScroll: true });
     target.scrollIntoView({ block: 'nearest' });
   }

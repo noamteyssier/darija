@@ -55,3 +55,21 @@ def test_review_keyboard(base_url, width, perfect):
         assert page.locator(".review-results").is_visible()
         assert page.evaluate("document.body.scrollWidth <= innerWidth")
         browser.close()
+
+
+@pytest.mark.parametrize("drill", ["adjectives", "blank", "prepositions"])
+def test_keyboard_focus_on_sentence(base_url, drill):
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(viewport={"width": 320, "height": 720})
+        page.route(lambda url: not url.startswith(base_url), lambda r: r.fulfill(body=""))
+        page.add_init_script("localStorage['darija:prefs'] = JSON.stringify({script:'arabic'})")
+        page.goto(f"{base_url}/{drill}.html")
+        page.locator(".opt").first.press("Enter")
+        page.keyboard.press("Enter")
+        prompt = page.locator(".ask:focus-visible")
+        expect(prompt).to_be_visible()
+        expect(prompt).to_be_in_viewport()
+        page.keyboard.press("Tab")
+        expect(page.locator(".opt").first).to_be_focused()
+        browser.close()
