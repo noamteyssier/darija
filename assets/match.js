@@ -84,40 +84,44 @@ function render({ x, t, dir }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'match',
-  describe: () => [T().what, F().levels.map(l => T().levels[l]).join(' + '), F().starred && 'Starred', F().topics.length && 'Filtered', { 'ar-en': 'Darija → English', 'en-ar': 'English → Darija', both: 'Both directions' }[set.dir], prefs.mode === 'choose' && set.choices + ' choices'],
-   pool, render, words: ({ x, t }) => [t.dict + '/' + x.id] });
+export const sources = [{ name: 'match', label: 'Match', pool, render, words: ({ x, t }) => [t.dict + '/' + x.id] }];
 
-function chip(label, n, on, onClick) {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = esc(label) + '<small>' + n + '</small>';
-  b.setAttribute('aria-pressed', String(on));
-  b.addEventListener('click', () => { onClick(); on = !on; b.setAttribute('aria-pressed', String(on)); changed(); });
-  return b;
-}
-const toggle = (arr, x) => { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); };
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('matchSettings')) {
+  const q = quiz($('quiz'), { ...sources[0],
+    describe: () => [T().what, F().levels.map(l => T().levels[l]).join(' + '), F().starred && 'Starred', F().topics.length && 'Filtered', { 'ar-en': 'Darija → English', 'en-ar': 'English → Darija', both: 'Both directions' }[set.dir], prefs.mode === 'choose' && set.choices + ' choices'] });
 
-// The level and topic chips belong to the word type, so they are rebuilt when it changes.
-function filters() {
-  const t = T(), f = F();
-  $('setLabel').textContent = t.label;
-  $('starNote').hidden = !t.stars;
-  $('levels').replaceChildren(...Object.entries(t.levels).map(([lv, name]) =>
-    chip(name, t.items.filter(x => String(x.level) === lv).length, f.levels.includes(lv), () => toggle(f.levels, lv))));
-  if (t.stars) $('levels').appendChild(chip('★ Starred', prefs.stars.length, f.starred, () => { f.starred = !f.starred; }));
-  $('topics').replaceChildren(...Object.entries(t.topics).map(([tp, name]) =>
-    chip(name, t.items.filter(x => t.topicsOf(x).includes(tp)).length, f.topics.includes(tp), () => toggle(f.topics, tp))));
-}
+  function chip(label, n, on, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = esc(label) + '<small>' + n + '</small>';
+    b.setAttribute('aria-pressed', String(on));
+    b.addEventListener('click', () => { onClick(); on = !on; b.setAttribute('aria-pressed', String(on)); changed(); });
+    return b;
+  }
+  const toggle = (arr, x) => { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); };
 
-function changed(k) {
-  if (k === 'type') filters();
-  set.save();
-  poolCache = null;
-  const n = F().topics.length;
-  $('moreSummary').textContent = n ? 'More filters (' + n + ' on)' : 'More filters';
-  q.next();
+  // The level and topic chips belong to the word type, so they are rebuilt when it changes.
+  function filters() {
+    const t = T(), f = F();
+    $('setLabel').textContent = t.label;
+    $('starNote').hidden = !t.stars;
+    $('levels').replaceChildren(...Object.entries(t.levels).map(([lv, name]) =>
+      chip(name, t.items.filter(x => String(x.level) === lv).length, f.levels.includes(lv), () => toggle(f.levels, lv))));
+    if (t.stars) $('levels').appendChild(chip('★ Starred', prefs.stars.length, f.starred, () => { f.starred = !f.starred; }));
+    $('topics').replaceChildren(...Object.entries(t.topics).map(([tp, name]) =>
+      chip(name, t.items.filter(x => t.topicsOf(x).includes(tp)).length, f.topics.includes(tp), () => toggle(f.topics, tp))));
+  }
+
+  function changed(k) {
+    if (k === 'type') filters();
+    set.save();
+    poolCache = null;
+    const n = F().topics.length;
+    $('moreSummary').textContent = n ? 'More filters (' + n + ' on)' : 'More filters';
+    q.next();
+  }
+  bindSeg($('matchSettings'), set, changed);
+  filters();
+  changed();
 }
-bindSeg($('matchSettings'), set, changed);
-filters();
-changed();

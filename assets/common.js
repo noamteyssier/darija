@@ -249,6 +249,7 @@ export function getJSON(path) {
 }
 
 const PAGES = [
+  ['mix.html', 'Mixed'],
   ['verbs.html', 'Verbs'],
   ['match.html', 'Match'],
   ['blank.html', 'Fill in'],
@@ -269,6 +270,7 @@ const LOGO = '<svg width="34" height="34" viewBox="0 0 40 40" fill="none" stroke
 export function header() {
   const here = location.pathname.split('/').pop() || 'index.html';
   const el = $('top');
+  if (el.firstChild) return; // the mixed round loads several drills on one page
   el.className = 'top';
   el.innerHTML = '<a class="brand" href="./">' + LOGO + '<h1>Darija Drills</h1></a>';
   if (here === 'index.html') return;

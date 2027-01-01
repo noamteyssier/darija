@@ -21,6 +21,9 @@ try {
   }
 } catch (e) { /* blocked storage */ }
 
+// Answers in a mixed round are already counted in the drill they came from.
+const own = drills.filter(d => d.name !== 'mix');
+
 const sum = rows => rows.reduce((a, [r, t]) => [a[0] + r, a[1] + t], [0, 0]);
 const dayTotal = key => sum(Object.values(history.days[key] || {}));
 const pct = ([r, t]) => (t ? Math.round((100 * r) / t) + '%' : '–');
@@ -46,7 +49,7 @@ const series = Array.from({ length: DAYS }, (_, i) => {
   const [r, t] = dayTotal(key);
   return { d, key, r, t };
 });
-const all = sum(drills.map(d => d.all));
+const all = sum(own.map(d => d.all));
 const week = sum(series.slice(-7).map(x => [x.r, x.t]));
 const now = dayTotal(today());
 const { cur, best } = streaks();
@@ -122,9 +125,9 @@ const ago = t => {
 };
 drills.sort((a, b) => (b.last || 0) - (a.last || 0));
 const label = d => d.label || d.name;
-document.getElementById('drills').innerHTML = drills.length
+document.getElementById('drills').innerHTML = own.length
   ? '<table><thead><tr><th>Drill</th><th>Today</th><th>All time</th><th>Right</th><th>Best streak</th><th>Last</th></tr></thead><tbody>'
-    + drills.map(d => {
+    + own.map(d => {
       const t = history.days[today()]?.[d.name] || [0, 0];
       return '<tr><td><a href="' + esc(d.page || 'index.html') + '">' + esc(label(d)) + '</a></td><td>' + fmt(t[1]) + '</td><td>' + fmt(d.all[1]) + '</td><td>' + pct(d.all) + '</td><td>' + fmt(d.best || 0) + '</td><td>' + ago(d.last) + '</td></tr>';
     }).join('') + '</tbody></table>'

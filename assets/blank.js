@@ -67,32 +67,37 @@ function describe() {
   return labels;
 }
 
-const q = quiz($('quiz'), { name: 'blank', pool: () => poolCache, render, describe, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.e.p, 't' + c.e.t, 'k' + c.v.kind, 'n' + (c.e.neg ? 1 : 0)] });
+export const sources = [{ name: 'blank', label: 'Fill in the blank', ready: build, pool: () => poolCache, render, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.e.p, 't' + c.e.t, 'k' + c.v.kind, 'n' + (c.e.neg ? 1 : 0)] }];
 
-const counts = pred => VERBS.filter(pred).length;
-function chip(label, n, on, onClick) {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = esc(label) + '<small>' + n + '</small>';
-  b.setAttribute('aria-pressed', String(on));
-  b.addEventListener('click', () => { onClick(); b.setAttribute('aria-pressed', String(!on)); on = !on; changed(); });
-  return b;
-}
-async function changed() {
-  set.save();
-  const n = set.topics.length + (set.vtype !== 'all' ? 1 : 0);
-  $('moreSummary').textContent = n ? 'More filters (' + n + ' on)' : 'More filters';
-  await build();
-  q.next();
-}
-const toggle = (arr, x) => { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); };
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('blankSettings')) {
+  const q = quiz($('quiz'), { ...sources[0], describe });
 
-for (const [lv, name] of Object.entries(data.levels)) {
-  $('levels').appendChild(chip(name, counts(v => String(v.level) === lv), set.levels.includes(lv), () => toggle(set.levels, lv)));
+  const counts = pred => VERBS.filter(pred).length;
+  function chip(label, n, on, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = esc(label) + '<small>' + n + '</small>';
+    b.setAttribute('aria-pressed', String(on));
+    b.addEventListener('click', () => { onClick(); b.setAttribute('aria-pressed', String(!on)); on = !on; changed(); });
+    return b;
+  }
+  async function changed() {
+    set.save();
+    const n = set.topics.length + (set.vtype !== 'all' ? 1 : 0);
+    $('moreSummary').textContent = n ? 'More filters (' + n + ' on)' : 'More filters';
+    await build();
+    q.next();
+  }
+  const toggle = (arr, x) => { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); };
+
+  for (const [lv, name] of Object.entries(data.levels)) {
+    $('levels').appendChild(chip(name, counts(v => String(v.level) === lv), set.levels.includes(lv), () => toggle(set.levels, lv)));
+  }
+  $('levels').appendChild(chip('★ Starred', prefs.stars.length, set.starred, () => { set.starred = !set.starred; }));
+  for (const [tp, name] of Object.entries(data.topics)) {
+    $('topics').appendChild(chip(name, counts(v => v.topics.includes(tp)), set.topics.includes(tp), () => toggle(set.topics, tp)));
+  }
+  bindSeg($('blankSettings'), set, () => changed());
+  await changed();
 }
-$('levels').appendChild(chip('★ Starred', prefs.stars.length, set.starred, () => { set.starred = !set.starred; }));
-for (const [tp, name] of Object.entries(data.topics)) {
-  $('topics').appendChild(chip(name, counts(v => v.topics.includes(tp)), set.topics.includes(tp), () => toggle(set.topics, tp)));
-}
-bindSeg($('blankSettings'), set, () => changed());
-await changed();

@@ -52,27 +52,33 @@ const MODULES = {
   },
 };
 
-let q = null, cache = null;
-function progress(id) {
-  const saved = load('questions-' + id, { weights: {} });
-  const items = MODULES[id].pool();
-  return Math.round(100 * items.filter(c => saved.weights[c.key] < 1).length / items.length);
+const source = id => ({ name: 'questions-' + id, label: 'Question words · ' + MODULES[id].title, pool: MODULES[id].pool, render: MODULES[id].render, words: ({ w }) => ['words/q-' + w.id] });
+export const sources = Object.keys(MODULES).map(source);
+
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('dir')) {
+  let q = null, cache = null;
+  function progress(id) {
+    const saved = load('questions-' + id, { weights: {} });
+    const items = MODULES[id].pool();
+    return Math.round(100 * items.filter(c => saved.weights[c.key] < 1).length / items.length);
+  }
+  function drawModules() {
+    $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
+      '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>').join('');
+    $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => { st.module = b.dataset.id; st.save(); start(); }));
+  }
+  function start() {
+    if (!MODULES[st.module]) st.module = 'meanings';
+    const m = MODULES[st.module];
+    drawModules();
+    $('dir').hidden = st.module !== 'meanings';
+    $('dir').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.val === st.dir)));
+    $('introText').innerHTML = m.intro;
+    cache = null;
+    q = quiz($('quiz'), { ...source(st.module), pool: () => (cache ||= m.pool()), describe: () => [m.title, !$('dir').hidden && $('dir').querySelector('[aria-pressed=true]')?.textContent] });
+    q.next();
+  }
+  $('dir').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { st.dir = b.dataset.val; st.save(); start(); }));
+  start();
 }
-function drawModules() {
-  $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
-    '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>').join('');
-  $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => { st.module = b.dataset.id; st.save(); start(); }));
-}
-function start() {
-  const m = MODULES[st.module] || MODULES.meanings;
-  drawModules();
-  $('dir').hidden = st.module !== 'meanings';
-  $('dir').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.val === st.dir)));
-  $('introText').innerHTML = m.intro;
-  cache = null;
-  q = quiz($('quiz'), { name: 'questions-' + st.module, pool: () => (cache ||= m.pool()), describe: () => [m.title, !$('dir').hidden && $('dir').querySelector('[aria-pressed=true]')?.textContent],
-    render: m.render, words: ({ w }) => ['words/q-' + w.id] });
-  q.next();
-}
-$('dir').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { st.dir = b.dataset.val; st.save(); start(); }));
-start();

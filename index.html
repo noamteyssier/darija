@@ -43,6 +43,10 @@
   </section>
   <h2>Practice</h2>
   <div class="home" id="practice">
+    <a class="tile" href="mix.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h4l10 12h6M2 18h4l3-3.6M13 9.6 16 6h6M19 3l3 3-3 3M19 15l3 3-3 3"/></svg>
+      <span><b>Mixed round</b><small>A bit of everything, weighted to what you miss</small></span>
+    </a>
     <a class="tile" href="verbs.html">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h17m-4-4 4 4-4 4M21 18H4l4-4m-4 4 4 4"/></svg>
       <span><b>Verbs</b><small>Conjugate across three tenses</small></span>
@@ -135,7 +139,9 @@ function latestPractice() {
       if (!key.startsWith('darija:') || key.endsWith('-set') || key === 'darija:wordstats') continue;
       try {
         const drill = JSON.parse(localStorage.getItem(key));
-        if (drill?.all?.[1] && drill.last > (last.last || 0) && drill.page) last = drill;
+        if (drill?.all?.[1] && drill.page
+          // A mixed answer also updates the drill it came from, at the same moment.
+          && (drill.last > (last.last || 0) || (drill.last === last.last && key === 'darija:mix'))) last = drill;
       } catch { /* ignore invalid entries */ }
     }
   } catch { /* storage unavailable */ }

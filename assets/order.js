@@ -97,29 +97,34 @@ function render({ r }) {
   };
 }
 
-const q = quiz($('quiz'), {
-  name: 'order',
-  describe: () => [...$('orderSettings').querySelectorAll('.seg [aria-pressed=true]')].map(b => b.textContent),
-   pool, render, words: ({ r }) => [DICT[r[3]] + '/' + r[4]], retry: 0.25, modes: ['Tiles', 'Type'],
-});
+export const sources = [{ name: 'order', label: 'Word order', pool, render, words: ({ r }) => [DICT[r[3]] + '/' + r[4]], retry: 0.25 }];
 
-function chip(label, n, on, onClick) {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = esc(label) + '<small>' + n + '</small>';
-  b.setAttribute('aria-pressed', String(on));
-  b.addEventListener('click', () => { onClick(); on = !on; b.setAttribute('aria-pressed', String(on)); changed(); });
-  return b;
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('orderSettings')) {
+  const q = quiz($('quiz'), {
+    ...sources[0],
+    describe: () => [...$('orderSettings').querySelectorAll('.seg [aria-pressed=true]')].map(b => b.textContent),
+    modes: ['Tiles', 'Type'],
+  });
+
+  function chip(label, n, on, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = esc(label) + '<small>' + n + '</small>';
+    b.setAttribute('aria-pressed', String(on));
+    b.addEventListener('click', () => { onClick(); on = !on; b.setAttribute('aria-pressed', String(on)); changed(); });
+    return b;
+  }
+  function changed() {
+    set.save();
+    poolCache = null;
+    $('levelsBox').hidden = set.kind !== 'v' && set.kind !== 'all';
+    q.next();
+  }
+  const toggle = (arr, x) => { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); };
+  for (const [lv, name] of Object.entries(vdata.levels)) {
+    $('levels').appendChild(chip(name, vdata.verbs.filter(v => String(v.level) === lv).length, set.levels.includes(lv), () => toggle(set.levels, lv)));
+  }
+  bindSeg($('orderSettings'), set, changed);
+  changed();
 }
-function changed() {
-  set.save();
-  poolCache = null;
-  $('levelsBox').hidden = set.kind !== 'v' && set.kind !== 'all';
-  q.next();
-}
-const toggle = (arr, x) => { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); };
-for (const [lv, name] of Object.entries(vdata.levels)) {
-  $('levels').appendChild(chip(name, vdata.verbs.filter(v => String(v.level) === lv).length, set.levels.includes(lv), () => toggle(set.levels, lv)));
-}
-bindSeg($('orderSettings'), set, changed);
-changed();

@@ -68,32 +68,36 @@ function remember(saved, question, good, ms, style) {
   saved.savedMisses = { version: 1, items: items.slice(0, 20) };
 }
 
-const q = quiz($('quiz'), { name: 'numbers', remember,
-  revisit: { read: savedNumbers, button: $('saved-mistakes') },
-  describe: () => [set.kind === 'fractions' ? 'Fractions' : set.min + '–' + set.max, set.dir === 'en-ar' ? 'English → Darija' : 'Darija → English'],
-   pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []) });
-bindSeg($('numSettings'), set, () => { set.save(); cache = null; $('rangeBox').hidden = set.kind === 'fractions'; q.next(); });
+export const sources = [{ name: 'numbers', label: 'Numbers', remember, pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []) }];
 
-// Sliders are logarithmic (with 0 at the far left) so 10-20 is as easy to set as 100-5000; the boxes take exact values.
-const toPos = v => (v ? 1 + Math.round(Math.log10(v) * 100) : 0), fromPos = p => (p > 0 ? Math.round(10 ** ((p - 1) / 100)) : 0);
-const clamp = v => Math.min(10000, Math.max(0, Math.round(v) || 0));
-function show() {
-  $('loN').value = set.min; $('hiN').value = set.max;
-  $('loS').value = toPos(set.min); $('hiS').value = toPos(set.max);
-}
-// A box or slider moves its own end; the other end is pushed along if they would cross.
-function setRange(end, v, commit) {
-  v = clamp(v);
-  if (end === 'min') { set.min = v; if (set.max < v) set.max = v; } else { set.max = v; if (set.min > v) set.min = v; }
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('numSettings')) {
+  const q = quiz($('quiz'), { ...sources[0],
+    revisit: { read: savedNumbers, button: $('saved-mistakes') },
+    describe: () => [set.kind === 'fractions' ? 'Fractions' : set.min + '–' + set.max, set.dir === 'en-ar' ? 'English → Darija' : 'Darija → English'] });
+  bindSeg($('numSettings'), set, () => { set.save(); cache = null; $('rangeBox').hidden = set.kind === 'fractions'; q.next(); });
+
+  // Sliders are logarithmic (with 0 at the far left) so 10-20 is as easy to set as 100-5000; the boxes take exact values.
+  const toPos = v => (v ? 1 + Math.round(Math.log10(v) * 100) : 0), fromPos = p => (p > 0 ? Math.round(10 ** ((p - 1) / 100)) : 0);
+  const clamp = v => Math.min(10000, Math.max(0, Math.round(v) || 0));
+  function show() {
+    $('loN').value = set.min; $('hiN').value = set.max;
+    $('loS').value = toPos(set.min); $('hiS').value = toPos(set.max);
+  }
+  // A box or slider moves its own end; the other end is pushed along if they would cross.
+  function setRange(end, v, commit) {
+    v = clamp(v);
+    if (end === 'min') { set.min = v; if (set.max < v) set.max = v; } else { set.max = v; if (set.min > v) set.min = v; }
+    show();
+    if (commit) { set.save(); cache = null; q.next(); }
+  }
+  for (const [end, id] of [['min', 'lo'], ['max', 'hi']]) {
+    $(id + 'S').addEventListener('input', e => setRange(end, fromPos(e.target.value), false));
+    $(id + 'S').addEventListener('change', e => setRange(end, fromPos(e.target.value), true));
+    $(id + 'N').addEventListener('change', e => setRange(end, e.target.value, true));
+  }
+  set.min = clamp(set.min); set.max = Math.max(set.min, clamp(set.max));
   show();
-  if (commit) { set.save(); cache = null; q.next(); }
+  $('rangeBox').hidden = set.kind === 'fractions';
+  q.next();
 }
-for (const [end, id] of [['min', 'lo'], ['max', 'hi']]) {
-  $(id + 'S').addEventListener('input', e => setRange(end, fromPos(e.target.value), false));
-  $(id + 'S').addEventListener('change', e => setRange(end, fromPos(e.target.value), true));
-  $(id + 'N').addEventListener('change', e => setRange(end, e.target.value, true));
-}
-set.min = clamp(set.min); set.max = Math.max(set.min, clamp(set.max));
-show();
-$('rangeBox').hidden = set.kind === 'fractions';
-q.next();

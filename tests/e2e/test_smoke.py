@@ -6,7 +6,7 @@ First time: uv run --with playwright playwright install chromium
 import pytest
 from playwright.sync_api import expect, sync_playwright
 
-PAGES = ["index.html", "verbs.html", "match.html", "blank.html", "nouns.html", "adjectives.html", "prepositions.html", "numbers.html", "words.html", "questions.html", "order.html", "sentences.html", "dictionary.html", "rules.html", "progress.html"]
+PAGES = ["index.html", "mix.html", "verbs.html", "match.html", "blank.html", "nouns.html", "adjectives.html", "prepositions.html", "numbers.html", "words.html", "questions.html", "order.html", "sentences.html", "dictionary.html", "rules.html", "progress.html"]
 VIEWPORTS = {"desktop": {"width": 1280, "height": 800}, "mobile": {"width": 375, "height": 812}}
 
 
@@ -211,7 +211,7 @@ def test_home_practice(browser, base_url):
     page = browser.new_page(viewport=VIEWPORTS["mobile"])
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(base_url)
-    assert page.locator("#practice a").count() == 10
+    assert page.locator("#practice a").count() == 11
     assert page.locator(".reference a").count() == 4
     assert page.locator("#resume").get_attribute("href") == "match.html"
     page.click('[href="numbers.html"]')

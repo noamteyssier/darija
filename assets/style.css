@@ -333,6 +333,7 @@ input:disabled{opacity:.75}
 .drill .module .t{overflow-wrap:anywhere}
 .drill #dir{grid-auto-columns:2fr 2fr 1fr}
 
+#practice .tile:first-child{grid-column:1/-1; flex-direction:row; align-items:center}
 @media(min-width:821px){
   #practice .tile:last-child{grid-column:1/-1; flex-direction:row; align-items:center}
   .reference{grid-template-columns:repeat(4,minmax(0,1fr))}

@@ -25,13 +25,15 @@ and bump `CACHE` so old entries are dropped. Service workers need HTTPS or `loca
 ## Layout
 
 ```
-index.html verbs.html match.html blank.html nouns.html adjectives.html prepositions.html numbers.html words.html order.html sentences.html dictionary.html rules.html progress.html
+index.html mix.html verbs.html match.html blank.html nouns.html adjectives.html prepositions.html numbers.html words.html order.html sentences.html dictionary.html rules.html progress.html
 manifest.webmanifest, sw.js  PWA manifest and offline cache
 content/*.md           markdown for the home page's About and Install sections
 assets/                shared CSS and ES modules (common.js, quiz.js, one module per page; adjectives-data.js says which adjectives fit which nouns)
                        quiz.js counts every answer per day and drill in localStorage (darija:history), which progress.html charts;
                        wordstats.js counts each answer per word and exercise (darija:wordstats); the dictionary shows them, and every drill
                        shows the average score and coverage of the set picked in its filters;
+                       mix.js builds a round from all drills: each drill module exports sources (pool, render, words...) and only runs its page when
+                       that page's controls are there; answers in a mixed round count for the drill they came from;
                        dictionary.js lists every word together, each tagged with its type (verb, noun...)
                        order.js builds word-order questions from data/sentences.json
 data/verbs.json        706 verbs with full past and present paradigms (generated)
