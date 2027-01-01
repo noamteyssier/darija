@@ -58,7 +58,16 @@ function render({ v, e, a }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'blank', pool: () => poolCache, render, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.e.p, 't' + c.e.t, 'k' + c.v.kind, 'n' + (c.e.neg ? 1 : 0)] });
+function describe() {
+  const levels = set.levels.map(l => data.levels[l]);
+  if (set.starred) levels.push('Starred');
+  const labels = [levels.join(' + ') || 'No verbs selected', TENSE[set.tense]?.label || 'All tenses'];
+  if (set.polarity !== 'all') labels.push(set.polarity === 'neg' ? 'Negative' : 'Positive');
+  if (set.topics.length || set.vtype !== 'all') labels.push('Filtered');
+  return labels;
+}
+
+const q = quiz($('quiz'), { name: 'blank', pool: () => poolCache, render, describe, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.e.p, 't' + c.e.t, 'k' + c.v.kind, 'n' + (c.e.neg ? 1 : 0)] });
 
 const counts = pred => VERBS.filter(pred).length;
 function chip(label, n, on, onClick) {

@@ -15,32 +15,39 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-
-  <p class="lead">Fill in the adjective. The English says which one; the noun says which form: masculine, feminine or plural, with the article or without.</p>
-  <div class="settings" id="adjSettings">
-    <div class="seg" role="group" aria-label="Singular or plural" data-group="number">
-      <button type="button" data-val="sg">Singular</button>
-      <button type="button" data-val="pl">Plural</button>
-      <button type="button" data-val="all">Both</button>
-    </div>
-    <div>
-      <p class="lbl">Adjective set</p>
-      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
-    </div>
-    <details class="more">
-      <summary id="moreSummary">Groups</summary>
-      <div class="settings">
-        <p class="lbl">Groups (none picked = all)</p>
-        <div class="chipset" id="groups" role="group" aria-label="Groups"></div>
+  <details class="setup" id="setup">
+    <summary><span><b>Adjectives</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings" id="adjSettings">
+      <div class="seg" role="group" aria-label="Singular or plural" data-group="number">
+        <button type="button" data-val="sg">Singular</button>
+        <button type="button" data-val="pl">Plural</button>
+        <button type="button" data-val="all">Both</button>
       </div>
-    </details>
-  </div>
-
+      <div>
+        <p class="lbl">Adjective set</p>
+        <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+      </div>
+      <details class="more">
+        <summary id="moreSummary">Groups</summary>
+        <div class="settings">
+          <p class="lbl">Groups (none picked = all)</p>
+          <div class="chipset" id="groups" role="group" aria-label="Groups"></div>
+        </div>
+      </details>
+    </div>
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
   <div class="panel" id="quiz"></div>
-  <p class="note">Adjectives follow the noun and agree with it: dar kbira, a big house. With the on both words it is a phrase, d-dar l-kbira, the big house; on the noun only it is a sentence, d-dar kbira, the house is big. machi makes it negative. Many of these adjectives are not from the book, so check them with a speaker. <a href="rules.html#gender">Agreement rules</a></p>
+  <details class="about" id="practiceHelp">
+    <summary>Lesson notes and progress</summary>
+    <p class="note">Fill in the adjective. The English says which one; the noun says which form: masculine, feminine or plural, with the article or without.</p>
+    <p class="note">Adjectives follow the noun and agree with it: dar kbira, a big house. With the on both words it is a phrase, d-dar l-kbira, the big house; on the noun only it is a sentence, d-dar kbira, the house is big. machi makes it negative. Many of these adjectives are not from the book, so check them with a speaker. <a href="rules.html#gender">Agreement rules</a></p>
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/adjectives.js"></script>
 </body>

@@ -19,26 +19,28 @@ const FRESH = 0.5;
 // is drawn from the missed ones (weight > 1.5) directly.
 // words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js),
 // and the words of the whole pool are the set whose progress is shown.
-export function quiz(root, { name, pool, render, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
+export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, noMode, modes, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
+  let attempt = '';
   let item = null, view = null, answered = false, ok = false, lastKey = '', tab = null;
 
+  const settingsBox = $('answerSettings');
+  settingsBox.innerHTML = '<div class="settings">' + (noMode ? '' : '<div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>')
+    + scriptSeg() + '</div>';
   root.innerHTML = STATS + SETBOX
-    + '<div class="settings">' + (noMode ? '' : '<div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>')
-    + scriptSeg() + '</div>'
     + '<section class="card" aria-live="polite">'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
     + '<div class="chips"><span class="chip" data-q="chip"></span><span class="gloss" data-q="gloss"></span></div>'
     + '<div class="word" data-q="word"></div><p class="ask" data-q="ask"></p>'
     + '<div class="opts" data-q="opts"></div>'
-    + '<form class="type" data-q="form" autocomplete="off" hidden><label data-q="typelbl">Type it in arabizi or Arabic script</label>'
-    + '<input type="text" data-q="answer" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'
+    + '<form class="type" data-q="form" autocomplete="off" hidden><label for="response" data-q="typelbl">Type it in arabizi or Arabic script</label>'
+    + '<input type="text" id="response" dir="auto" data-q="answer" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'
     + '<button class="btn" type="submit" data-q="check">Check</button></form>'
-    + '<div class="fb" data-q="fb" hidden></div><div data-q="after" hidden></div>'
-    + '<button class="btn" type="button" data-q="next" hidden>Next</button></div></section>'
-    + '<div class="foot"><p class="note">Missed answers come back more often. Progress is saved in this browser only. Typed answers ignore schwa (e), doubled letters and spaces, and accept the book letters š x ġ ع н.</p>'
+    + '<div class="fb" data-q="fb" hidden></div>'
+    + '<button class="btn" type="button" data-q="next" hidden>Next →</button><div data-q="after" hidden></div></div></section>';
+  $('progressHelp').innerHTML = '<div class="foot"><p class="note">Missed answers come back more often. Progress is saved in this browser only. Typed Darija answers ignore schwa (e), doubled letters and spaces, and accept the book letters š x ġ ع н.</p>'
     + '<button class="btn ghost" type="button" data-q="reset">Reset progress for this drill</button></div>';
 
   const q = k => root.querySelector('[data-q="' + k + '"]');
@@ -115,8 +117,19 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
   function draw() {
     q('main').hidden = !item;
     q('empty').hidden = !!item;
-    if (!item) { stats(); return; }
+    const labels = describe().filter(Boolean);
+    if (!noMode) labels.push(prefs.mode === 'type' ? 'Type' : modes?.[0] || 'Choose');
+    labels.push({ latin: 'Latin', arabic: 'عربي', both: 'Both scripts' }[prefs.script]);
+    $('selection').textContent = labels.join(' · ');
+    $('done').disabled = !item;
+    $('done').textContent = item ? 'Done' : 'No matches. Adjust your filters';
+    if (!item) {
+      $('setup').open = true;
+      stats();
+      return;
+    }
     view = render(item);
+    q('ask').hidden = !view.ask.lat && !view.ask.en && !view.ask.ar;
     q('chip').innerHTML = view.chip || '';
     q('chip').className = 'chip' + (view.chipCls ? ' ' + view.chipCls : '');
     q('gloss').textContent = view.gloss || '';
@@ -139,6 +152,7 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
     item = forced || pick();
     answered = false;
     tab = null;
+    attempt = '';
     lastKey = item ? item.key : '';
     q('fb').hidden = true; q('after').hidden = true; q('next').hidden = true;
     draw();
@@ -243,12 +257,13 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
     stats();
   }
 
-  function result(good) {
+  function result(good, reveal = true) {
     ok = good;
     const fb = q('fb');
     fb.className = 'fb ' + (good ? 'good' : 'bad');
-    const whyContent = view.whyHtml || (view.why ? esc(view.why) : '');
-    fb.innerHTML = '<strong>' + (good ? 'Correct' : 'Not quite. It is:') + '</strong>'
+    const tip = !good && view.explain?.(attempt);
+    const whyContent = tip ? esc(tip) : view.whyHtml || (view.why ? esc(view.why) : '');
+    fb.innerHTML = '<strong>' + (good ? 'Correct' : 'Correct answer') + '</strong>'
       + '<div class="ans">' + show(view.answer.lat, view.answer.ar) + '</div>'
       + (whyContent ? '<div class="why">' + whyContent + '</div>' : '');
     fb.hidden = false;
@@ -269,7 +284,12 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
     box.hidden = !after.length;
     const nb = q('next');
     nb.hidden = false;
-    setTimeout(() => { try { nb.focus({ preventScroll: true }); } catch (e) { /* ignore */ } }, 0);
+    if (reveal) {
+      nb.focus({ preventScroll: true });
+      if (nb.getBoundingClientRect().bottom > window.innerHeight - 12) {
+        nb.scrollIntoView({ block: 'nearest' });
+      }
+    }
   }
 
   function choose(btn, good) {
@@ -279,6 +299,7 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
       b.disabled = true;
       if (b.dataset.ok === '1') b.classList.add('right');
     });
+    attempt = btn.dataset.lat;
     if (!good) btn.classList.add('wrong');
     grade(good); result(good);
   }
@@ -286,7 +307,8 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
   q('form').addEventListener('submit', e => {
     e.preventDefault();
     if (answered) return;
-    const val = norm(q('answer').value);
+    attempt = q('answer').value.trim();
+    const val = norm(attempt);
     if (!val) return;
     answered = true;
     const good = [view.answer.lat, view.answer.ar, ...(view.accept || [])].some(c => (view.exact ? c === q('answer').value.trim() : norm(c) === val));
@@ -295,6 +317,7 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
   });
   q('next').addEventListener('click', () => {
     next();
+    if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start' });
     if (prefs.mode === 'type' && !noMode) { try { q('answer').focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
   });
 
@@ -318,7 +341,10 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
   }, { passive: true });
   card.addEventListener('touchcancel', () => { sw = null; }, { passive: true });
 
-  const settingsBox = root.querySelector('.settings');
+  $('done').onclick = () => {
+    $('setup').open = false;
+    $('setup').querySelector('summary').focus();
+  };
   bindSeg(settingsBox, prefs, k => {
     prefs.save();
     document.body.dataset.script = prefs.script;
@@ -326,15 +352,15 @@ export function quiz(root, { name, pool, render, words = () => [], onSettings, t
       if (!answered) return next(item);
       draw();
       root.querySelectorAll('.opt').forEach(b => { b.innerHTML = show(b.dataset.lat, b.dataset.ar); });
-      result(ok);
+      result(ok, false);
     } else next();
     if (onSettings) onSettings(k);
   });
   document.body.dataset.script = prefs.script;
 
   let armed = null;
-  q('reset').addEventListener('click', () => {
-    const b = q('reset');
+  $('progressHelp').querySelector('button').addEventListener('click', e => {
+    const b = e.currentTarget;
     if (!armed) {
       b.textContent = 'Tap again to erase this drill’s history';
       armed = setTimeout(() => { armed = null; b.textContent = 'Reset progress for this drill'; }, 4000);

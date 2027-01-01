@@ -32,6 +32,7 @@ def test_average_follows_the_filters(browser, base_url):
     stats = {"verbs/mcha": {"match": [9, 10], "verbs": [0, 50]}, "verbs/ja": {"match": [1, 2]}, "verbs/kla": {"match": [0, 1]}}
     page = match_page(ctx, base_url, stats)
     assert text(page).startswith("This set: 47% average · 3 of ")  # (90 + 50 + 0) / 3
+    page.click("#setup > summary")
     page.click("details.more:has(#topics) > summary")
     page.click('#topics button:has-text("Moving around")')
     n = page.locator('#topics button:has-text("Moving around") small').inner_text()
@@ -69,6 +70,7 @@ def test_hidden_without_words(browser, base_url):
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(f"{base_url}/prepositions.html", wait_until="networkidle")
     assert page.locator('[data-q="set"]').is_visible()
+    page.click("#setup > summary")
     page.click('.module[data-id="idioms"]')
     assert page.locator('[data-q="set"]').is_hidden()
     ctx.close()
@@ -107,6 +109,7 @@ def test_new_words_come_up_despite_misses(browser, base_url, name):
     page = ctx.new_page()
     page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
     page.goto(f"{base_url}/{name}.html", wait_until="networkidle")
+    page.click("#setup > summary")
     modules = page.locator(".module")
     for i in range(max(1, modules.count())):
         if modules.count():

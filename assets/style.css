@@ -236,3 +236,51 @@ input:disabled{opacity:.75}
 .setlist .row .p a{display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:0 10px; font-weight:700; text-decoration:none}
 .setlist .row .ar{font-size:1.2rem}
 .setlist .row .f{flex:none}
+
+/* Practice */
+.setup{border:1px solid var(--line); border-radius:14px; background:var(--surface); padding:0 14px}
+.setup>summary{position:relative; padding:12px 0; cursor:pointer; list-style:none}
+.setup>summary b{display:block; padding-right:95px}
+.setup .edit{position:absolute; right:0; top:12px}
+#practiceHelp .foot{padding-bottom:14px}
+[data-q="next"]{scroll-margin-bottom:16px}
+.setup>summary::-webkit-details-marker{display:none}
+.setup>summary b{font:700 1.12rem var(--display)}
+#selection{display:block; color:var(--muted); font-size:.85rem; margin-top:2px}
+.edit{display:flex; align-items:center; gap:8px; color:var(--accent); font-weight:700; font-size:.9rem}
+.edit::after{content:""; width:6px; height:6px; border:solid currentColor; border-width:0 2px 2px 0; transform:rotate(45deg)}
+.setup[open] .edit::after{transform:rotate(225deg)}
+.setup>#answerSettings,.setup>.settings,.setup>#done{margin-bottom:12px}
+.setup .seg,.setup details.more{background:var(--bg)}
+.setup .seg button{padding-inline:6px}
+#done:disabled{background:var(--hi); color:var(--fg); cursor:default}
+.drill .panel{display:grid; gap:12px; grid-template-columns:minmax(0,1fr)}
+.drill .stats{gap:4px 12px; padding-inline:4px}
+.drill [data-s="pool"]{margin-left:auto}
+.drill .word:not(.sentence),.drill .opt,.drill .ans{display:flex; align-items:center; justify-content:space-between; flex-flow:row wrap; gap:2px 12px}
+.drill :is(.word,.opt,.ans) .ar{margin-left:auto}
+.drill .chip .ar{margin-left:8px}
+.drill .opt:not(:disabled){background:var(--bg)}
+.drill .opt{overflow-wrap:anywhere}
+.drill .opt .ar{color:var(--fg); font-weight:500}
+.drill .opt:not(:disabled):is(:hover,:focus-visible){border-color:var(--accent); background:var(--hi)}
+.drill .fb.bad strong{color:#ff9987}
+.card{scroll-margin-top:12px}
+@media(max-width:480px){
+  .drill [data-s="pool"]{display:none}
+  .drill .card{padding:14px; gap:10px}
+  .drill .opt{padding:8px 10px}
+}
+
+#practiceHelp .prose{margin-bottom:16px}
+#practiceHelp .prose p{margin:0}
+.drill .seg{grid-auto-columns:minmax(0,1fr)}
+.drill .seg[data-group="kind"]:has(button:nth-child(5)){grid-auto-columns:minmax(max-content,1fr)}
+.drill .seg button{white-space:normal; overflow-wrap:anywhere}
+.drill .range{grid-template-columns:minmax(0,1fr) 5rem}
+.drill .range input{min-width:0}
+.drill .word,.drill .ask,.drill .ans,.drill .why{overflow-wrap:anywhere}
+.drill .opts{grid-template-columns:minmax(0,1fr)}
+.drill .module{gap:9px; padding:10px}
+.drill .module .t{overflow-wrap:anywhere}
+.drill #dir{grid-auto-columns:2fr 2fr 1fr}

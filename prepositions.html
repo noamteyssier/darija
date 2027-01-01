@@ -15,20 +15,30 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-  <p class="lead">Four modules for Darija prepositions. Stay on one until it feels easy, then move on.</p>
-  <div class="modules" id="modules" role="group" aria-label="Modules"></div>
-  <div class="card" id="intro"><div class="prose" id="introText"></div></div>
-  <details class="more" id="pronBox">
-    <summary id="pronSummary">Pronouns (7 of 7)</summary>
+  <details class="setup" id="setup">
+    <summary><span><b>Prepositions</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
     <div class="settings">
-      <div class="chipset" id="prons" role="group" aria-label="Pronouns"></div>
-      <button class="btn ghost" type="button" id="pronAll">Select all</button>
+      <div class="modules" id="modules" role="group" aria-label="Modules"></div>
+      <details class="more" id="pronBox">
+        <summary id="pronSummary">Pronouns (7 of 7)</summary>
+        <div class="settings">
+          <div class="chipset" id="prons" role="group" aria-label="Pronouns"></div>
+          <button class="btn ghost" type="button" id="pronAll">Select all</button>
+        </div>
+      </details>
     </div>
+    <button class="btn" type="button" id="done">Done</button>
   </details>
   <div class="panel" id="quiz"></div>
+  <details class="about" id="practiceHelp">
+    <summary>Lesson notes and progress</summary>
+    <div class="prose" id="introText"></div>
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/prepositions.js"></script>
 </body>

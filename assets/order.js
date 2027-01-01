@@ -98,7 +98,9 @@ function render({ r }) {
 }
 
 const q = quiz($('quiz'), {
-  name: 'order', pool, render, words: ({ r }) => [DICT[r[3]] + '/' + r[4]], retry: 0.25, modes: ['Tiles', 'Type'],
+  name: 'order',
+  describe: () => [...$('orderSettings').querySelectorAll('.seg [aria-pressed=true]')].map(b => b.textContent),
+   pool, render, words: ({ r }) => [DICT[r[3]] + '/' + r[4]], retry: 0.25, modes: ['Tiles', 'Type'],
 });
 
 function chip(label, n, on, onClick) {

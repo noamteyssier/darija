@@ -15,31 +15,39 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-
-  <div class="settings" id="numSettings">
-    <div class="seg" role="group" aria-label="Direction" data-group="dir">
-      <button type="button" data-val="en-ar">English → Darija</button>
-      <button type="button" data-val="ar-en">Darija → English</button>
-    </div>
-    <div class="seg" role="group" aria-label="Kind" data-group="kind">
-      <button type="button" data-val="whole">Numbers</button>
-      <button type="button" data-val="fractions">Fractions</button>
-    </div>
-    <div id="rangeBox">
-      <p class="lbl">Range (0 to 10,000)</p>
-      <div class="range">
-        <input type="range" id="loS" min="0" max="401" aria-label="Lowest number">
-        <input type="number" id="loN" min="0" max="10000" inputmode="numeric" aria-label="Lowest number">
-        <input type="range" id="hiS" min="0" max="401" aria-label="Highest number">
-        <input type="number" id="hiN" min="0" max="10000" inputmode="numeric" aria-label="Highest number">
+  <details class="setup" id="setup">
+    <summary><span><b>Numbers</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings" id="numSettings">
+      <div class="seg" role="group" aria-label="Direction" data-group="dir">
+        <button type="button" data-val="en-ar">English → Darija</button>
+        <button type="button" data-val="ar-en">Darija → English</button>
+      </div>
+      <div class="seg" role="group" aria-label="Kind" data-group="kind">
+        <button type="button" data-val="whole">Numbers</button>
+        <button type="button" data-val="fractions">Fractions</button>
+      </div>
+      <div id="rangeBox">
+        <p class="lbl">Range (0 to 10,000)</p>
+        <div class="range">
+          <input type="range" id="loS" min="0" max="401" aria-label="Lowest number">
+          <input type="number" id="loN" min="0" max="10000" inputmode="numeric" aria-label="Lowest number">
+          <input type="range" id="hiS" min="0" max="401" aria-label="Highest number">
+          <input type="number" id="hiN" min="0" max="10000" inputmode="numeric" aria-label="Highest number">
+        </div>
       </div>
     </div>
-  </div>
-
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
   <div class="panel" id="quiz"></div>
+  <details class="about" id="practiceHelp">
+    <summary>Practice and progress</summary>
+
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/numbers.js"></script>
 </body>

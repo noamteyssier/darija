@@ -301,6 +301,7 @@ function start() {
   q = quiz($('quiz'), {
     name: 'preps-' + st.module,
     pool: () => (cache ||= m.pool()),
+    describe: () => [m.title, hasPronFilter() && st.prons.length < PREP_PRONS.length && st.prons.length + ' pronouns'],
     render: m.render,
     traits: m.traits,
     words: m.words,

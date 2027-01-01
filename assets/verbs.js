@@ -1,4 +1,4 @@
-import { $, PRON, prefs, header, load, bindSeg, esc, shuffle } from './common.js';
+import { $, PRON, prefs, norm, header, load, bindSeg, esc, shuffle } from './common.js';
 import { quiz, formTable } from './quiz.js';
 import { loadVerbs, loadExamples, exampleTable, TENSE, isStrong, glossOf, negate, halfNegations } from './verbs-data.js';
 
@@ -32,14 +32,17 @@ function render({ v, t, i, neg }) {
   const f = v[t];
   const other = t === 'pres' ? 'past' : 'pres';
   const forms = (x, tt) => x.lat.map((lat, j) => ({ lat, ar: x.ar[j] })).map(o => (neg ? negate(o, tt) : o));
-  let options = [...shuffle(forms(f, t)), ...shuffle(forms(v[other], other))];
-  const full = neg ? forms(f, t) : null;
-  const answer = neg ? full[i] : { lat: f.lat[i], ar: f.ar[i] };
+  const full = forms(f, t);
+  const alternate = forms(v[other], other);
+  let options = [...shuffle([...full]), ...shuffle([...alternate])];
+  const answer = full[i];
   // Contracted future (ghankteb): the same slot, with or without negation.
   const accept = t === 'fut' ? [{ lat: f.lat[i].replace(/^ghadi /, 'gha'), ar: f.ar[i].replace(/^غادي /, 'غا') }] : [];
   const accepted = neg ? accept.map(a => negate(a, 'pres')) : accept;
   // Negative drills lead with the half-negations, the likeliest mix-ups.
-  if (neg) options = [...halfNegations({ lat: f.lat[i], ar: f.ar[i] }, t), ...options];
+  const base = { lat: f.lat[i], ar: f.ar[i] };
+  const partial = neg ? halfNegations(base, t) : [];
+  options = [...partial, ...options];
   const tag = neg ? ' · negative' : '';
   return {
     chipCls: 'tense-' + t,
@@ -51,6 +54,19 @@ function render({ v, t, i, neg }) {
     options: options.filter(o => o.lat !== answer.lat),
     accept: accepted.flatMap(a => [a.lat, a.ar]),
     why: v.note,
+    explain(attempt) {
+      const matches = x => [x.lat, x.ar].some(s => norm(s) === norm(attempt));
+      if (neg && matches(partial[0])) return t === 'fut'
+        ? 'Keep ma and add -ch to ghadi. The verb that follows stays the same.'
+        : 'You have ma at the start. Add -ch at the end of the verb.';
+      if (neg && matches(partial[1])) return 'You have the -ch ending. Add ma at the start.';
+      if (neg && matches(base)) return t === 'fut'
+        ? 'For the negative future, change ghadi to ma ghadich.'
+        : 'Make this negative by putting ma before the verb and -ch at the end.';
+      const people = PRON.filter((_, j) => matches(full[j])).map(p => p.lat);
+      if (people.length) return `That form goes with ${people.join(' or ')}. Here you need ${PRON[i].lat} (${PRON[i].en}).`;
+      if (alternate.some(matches)) return `That’s a ${TENSE[other].label.toLowerCase()} form. Use the ${TENSE[t].label.toLowerCase()} for ${PRON[i].lat}.`;
+    },
     after: good => {
       const conj = neg
         ? formTable(v.lat + ' · ' + TENSE[t].label.toLowerCase() + ' · negative', PRON.map(p => p.lat), full.map(o => o.lat), full.map(o => o.ar), i)
@@ -61,7 +77,17 @@ function render({ v, t, i, neg }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'verbs', pool, render, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.i, 't' + c.t, 'k' + c.v.kind, 'n' + (c.neg ? 1 : 0)] });
+function describe() {
+  const levels = set.levels.map(l => data.levels[l]);
+  if (set.starred) levels.push('Starred');
+  const labels = [levels.join(' + ') || 'No verbs selected', TENSE[set.tense]?.label || 'All tenses'];
+  if (set.polarity !== 'all') labels.push(set.polarity === 'neg' ? 'Negative' : 'Positive');
+  if (set.prons.length < PRON.length) labels.push(set.prons.map(i => PRON[i].lat).join(', '));
+  if (set.topics.length || set.vtype !== 'all') labels.push('Filtered');
+  return labels;
+}
+
+const q = quiz($('quiz'), { name: 'verbs', pool, render, describe, words: c => ['verbs/' + c.v.id], traits: c => ['p' + c.i, 't' + c.t, 'k' + c.v.kind, 'n' + (c.neg ? 1 : 0)] });
 
 function counts(pred) { return VERBS.filter(pred).length; }
 function chip(label, n, on, onClick) {

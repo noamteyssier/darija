@@ -49,7 +49,9 @@ function render({ n, f }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'numbers', pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []), noMode: true });
+const q = quiz($('quiz'), { name: 'numbers',
+  describe: () => [set.kind === 'fractions' ? 'Fractions' : set.min + '–' + set.max, set.dir === 'en-ar' ? 'English → Darija' : 'Darija → English'],
+   pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []), noMode: true });
 bindSeg($('numSettings'), set, () => { set.save(); cache = null; $('rangeBox').hidden = set.kind === 'fractions'; q.next(); });
 
 // Sliders are logarithmic (with 0 at the far left) so 10-20 is as easy to set as 100-5000; the boxes take exact values.

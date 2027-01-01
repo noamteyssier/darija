@@ -15,37 +15,44 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="drill">
 <div class="wrap">
   <header id="top"></header>
-  <p class="lead">Build the Darija sentence from the English: tap the words in order. One word is extra, usually the verb in the wrong person, so check the form as well as the order.</p>
-
-  <div class="settings" id="orderSettings">
-    <div class="seg" role="group" aria-label="Sentences" data-group="kind">
-      <button type="button" data-val="v">Verbs</button>
-      <button type="button" data-val="p">Prepositions</button>
-      <button type="button" data-val="w">Time &amp; place</button>
-      <button type="button" data-val="q">Questions</button>
-      <button type="button" data-val="all">All</button>
+  <details class="setup" id="setup">
+    <summary><span><b>Word order</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings" id="orderSettings">
+      <div class="seg" role="group" aria-label="Sentences" data-group="kind">
+        <button type="button" data-val="v">Verbs</button>
+        <button type="button" data-val="p">Prepositions</button>
+        <button type="button" data-val="w">Time &amp; place</button>
+        <button type="button" data-val="q">Questions</button>
+        <button type="button" data-val="all">All</button>
+      </div>
+      <div class="seg" role="group" aria-label="Length" data-group="len">
+        <button type="button" data-val="short">3–4 words</button>
+        <button type="button" data-val="medium">5–6</button>
+        <button type="button" data-val="long">7+</button>
+        <button type="button" data-val="all">Any</button>
+      </div>
+      <div class="seg" role="group" aria-label="Extra word" data-group="extra">
+        <button type="button" data-val="on">Extra word</button>
+        <button type="button" data-val="off">No extra</button>
+      </div>
+      <div id="levelsBox">
+        <p class="lbl">Verb set</p>
+        <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
+      </div>
     </div>
-    <div class="seg" role="group" aria-label="Length" data-group="len">
-      <button type="button" data-val="short">3–4 words</button>
-      <button type="button" data-val="medium">5–6</button>
-      <button type="button" data-val="long">7+</button>
-      <button type="button" data-val="all">Any</button>
-    </div>
-    <div class="seg" role="group" aria-label="Extra word" data-group="extra">
-      <button type="button" data-val="on">Extra word</button>
-      <button type="button" data-val="off">No extra</button>
-    </div>
-    <div id="levelsBox">
-      <p class="lbl">Verb set</p>
-      <div class="chipset" id="levels" role="group" aria-label="Levels"></div>
-    </div>
-  </div>
-
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
   <div class="panel" id="quiz"></div>
-  <p class="note">Sentences come from the site's examples, written by Claude, so check them with a speaker. In Arabic script the tiles are the Arabic words, which are sometimes joined differently (فالمغرب for f l-mghrib).</p>
+  <details class="about" id="practiceHelp">
+    <summary>Lesson notes and progress</summary>
+    <p class="note">Build the Darija sentence from the English: tap the words in order. One word is extra, usually the verb in the wrong person, so check the form as well as the order.</p>
+    <p class="note">Sentences come from the site's examples, written by Claude, so check them with a speaker. In Arabic script the tiles are the Arabic words, which are sometimes joined differently (فالمغرب for f l-mghrib).</p>
+    <div id="progressHelp"></div>
+  </details>
 </div>
 <script type="module" src="assets/order.js"></script>
 </body>
