@@ -63,7 +63,7 @@ export function clock(h, m) {
   };
 }
 
-// darija:numbers.savedMisses = { version: 1, items: [{ key: '42|en-ar', ms: 1750 },
+// darija:numbers.savedMisses = { version: 1, items: [{ key: '42|en-ar', ms: 1750, style: 'choose/both' },
 // { key: 'f|1/2|ar-en' }] }. Endless answers have no time. The key holds the
 // full value and direction. Resolve fractions against the current vocabulary.
 export function savedNumbers(saved) {
@@ -84,7 +84,9 @@ export function savedNumbers(saved) {
       item.n = Number(parts[0]);
     }
     const ms = Number.isSafeInteger(row.ms) && row.ms >= 0 ? row.ms : undefined;
-    entries.push({ item, ms, good: false });
+    const style = typeof row.style === 'string' && /^(choose|type)\/(both|latin|arabic)$/.test(row.style)
+      ? row.style : undefined;
+    entries.push({ item, ms, style, good: false });
     seen.add(key);
     if (entries.length === 20) break;
   }

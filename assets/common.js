@@ -360,7 +360,7 @@ export function duration(ms) {
 // Older reviews only saved the previous time, so leave their results unclassified.
 function reviewResults(rows) {
   const missed = rows.filter(r => r.previousGood === false);
-  const correct = rows.filter(r => r.previousGood === true);
+  const correct = rows.filter(r => r.previousGood === true && r.previous != null);
   const results = [];
   if (missed.length) results.push(['Mistakes corrected', missed.filter(r => r.good).length, missed.length]);
   if (correct.length) {

@@ -15,7 +15,7 @@ def page(base_url):
         p.evaluate("""() => {
           localStorage['darija:numbers-set'] = JSON.stringify({min:1, max:1, dir:'en-ar'});
           localStorage['darija:numbers'] = JSON.stringify({savedMisses:{version:1, items:[
-            {key:'stale'}, {key:'f|1/2|ar-en', ms:2300}, {key:'42|en-ar'},
+            {key:'stale'}, {key:'f|1/2|ar-en', ms:2300, style:'choose/both'}, {key:'42|en-ar'},
             ...[2,3,4,5].map(n => ({key:n+'|en-ar'}))
           ]}});
         }""")
@@ -76,3 +76,16 @@ def test_leave_and_finish(page):
     page.reload()
     page.wait_for_selector(".opt")
     assert page.locator("#saved-mistakes").is_hidden()
+
+
+def test_switch_to_type_retains_correction_without_comparing_times(page):
+    page.click("#setup > summary")
+    page.click('[data-group="mode"] [data-val="type"]')
+    page.click("#done")
+    page.click("#saved-mistakes")
+    page.fill("#response", "1/2")
+    page.press("#response", "Enter")
+    assert "was" not in page.inner_text('[data-q="duration"]')
+    data = record(page)
+    assert data["all"] == [1, 1]
+    assert len(data["savedMisses"]["items"]) == 5

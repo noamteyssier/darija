@@ -159,6 +159,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   document.addEventListener('visibilitychange', syncClock, { signal });
   $('setup').addEventListener('toggle', syncClock, { signal });
 
+  const answerStyle = () => prefs.mode + '/' + prefs.script;
+
   function recordTime(good) {
     syncClock(); // All answer paths set answered before grading.
     const word = q('word').querySelector('.lat')?.textContent || q('word').textContent;
@@ -167,12 +169,13 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(elapsed), good };
     const previous = review?.[completed];
     if (previous) {
-      row.previous = previous.ms;
+      // Changing input mode or script makes the times hard to compare.
+      if (previous.style === answerStyle()) row.previous = previous.ms;
       row.previousGood = previous.good;
     }
     times.push(row);
     // Keep the question itself in memory only. A miss takes priority if a small set repeats.
-    const entry = { item, ms: row.ms, good };
+    const entry = { item, ms: row.ms, style: answerStyle(), good };
     if (!good) {
       misses.set(item.key, entry);
       slowest.delete(item.key);
@@ -418,7 +421,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       if (good) right++;
       updateRound();
     }
-    remember?.(saved, item, good, times.at(-1)?.ms);
+    remember?.(saved, item, good, times.at(-1)?.ms, answerStyle());
     updateRevisit();
     if (traits) {
       for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }

@@ -60,11 +60,11 @@ function renderWhole(n, dir) {
   };
 }
 
-function remember(saved, question, good, ms) {
+function remember(saved, question, good, ms, style) {
   const items = savedNumbers(saved)
     .filter(({ item }) => item.key !== question.key)
-    .map(({ item, ms }) => ({ key: item.key, ms }));
-  if (!good) items.unshift({ key: question.key, ms });
+    .map(({ item, ms, style }) => ({ key: item.key, ms, style }));
+  if (!good) items.unshift({ key: question.key, ms, style: ms == null ? undefined : style });
   saved.savedMisses = { version: 1, items: items.slice(0, 20) };
 }
 

@@ -71,7 +71,7 @@ def test_misses_move_to_front_and_expire(page, base_url):
     page.wait_for_selector(".opt")
     page.evaluate("ms += 1234")
     page.locator('.opt[data-ok="0"]').first.click()
-    repeated = {"key": "42|en-ar", "ms": 1234}
+    repeated = {"key": "42|en-ar", "ms": 1234, "style": "choose/both"}
     assert saved(page)["savedMisses"]["items"] == [repeated, *other]
 
     page.evaluate("localStorage['darija:numbers-set'] = JSON.stringify({min: 43, max: 43})")
@@ -79,7 +79,7 @@ def test_misses_move_to_front_and_expire(page, base_url):
     page.wait_for_selector(".opt")
     page.evaluate("ms += 567")
     page.locator('.opt[data-ok="0"]').first.click()
-    new = {"key": "43|en-ar", "ms": 567}
+    new = {"key": "43|en-ar", "ms": 567, "style": "choose/both"}
     assert saved(page)["savedMisses"]["items"] == [new, repeated, *other[:-1]]
     page.click('[data-q="next"]')
     page.click('.opt[data-ok="1"]')
