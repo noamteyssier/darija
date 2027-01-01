@@ -48,20 +48,57 @@ export function matchesTyped(view, attempt) {
   });
 }
 
+// One drill's saved state. The mixed round opens the record of every drill it draws from.
+export const openRecord = name => load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
+const w1 = (m, k) => (typeof m[k] === 'number' ? m[k] : 1);
+// Here d is a drill: { name, saved, words, traits, retry }.
+const weigh = (d, c) => (d.traits ? Math.sqrt(d.traits(c).reduce((a, t) => a * w1(d.saved.traits, t), 1)) : w1(d.saved.weights, c.key));
+
+// Items with a word that has not come up in this drill. Where no item stands for a dictionary word (idioms), the items themselves.
+function unseen(d, cs) {
+  if (cs.some(c => d.words(c).length)) return cs.filter(c => d.words(c).some(w => !tally(w, d.name)[1]));
+  return d.traits ? [] : cs.filter(c => !(c.key in d.saved.weights));
+}
+
+export function weighted(xs, weight) {
+  const ws = xs.map(weight);
+  let r = Math.random() * ws.reduce((a, b) => a + b, 0);
+  return xs[ws.findIndex(w => (r -= w) <= 0)] ?? xs.at(-1);
+}
+
+// The next item from cs: a missed one, a new one, or any by weight.
+export function pickFrom(d, cs) {
+  const missed = Math.random() < (d.retry || 0) ? cs.filter(c => weigh(d, c) > 1.5) : [];
+  if (missed.length) cs = missed;
+  else if (Math.random() < FRESH) { const fresh = unseen(d, cs); if (fresh.length) cs = fresh; }
+  return weighted(cs, c => weigh(d, c));
+}
+
 // Only one drill runs on a page. Module switches replace the active clock.
 let clockListeners;
-export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, remember, revisit, retry = 0 }) {
-  const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
+// A mixed round passes build(size) instead of pool: it returns the round's items, { key, from, of }, where from is the drill
+// an item belongs to and of is that drill's own item. Answers then count for that drill, and the round for this one.
+// size holds the round length (roundSize) and sizes lists the lengths offered.
+export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, remember, revisit, retry = 0, build, size = prefs, sizes = ['5', '10', '25', '0'] }) {
+  const saved = openRecord(name);
+  const self = { name, saved, render, words, traits, remember, retry };
+  const drill = () => item.from || self;
+  const own = () => item.of || item;
   const sess = { streak: 0 };
-  const day = () => history.days[today()]?.[name] || [0, 0];
+  const day = () => {
+    const d = history.days[today()] || {};
+    return build ? Object.values(d).reduce(([r, t], [a, b]) => [r + a, t + b], [0, 0]) : d[name] || [0, 0];
+  };
   let attempt = '';
   let item = null, view = null, answered = false, ok = false, lastKey = '', tab = null;
 
+  // Resetting a mixed round leaves the progress of the drills it drew from.
+  const RESET = build ? 'Reset mixed round results' : 'Reset progress for this drill';
   const settingsBox = $('answerSettings');
-  settingsBox.innerHTML = '<div class="settings"><div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>'
+  settingsBox.innerHTML = '<div class="settings"><div data-q="style" style="display:contents"><div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>'
     + scriptSeg()
-    + '<div><p class="lbl">Questions per round</p><div class="seg" role="group" aria-label="Questions per round" data-group="roundSize">'
-    + ['5', '10', '25', '0'].map(n => '<button type="button" data-val="' + n + '">' + (n === '0' ? 'Endless' : n) + '</button>').join('')
+    + '</div><div data-q="size"><p class="lbl">Questions per round</p><div class="seg" role="group" aria-label="Questions per round" data-group="roundSize">'
+    + sizes.map(n => '<button type="button" data-val="' + n + '">' + (n === '0' ? 'Endless' : n) + '</button>').join('')
     + '</div></div><p class="note">Changing the set or round length starts a new round. Answer times exclude time in Settings and in background tabs.</p></div>';
   root.innerHTML = STATS + SETBOX
     + '<section class="card" aria-live="polite">'
@@ -80,15 +117,15 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     + '<div class="fb" data-q="fb" hidden></div>'
     + '<button class="btn" type="button" data-q="next" hidden>Next →</button><div data-q="after" hidden></div></div></section>';
   $('progressHelp').innerHTML = '<div class="foot"><p class="note">Missed answers come back more often. Progress is saved in this browser only. Typed Darija answers ignore schwa (e), doubled letters and spaces, and accept the book letters š x ġ ع н.</p>'
-    + '<button class="btn ghost" type="button" data-q="reset">Reset progress for this drill</button></div>';
+    + '<button class="btn ghost" type="button" data-q="reset">' + RESET + '</button></div>';
 
   const q = k => root.querySelector('[data-q="' + k + '"]');
   const s = k => root.querySelector('[data-s="' + k + '"]');
   // view.plain: lat is a plain English string, shown as is in every script setting.
   const show = (lat, ar) => (view.plain ? '<span class="lat">' + esc(lat) + '</span>' : disp(lat, ar));
-  const w1 = (m, k) => (typeof m[k] === 'number' ? m[k] : 1);
   // With traits, "Weak" counts weak traits (pronouns, tenses, verb types) in the set, not items.
-  const weight = c => (traits ? Math.sqrt(traits(c).reduce((a, t) => a * w1(saved.traits, t), 1)) : w1(saved.weights, c.key));
+  const weight = c => weigh(self, c);
+  for (const el of [s('weak').parentElement, s('all').parentElement, s('pool')]) el.hidden = !!build;
 
   // A trait is weak when it is high and clearly above the rest of its kind (the first letter of its name),
   // so a weak pronoun that drags every tense up with it does not flag all the tenses too.
@@ -102,7 +139,6 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   }
 
   function stats() {
-    const p = pool();
     const [r, t] = day();
     s('right').textContent = r;
     s('total').textContent = t;
@@ -110,6 +146,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     s('acc').textContent = saved.all[1] ? Math.round(100 * saved.all[0] / saved.all[1]) + '%' : '–';
     s('streak').textContent = sess.streak;
     s('best').textContent = saved.best;
+    if (build) return; // no single set to sum up
+    const p = pool();
     s('weak').textContent = traits
       ? weakTraits(p)
       : p.filter(c => weight(c) > 1.5).length;
@@ -134,14 +172,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('setlist').innerHTML = setList(name, setWords);
   });
 
-  // Items with a word that has not come up in this drill. Where no item stands for a dictionary word (idioms), the items themselves.
-  function unseen(cs) {
-    if (cs.some(c => words(c).length)) return cs.filter(c => words(c).some(w => !tally(w, name)[1]));
-    return traits ? [] : cs.filter(c => !(c.key in saved.weights));
-  }
-
   // Rounds are local to the current set. Every answer still goes through grade().
-  let limit, review, completed, right;
+  let limit, review, queue, completed, right;
   const misses = new Map();
   const seen = new Set();
   const slowest = new Map();
@@ -178,7 +210,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     syncClock(); // All answer paths set answered before grading.
     const word = q('word').querySelector('.lat')?.textContent || q('word').textContent;
     const prompt = [word, view.ask.lat || view.ask.en].filter(Boolean);
-    if (name === 'verbs') prompt.push(q('chip').firstChild.textContent);
+    if (drill().name === 'verbs') prompt.push(q('chip').firstChild.textContent);
     const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(clock.ms + aside.ms), good };
     const previous = review?.[completed];
     if (previous) {
@@ -201,10 +233,11 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     }
   }
 
-  function startRound(queue = null) {
+  function startRound(retries = null) {
     times.length = 0;
-    review = queue;
-    limit = review ? review.length : Number(prefs.roundSize);
+    review = retries;
+    queue = review ? review.map(r => r.item) : build?.(Number(size.roundSize));
+    limit = queue ? queue.length : Number(size.roundSize);
     completed = right = 0;
     misses.clear();
     slowest.clear();
@@ -234,7 +267,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   function updateRound() {
     q('round').hidden = !limit || !item;
     if (!limit || !item) return;
-    q('step').textContent = (review ? 'Review ' : 'Question ') + (completed + (answered ? 0 : 1)) + ' of ' + limit;
+    q('step').textContent = (review ? 'Review ' : 'Question ') + (completed + (answered ? 0 : 1)) + ' of ' + limit + (item.from ? ' · ' + item.from.label.split(' · ')[0] : '');
     q('meter').max = limit;
     q('meter').value = completed;
   }
@@ -284,7 +317,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   }
 
   function pick() {
-    if (review) return review[completed].item;
+    if (queue) return queue[completed] || null;
     let cs = pool().filter(c => c.key !== lastKey);
     if (!cs.length) return pool()[0] || null;
     if (limit) {
@@ -292,14 +325,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       if (remaining.length) cs = remaining;
       else seen.clear();
     }
-    const missed = Math.random() < retry ? cs.filter(c => weight(c) > 1.5) : [];
-    if (missed.length) cs = missed;
-    else if (Math.random() < FRESH) { const fresh = unseen(cs); if (fresh.length) cs = fresh; }
-    let total = 0;
-    cs.forEach(c => { total += weight(c); });
-    let r = Math.random() * total;
-    for (const c of cs) { r -= weight(c); if (r <= 0) return c; }
-    return cs[cs.length - 1];
+    return pickFrom(self, cs);
   }
 
   function updateSelection() {
@@ -320,7 +346,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       stats();
       return;
     }
-    view = render(item);
+    view = drill().render(own());
     q('ask').hidden = !view.ask.lat && !view.ask.en && !view.ask.ar;
     q('chip').innerHTML = view.chip || '';
     q('chip').className = 'chip' + (view.chipCls ? ' ' + view.chipCls : '');
@@ -429,6 +455,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   }
 
   function grade(good) {
+    for (const x of new Set([drill().saved, saved, history])) x.reload();
     if (limit) {
       recordTime(good);
       completed++;
@@ -436,18 +463,23 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       if (good) right++;
       updateRound();
     }
-    remember?.(saved, item, good, times.at(-1)?.ms, answerStyle());
+    const d = drill(), rec = d.saved, it = own(); // rec is saved, or in a mixed round the record of the item's drill
+    d.remember?.(rec, it, good, times.at(-1)?.ms, answerStyle());
     updateRevisit();
-    if (traits) {
-      for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
+    if (d.traits) {
+      for (const t of d.traits(it)) { const w = w1(rec.traits, t); rec.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
     } else {
-      const k = item.key, w = w1(saved.weights, k);
-      saved.weights[k] = good ? Math.max(0.3, w * 0.6) : Math.min(12, w + 3);
+      const k = it.key, w = w1(rec.weights, k);
+      rec.weights[k] = good ? Math.max(0.3, w * 0.6) : Math.min(12, w + 3);
     }
     if (good) { sess.streak++; if (sess.streak > saved.best) saved.best = sess.streak; }
     else sess.streak = 0;
-    saved.all = [saved.all[0] + (good ? 1 : 0), saved.all[1] + 1];
-    saved.last = Date.now();
+    const now = Date.now();
+    for (const x of new Set([rec, saved])) {
+      x.all = [x.all[0] + (good ? 1 : 0), x.all[1] + 1];
+      x.last = now;
+    }
+    if (item.from) { rec.page ||= d.page; rec.label ||= d.label; }
     saved.topic = describe().filter(Boolean).join(' · ');
     saved.page = location.pathname.split('/').pop() || 'index.html';
     // Pages with modules (Nouns, Prepositions...) name the drill after the module that is on.
@@ -455,13 +487,13 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     saved.label = document.title.split(' · ')[0] + (mod ? ' · ' + mod.textContent : '');
     if (!good) {
       const prompt = view.ask.en || view.ask.lat || view.word?.lat || (view.wordHtml || '').replace(/<[^>]+>/g, '');
-      saved.misses = [{ q: prompt, lat: view.answer.lat, ar: view.answer.ar || '', t: Date.now() }, ...saved.misses].slice(0, MISSES);
+      rec.misses = [{ q: prompt, lat: view.answer.lat, ar: view.answer.ar || '', t: now }, ...rec.misses].slice(0, MISSES);
     }
-    const d = (history.days[today()] ||= {});
-    const [r, t] = d[name] || [0, 0];
-    d[name] = [r + (good ? 1 : 0), t + 1];
-    saved.save(); history.save();
-    record(name, words(item), good);
+    const days = (history.days[today()] ||= {});
+    const [r, t] = days[d.name] || [0, 0];
+    days[d.name] = [r + (good ? 1 : 0), t + 1];
+    rec.save(); saved.save(); history.save();
+    record(d.name, d.words(it), good);
     stats();
   }
 
@@ -559,10 +591,10 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     $('setup').open = false;
     $('setup').querySelector('summary').focus();
   };
-  bindSeg(settingsBox, prefs, k => {
+  bindSeg(settingsBox.querySelector('[data-q="size"]'), size, () => { size.save(); startRound(); });
+  bindSeg(settingsBox.querySelector('[data-q="style"]'), prefs, k => {
     prefs.save();
     document.body.dataset.script = prefs.script;
-    if (k === 'roundSize') return startRound();
     if (!q('finish').hidden) {
       updateSelection();
       return;
@@ -582,12 +614,13 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   $('progressHelp').querySelector('button').addEventListener('click', e => {
     const b = e.currentTarget;
     if (!armed) {
-      b.textContent = 'Tap again to erase this drill’s history';
-      armed = setTimeout(() => { armed = null; b.textContent = 'Reset progress for this drill'; }, 4000);
+      b.textContent = build ? 'Tap again to erase mixed round results' : 'Tap again to erase this drill’s history';
+      armed = setTimeout(() => { armed = null; b.textContent = RESET; }, 4000);
       return;
     }
     clearTimeout(armed); armed = null;
-    b.textContent = 'Reset progress for this drill';
+    b.textContent = RESET;
+    history.reload();
     saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; saved.rounds = []; sess.streak = 0;
     delete saved.savedMisses;
     for (const d of Object.values(history.days)) delete d[name];

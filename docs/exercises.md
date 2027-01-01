@@ -14,6 +14,7 @@ What the site drills today, what is missing, and which new drills are worth buil
 | Prepositions | where things are (`l-far te7t t-tbla`), pronoun endings (`m3aya`, `fih`), verb collocations, idioms |
 | Numbers | whole numbers and fractions, both directions |
 | Time & place, Questions | word lists both directions, with examples |
+| Mixed round | a round drawn from all the drills above, weighted by progress |
 | Sentences, Dictionary, Rules | reference: 33k sentences, every word, grammar notes |
 
 Nearly every drill takes one word and asks for one form of it. The site has no drills for:
@@ -111,12 +112,9 @@ Short phrase sets by situation: greetings and politeness (`la bas?`, `bslama`, `
 - A drill in the Time & place style, plus a "what do you say when…" mode: the situation in English, choose or type the phrase.
 - Data: hand-written, about 15–25 phrases per situation, with notes on register. This is the part most worth having a speaker review.
 
-### 10. Mixed daily review (S, infrastructure)
+### 10. Mixed daily review (S, infrastructure): built as Mixed round
 
-One page that pulls the heaviest-weighted items from every drill's saved weights into one 20-question session. The weights are already stored per drill (`quiz.js`); this needs a registry so each drill can rebuild a question from its saved key.
-
-- Gives the site the "come back tomorrow" loop without accounts.
-- Show a per-drill count of weak items on the home page.
+`mix.html` draws a round from every drill, weighted by saved progress. Still open: a per-drill count of weak items on the home page.
 
 ### 11. Reading Arabic script (S)
 
@@ -145,7 +143,6 @@ Show a word in Arabic only and ask for the arabizi or the meaning. Every word on
 3. **Imperatives**: needs the irregular list and example sentences, and is high value.
 4. **Word order** from existing sentences: the first production drill.
 5. **Object endings**: the biggest grammar gap, and needs a careful generator and tests.
-6. **Mixed daily review**: worth doing once there are more drills to mix.
-7. **Comparatives**, **situations**, **participles**, **Arabic reading**, as data gets written.
+6. **Comparatives**, **situations**, **participles**, **Arabic reading**, as data gets written.
 
 Every drill should keep the site's conventions: canonical spelling through `spelling.py`, Arabic shown next to arabizi, configurable subsets, misses weighted by trait, and offline support (add new files to `CORE` in `sw.js`).

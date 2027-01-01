@@ -86,35 +86,40 @@ const MODULES = {
   },
 };
 
-let q = null, cache = null;
-function progress(id) {
-  const saved = load('words-' + id, { weights: {} });
-  const items = MODULES[id].pool();
-  const learned = items.filter(c => saved.weights[c.key] < 1).length;
-  return Math.round(100 * learned / items.length);
+const source = id => ({ name: 'words-' + id, label: 'Time & place · ' + MODULES[id].title, pool: MODULES[id].pool, render: MODULES[id].render, words: ({ w, t }) => ['words/' + (w ? w.id : 'clock-' + (t.h % 12 || 12))] });
+export const sources = Object.keys(MODULES).map(source);
+
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('dir')) {
+  let q = null, cache = null;
+  function progress(id) {
+    const saved = load('words-' + id, { weights: {} });
+    const items = MODULES[id].pool();
+    const learned = items.filter(c => saved.weights[c.key] < 1).length;
+    return Math.round(100 * learned / items.length);
+  }
+  function drawModules() {
+    $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
+      '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>').join('');
+    $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => { st.module = b.dataset.id; st.save(); start(); }));
+  }
+  function drawDir() {
+    $('dir').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.val === st.dir)));
+  }
+  function start() {
+    if (!MODULES[st.module]) st.module = 'time';
+    const m = MODULES[st.module];
+    drawModules();
+    drawDir();
+    $('introText').innerHTML = m.intro + '<p class="note">These words are not from the Peace Corps book. Check them with a speaker.</p>';
+    cache = null;
+    q = quiz($('quiz'), {
+      ...source(st.module),
+      pool: () => (cache ||= m.pool()),
+      describe: () => [m.title, { 'ar-en': 'Darija → English', 'en-ar': 'English → Darija', both: 'Both directions' }[st.dir]],
+    });
+    q.next();
+  }
+  $('dir').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { st.dir = b.dataset.val; st.save(); start(); }));
+  start();
 }
-function drawModules() {
-  $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
-    '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>').join('');
-  $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => { st.module = b.dataset.id; st.save(); start(); }));
-}
-function drawDir() {
-  $('dir').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.val === st.dir)));
-}
-function start() {
-  const m = MODULES[st.module] || MODULES.time;
-  drawModules();
-  drawDir();
-  $('introText').innerHTML = m.intro + '<p class="note">These words are not from the Peace Corps book. Check them with a speaker.</p>';
-  cache = null;
-  q = quiz($('quiz'), {
-    name: 'words-' + st.module,
-    pool: () => (cache ||= m.pool()),
-    describe: () => [m.title, { 'ar-en': 'Darija → English', 'en-ar': 'English → Darija', both: 'Both directions' }[st.dir]],
-    render: m.render,
-    words: ({ w, t }) => ['words/' + (w ? w.id : 'clock-' + (t.h % 12 || 12))],
-  });
-  q.next();
-}
-$('dir').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { st.dir = b.dataset.val; st.save(); start(); }));
-start();

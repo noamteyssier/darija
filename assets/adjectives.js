@@ -139,31 +139,35 @@ function render(it) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'adjectives',
-  describe: () => [set.levels.map(l => LEVELS[l]).join(' + '), set.groups.length && 'Filtered', $('adjSettings').querySelector('[aria-pressed=true]')?.textContent],
-   pool: () => poolCache, render, words: c => ['adjs/' + c.a.id], traits: c => ['a' + c.a.id, 'f' + c.f, 'k' + slotOf(c).k] });
+export const sources = [{ name: 'adjectives', label: 'Adjectives', ready: build, pool: () => poolCache, render, words: c => ['adjs/' + c.a.id], traits: c => ['a' + c.a.id, 'f' + c.f, 'k' + slotOf(c).k] }];
 
-function chip(label, n, on, onClick) {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = esc(label) + '<small>' + n + '</small>';
-  b.setAttribute('aria-pressed', String(on));
-  b.addEventListener('click', () => { onClick(); on = !on; b.setAttribute('aria-pressed', String(on)); changed(); });
-  return b;
-}
-function changed() {
-  set.save();
-  $('moreSummary').textContent = set.groups.length ? 'Groups (' + set.groups.length + ' on)' : 'Groups';
-  build();
-  q.next();
-}
-const toggle = (arr, x) => { const i = arr.indexOf(x); if (i >= 0) arr.splice(i, 1); else arr.push(x); };
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('adjSettings')) {
+  const q = quiz($('quiz'), { ...sources[0],
+    describe: () => [set.levels.map(l => LEVELS[l]).join(' + '), set.groups.length && 'Filtered', $('adjSettings').querySelector('[aria-pressed=true]')?.textContent] });
 
-for (const [lv, name] of Object.entries(LEVELS)) {
-  $('levels').appendChild(chip(name, ADJS.filter(a => String(a.level) === lv).length, set.levels.includes(lv), () => toggle(set.levels, lv)));
+  function chip(label, n, on, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = esc(label) + '<small>' + n + '</small>';
+    b.setAttribute('aria-pressed', String(on));
+    b.addEventListener('click', () => { onClick(); on = !on; b.setAttribute('aria-pressed', String(on)); changed(); });
+    return b;
+  }
+  function changed() {
+    set.save();
+    $('moreSummary').textContent = set.groups.length ? 'Groups (' + set.groups.length + ' on)' : 'Groups';
+    build();
+    q.next();
+  }
+  const toggle = (arr, x) => { const i = arr.indexOf(x); if (i >= 0) arr.splice(i, 1); else arr.push(x); };
+
+  for (const [lv, name] of Object.entries(LEVELS)) {
+    $('levels').appendChild(chip(name, ADJS.filter(a => String(a.level) === lv).length, set.levels.includes(lv), () => toggle(set.levels, lv)));
+  }
+  for (const g of GROUPS) {
+    $('groups').appendChild(chip(cap(g), ADJS.filter(a => a.group === g).length, set.groups.includes(g), () => toggle(set.groups, g)));
+  }
+  bindSeg($('adjSettings'), set, () => changed());
+  changed();
 }
-for (const g of GROUPS) {
-  $('groups').appendChild(chip(cap(g), ADJS.filter(a => a.group === g).length, set.groups.includes(g), () => toggle(set.groups, g)));
-}
-bindSeg($('adjSettings'), set, () => changed());
-changed();

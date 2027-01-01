@@ -141,51 +141,56 @@ const MODULES = {
   },
 };
 
-let q = null, cache = null;
-const hasOwners = () => ['mine', 'dyal'].includes(st.module);
-function syncOwners() {
-  $('ownerBox').hidden = !hasOwners();
-  $('owners').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(st.owners.includes(i))));
-  $('ownerSummary').textContent = 'Possessors (' + st.owners.length + ' of ' + OWNER.length + ')';
-}
-function toggle(arr, x) { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); }
-function ownersChanged() { st.owners.sort((a, b) => a - b); st.save(); cache = null; syncOwners(); q.next(); }
-OWNER.forEach((o, i) => {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = esc(o.lat) + '<small>' + esc(o.en) + '</small>';
-  b.addEventListener('click', () => {
-    if (st.owners.includes(i) && st.owners.length === 1) return; // keep at least one
-    toggle(st.owners, i);
-    ownersChanged();
+const source = id => ({ name: 'nouns-' + id, label: 'Nouns · ' + MODULES[id].title, pool: MODULES[id].pool, render: MODULES[id].render, words: ({ n, a }) => [...(n ? ['nouns/' + n.id] : []), ...(a ? ['adjs/' + a.id] : [])] });
+export const sources = Object.keys(MODULES).map(source);
+
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('ownerBox')) {
+  let q = null, cache = null;
+  const hasOwners = () => ['mine', 'dyal'].includes(st.module);
+  function syncOwners() {
+    $('ownerBox').hidden = !hasOwners();
+    $('owners').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(st.owners.includes(i))));
+    $('ownerSummary').textContent = 'Possessors (' + st.owners.length + ' of ' + OWNER.length + ')';
+  }
+  function toggle(arr, x) { const k = arr.indexOf(x); if (k >= 0) arr.splice(k, 1); else arr.push(x); }
+  function ownersChanged() { st.owners.sort((a, b) => a - b); st.save(); cache = null; syncOwners(); q.next(); }
+  OWNER.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = esc(o.lat) + '<small>' + esc(o.en) + '</small>';
+    b.addEventListener('click', () => {
+      if (st.owners.includes(i) && st.owners.length === 1) return; // keep at least one
+      toggle(st.owners, i);
+      ownersChanged();
+    });
+    $('owners').appendChild(b);
   });
-  $('owners').appendChild(b);
-});
-$('ownerAll').addEventListener('click', () => { st.owners = OWNER.map((_, i) => i); ownersChanged(); });
-function progress(id) {
-  const saved = load('nouns-' + id, { weights: {} });
-  const items = MODULES[id].pool();
-  const learned = items.filter(c => saved.weights[c.key] < 1).length;
-  return Math.round(100 * learned / items.length);
+  $('ownerAll').addEventListener('click', () => { st.owners = OWNER.map((_, i) => i); ownersChanged(); });
+  function progress(id) {
+    const saved = load('nouns-' + id, { weights: {} });
+    const items = MODULES[id].pool();
+    const learned = items.filter(c => saved.weights[c.key] < 1).length;
+    return Math.round(100 * learned / items.length);
+  }
+  function drawModules() {
+    $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
+      '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>').join('');
+    $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => { st.module = b.dataset.id; st.save(); start(); }));
+  }
+  function start() {
+    if (!MODULES[st.module]) st.module = 'mine';
+    const m = MODULES[st.module];
+    drawModules();
+    $('introText').innerHTML = m.intro + '<p><a href="rules.html#nouns">All noun rules</a></p>';
+    cache = null;
+    syncOwners();
+    q = quiz($('quiz'), {
+      ...source(st.module),
+      pool: () => (cache ||= m.pool()),
+      describe: () => [m.title, hasOwners() && st.owners.length < OWNER.length && st.owners.length + ' possessors'],
+    });
+    q.next();
+  }
+  start();
 }
-function drawModules() {
-  $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
-    '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>').join('');
-  $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => { st.module = b.dataset.id; st.save(); start(); }));
-}
-function start() {
-  const m = MODULES[st.module] || MODULES.mine;
-  drawModules();
-  $('introText').innerHTML = m.intro + '<p><a href="rules.html#nouns">All noun rules</a></p>';
-  cache = null;
-  syncOwners();
-  q = quiz($('quiz'), {
-    name: 'nouns-' + st.module,
-    pool: () => (cache ||= m.pool()),
-    describe: () => [m.title, hasOwners() && st.owners.length < OWNER.length && st.owners.length + ' possessors'],
-    render: m.render,
-    words: ({ n, a }) => [...(n ? ['nouns/' + n.id] : []), ...(a ? ['adjs/' + a.id] : [])],
-  });
-  q.next();
-}
-start();

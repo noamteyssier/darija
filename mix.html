@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mixed round · Darija Drills</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&family=Noto+Naskh+Arabic:wght@500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#282828">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Darija">
+</head>
+<body class="drill">
+<div class="wrap">
+  <header id="top"></header>
+  <details class="setup" id="setup">
+    <summary><span><b>Mixed round</b><span id="selection"></span></span><span class="edit">Settings</span></summary>
+    <div id="answerSettings"></div>
+    <div class="settings">
+      <div>
+        <p class="lbl">Exercises in the mix</p>
+        <div class="chipset" id="kinds" role="group" aria-label="Exercises in the mix"></div>
+      </div>
+      <p class="note">Levels, tenses and other filters come from each exercise’s own page.</p>
+    </div>
+    <button class="btn" type="button" id="done">Done</button>
+  </details>
+  <div class="panel" id="quiz"><p class="note" role="status">Loading exercises…</p></div>
+  <details class="about" id="practiceHelp">
+    <summary>Lesson notes and progress</summary>
+    <p class="note">A round mixes the exercises you picked. Ones you get wrong more often come up more, and within each one so do missed and new words. Every answer also counts toward that exercise’s own progress.</p>
+    <div id="progressHelp"></div>
+  </details>
+</div>
+<script type="module" src="assets/mix.js"></script>
+</body>
+</html>

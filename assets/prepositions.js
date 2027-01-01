@@ -229,84 +229,87 @@ const MODULES = {
   },
 };
 
-let q = null, cache = null;
-const hasPronFilter = () => st.module === 'endings';
+const source = id => ({ name: 'preps-' + id, label: 'Prepositions · ' + MODULES[id].title, pool: MODULES[id].pool, render: MODULES[id].render, traits: MODULES[id].traits, words: MODULES[id].words });
+export const sources = Object.keys(MODULES).map(source);
 
-function syncProns() {
-  $('pronBox').hidden = !hasPronFilter();
-  $('prons').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(st.prons.includes(i))));
-  $('pronSummary').textContent = 'Pronouns (' + st.prons.length + ' of ' + PREP_PRONS.length + ')';
-}
+// The drill's own page. The mixed round (mix.js) imports only the sources.
+if ($('pronBox')) {
+  let q = null, cache = null;
+  const hasPronFilter = () => st.module === 'endings';
 
-function toggle(arr, x) {
-  const k = arr.indexOf(x);
-  if (k >= 0) arr.splice(k, 1);
-  else arr.push(x);
-}
+  function syncProns() {
+    $('pronBox').hidden = !hasPronFilter();
+    $('prons').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', String(st.prons.includes(i))));
+    $('pronSummary').textContent = 'Pronouns (' + st.prons.length + ' of ' + PREP_PRONS.length + ')';
+  }
 
-function pronsChanged() {
-  st.prons.sort((a, b) => a - b);
-  st.save();
-  cache = null;
-  syncProns();
-  q.next();
-}
+  function toggle(arr, x) {
+    const k = arr.indexOf(x);
+    if (k >= 0) arr.splice(k, 1);
+    else arr.push(x);
+  }
 
-PREP_PRONS.forEach((pr, i) => {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.innerHTML = esc(pr.lat) + '<small>' + esc(pr.en) + '</small>';
-  b.addEventListener('click', () => {
-    if (st.prons.includes(i) && st.prons.length === 1) return;
-    toggle(st.prons, i);
+  function pronsChanged() {
+    st.prons.sort((a, b) => a - b);
+    st.save();
+    cache = null;
+    syncProns();
+    q.next();
+  }
+
+  PREP_PRONS.forEach((pr, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.innerHTML = esc(pr.lat) + '<small>' + esc(pr.en) + '</small>';
+    b.addEventListener('click', () => {
+      if (st.prons.includes(i) && st.prons.length === 1) return;
+      toggle(st.prons, i);
+      pronsChanged();
+    });
+    $('prons').appendChild(b);
+  });
+
+  $('pronAll').addEventListener('click', () => {
+    st.prons = PREP_PRONS.map((_, i) => i);
     pronsChanged();
   });
-  $('prons').appendChild(b);
-});
 
-$('pronAll').addEventListener('click', () => {
-  st.prons = PREP_PRONS.map((_, i) => i);
-  pronsChanged();
-});
+  function progress(id) {
+    const saved = load('preps-' + id, { weights: {}, traits: {} });
+    // Where is it? weighs prepositions, not sentences: learned = prepositions answered well.
+    const items = id === 'where' ? Object.keys(WHERE).map(k => ({ key: 'p' + k })) : MODULES[id].pool();
+    const w = id === 'where' ? saved.traits : saved.weights;
+    if (!items.length) return 0;
+    const learned = items.filter(c => w[c.key] < 1).length;
+    return Math.round(100 * learned / items.length);
+  }
 
-function progress(id) {
-  const saved = load('preps-' + id, { weights: {}, traits: {} });
-  // Where is it? weighs prepositions, not sentences: learned = prepositions answered well.
-  const items = id === 'where' ? Object.keys(WHERE).map(k => ({ key: 'p' + k })) : MODULES[id].pool();
-  const w = id === 'where' ? saved.traits : saved.weights;
-  if (!items.length) return 0;
-  const learned = items.filter(c => w[c.key] < 1).length;
-  return Math.round(100 * learned / items.length);
+  function drawModules() {
+    $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
+      '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>'
+    ).join('');
+
+    $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => {
+      st.module = b.dataset.id;
+      st.save();
+      start();
+    }));
+  }
+
+  function start() {
+    if (!MODULES[st.module]) st.module = 'where';
+    const m = MODULES[st.module];
+    drawModules();
+    $('introText').innerHTML = m.intro + '<p><a href="rules.html#prepositions">All preposition rules</a></p>';
+    cache = null;
+    syncProns();
+    q = quiz($('quiz'), {
+      ...source(st.module),
+      pool: () => (cache ||= m.pool()),
+      describe: () => [m.title, hasPronFilter() && st.prons.length < PREP_PRONS.length && st.prons.length + ' pronouns'],
+    });
+    q.next();
+  }
+
+  start();
 }
-
-function drawModules() {
-  $('modules').innerHTML = Object.entries(MODULES).map(([id, m]) =>
-    '<button type="button" class="module" data-id="' + id + '" aria-pressed="' + (st.module === id) + '"><span class="n">' + m.n + '</span><span class="t"><b>' + esc(m.title) + '</b><span>' + esc(m.sub) + '</span></span><span class="pct">' + progress(id) + '%</span></button>'
-  ).join('');
-
-  $('modules').querySelectorAll('.module').forEach(b => b.addEventListener('click', () => {
-    st.module = b.dataset.id;
-    st.save();
-    start();
-  }));
-}
-
-function start() {
-  if (!MODULES[st.module]) st.module = 'where';
-  const m = MODULES[st.module];
-  drawModules();
-  $('introText').innerHTML = m.intro + '<p><a href="rules.html#prepositions">All preposition rules</a></p>';
-  cache = null;
-  syncProns();
-  q = quiz($('quiz'), {
-    name: 'preps-' + st.module,
-    pool: () => (cache ||= m.pool()),
-    describe: () => [m.title, hasPronFilter() && st.prons.length < PREP_PRONS.length && st.prons.length + ' pronouns'],
-    render: m.render,
-    traits: m.traits,
-    words: m.words,
-  });
-  q.next();
-}
-
-start();
