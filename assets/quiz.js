@@ -20,11 +20,14 @@ const FRESH = 0.5;
 // words(item) lists the dictionary entries an item tests ('verbs/mcha'); each answer counts for them (wordstats.js),
 // and the words of the whole pool are the set whose progress is shown.
 // Darija spelling rules collapse repeated characters. Keep English, times and digits separate.
+// Spacing and punctuation inside English words do not matter (it's, T-shirt), but "1 1", "-5" and "1/2" keep theirs.
 function englishKey(text) {
   return text.normalize('NFKC').toLowerCase().trim()
     .replace(/[٠-٩]/g, d => String(d.charCodeAt(0) - 0x660))
-    .replace(/⁄/g, '/').replace(/\s*\/\s*/g, '/')
-    .replace(/[.!?]+$/, '').replace(/\s+/g, ' ').replace(/(\d)\s*([ap])\.?m$/, '$1 $2m');
+    .replace(/⁄/g, '/').replace(/\s+/g, ' ')
+    .replace(/(\d),(?=\d{3}(?!\d))/g, '$1') // 1,000
+    .replace(/['‘’ʼ`"()!?]|[-‐‑–](?!\d)/g, '')
+    .replace(/(?<!\d)[ .,]|[ .,](?!\d)/g, '');
 }
 
 export function matchesTyped(view, attempt) {
@@ -144,20 +147,30 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   const slowest = new Map();
 
   const times = [];
-  let elapsed = 0, started = null;
+  const clock = { ms: 0, since: null };
+  // Runs while Settings is open. It counts only if the question is answered without closing Settings,
+  // and then from the last change made there.
+  const aside = { ms: 0, since: null };
+  const resetClock = c => { c.ms = 0; c.since = null; };
+  function runClock(c, on) {
+    if (on && c.since === null) c.since = performance.now();
+    if (!on && c.since !== null) { c.ms += performance.now() - c.since; c.since = null; }
+  }
   function syncClock() {
-    const active = limit && item && !answered && q('finish').hidden && !document.hidden && !$('setup').open;
-    if (active && started === null) started = performance.now();
-    if (!active && started !== null) {
-      elapsed += performance.now() - started;
-      started = null;
-    }
+    const waiting = limit && item && !answered && q('finish').hidden && !document.hidden;
+    const open = $('setup').open;
+    runClock(clock, waiting && !open);
+    runClock(aside, waiting && open);
+    if (!open) resetClock(aside);
   }
   clockListeners?.abort();
   clockListeners = new AbortController();
   const { signal } = clockListeners;
   document.addEventListener('visibilitychange', syncClock, { signal });
   $('setup').addEventListener('toggle', syncClock, { signal });
+  for (const type of ['click', 'input', 'change']) {
+    $('setup').addEventListener(type, () => { resetClock(aside); syncClock(); }, { signal });
+  }
 
   const answerStyle = () => prefs.mode + '/' + prefs.script;
 
@@ -166,7 +179,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     const word = q('word').querySelector('.lat')?.textContent || q('word').textContent;
     const prompt = [word, view.ask.lat || view.ask.en].filter(Boolean);
     if (name === 'verbs') prompt.push(q('chip').firstChild.textContent);
-    const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(elapsed), good };
+    const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(clock.ms + aside.ms), good };
     const previous = review?.[completed];
     if (previous) {
       // Changing input mode or script makes the times hard to compare.
@@ -329,7 +342,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
 
   function next(forced) {
     // A script or answer style change redraws the same unanswered item.
-    if (!forced) { elapsed = 0; started = null; }
+    if (!forced) resetClock(clock);
+    resetClock(aside);
     item = forced || pick();
     answered = false;
     tab = null;

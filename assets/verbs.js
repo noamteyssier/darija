@@ -63,7 +63,10 @@ function render({ v, t, i, neg }) {
       if (neg && matches(base)) return t === 'fut'
         ? 'For the negative future, change ghadi to ma ghadich.'
         : 'Make this negative by putting ma before the verb and -ch at the end.';
-      const people = PRON.filter((_, j) => matches(full[j])).map(p => p.lat);
+      // Some forms differ only by a doubled letter or a schwa (mchet, mchett), so prefer the exact spelling.
+      const owners = fits => PRON.filter((_, j) => j !== i && fits(full[j])).map(p => p.lat);
+      const exact = owners(x => x.lat === attempt || x.ar === attempt);
+      const people = exact.length ? exact : owners(matches);
       if (people.length) return `That form goes with ${people.join(' or ')}. Here you need ${PRON[i].lat} (${PRON[i].en}).`;
       if (alternate.some(matches)) return `That’s a ${TENSE[other].label.toLowerCase()} form. Use the ${TENSE[t].label.toLowerCase()} for ${PRON[i].lat}.`;
     },
