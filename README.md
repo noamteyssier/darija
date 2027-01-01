@@ -4,6 +4,8 @@ Static site for drilling Moroccan Arabic (Casablanca / Rabat Darija): verb conju
 gender and plurals, in arabizi and Arabic script. No build step for the site itself; GitHub Pages
 serves the repo root as is (Settings → Pages → Deploy from branch → `main` / root).
 
+See the [practice roadmap and agent tasks](docs/practice-roadmap.md) for priorities, dependencies and acceptance checks.
+
 ## Run locally
 
 Pages load JSON with `fetch`, so open them through a server, not `file://`:
