@@ -37,7 +37,8 @@
     </svg>
     <p id="eyebrow">Moroccan Arabic · Casablanca &amp; Rabat</p>
     <h2 id="lesson">Salam! <span lang="ar" dir="rtl">سلام</span></h2>
-    <p id="topic">Start with everyday verbs. Match English words to Darija in arabizi or Arabic script.</p>
+    <p id="topic" style="overflow-wrap:anywhere">Start with everyday verbs. Match English words to Darija in arabizi or Arabic script.</p>
+    <small id="lastRound" style="display:block;margin-top:6px" hidden></small>
     <a class="btn" id="resume" href="match.html">Start matching</a>
   </section>
   <h2>Practice</h2>
@@ -115,7 +116,7 @@
   <details class="about"><summary>Install the app</summary><div id="installing"></div></details>
 </div>
 <script type="module">
-import { header, $, md, exportProgress, importProgress } from './assets/common.js';
+import { header, $, md, duration, exportProgress, importProgress } from './assets/common.js';
 header();
 for (const [id, f] of [['about', 'about'], ['installing', 'install']]) {
   fetch('content/' + f + '.md').then(r => r.ok ? r.text() : '').then(t => { document.getElementById(id).innerHTML = md(t); }).catch(() => {});
@@ -150,6 +151,18 @@ function refreshPractice() {
   $('eyebrow').textContent = 'Last practiced';
   $('lesson').textContent = tile.querySelector('b').textContent;
   $('topic').textContent = last.topic || tile.querySelector('small').textContent;
+  // Each drill stores its completed rounds newest first.
+  const round = last.rounds?.[0];
+  const times = round?.times;
+  const result = $('lastRound');
+  result.hidden = !Array.isArray(times) || !times.length ||
+    !times.every(row => Number.isFinite(row?.ms) && row.ms >= 0 && typeof row.good === 'boolean');
+  if (!result.hidden) {
+    const correct = times.filter(row => row.good).length;
+    const average = times.reduce((sum, row) => sum + row.ms, 0) / times.length;
+    result.textContent = (round.review ? 'Last review' : 'Last round')
+      + ' · ' + correct + '/' + times.length + ' correct · ' + duration(average) + ' average';
+  }
   $('resume').href = tile.href;
   $('resume').textContent = 'Continue practice';
 }
