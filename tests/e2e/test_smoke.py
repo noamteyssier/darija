@@ -162,3 +162,46 @@ def test_match_word_types(browser, base_url, kind):
     assert page.locator(f'.seg[data-group="type"] button[data-val="{kind}"]').get_attribute("aria-pressed") == "true"
     assert not problems, "\n".join(problems)
     page.close()
+
+
+def test_type_across_drills(browser, base_url):
+    page = browser.new_page(viewport=VIEWPORTS["mobile"])
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    page.goto(f"{base_url}/numbers.html")
+    page.click("#setup > summary")
+    page.click('[data-val="type"]')
+    page.click('[data-val="ar-en"]')
+    for field in ("#loN", "#hiN"):
+        page.fill(field, "11")
+        page.locator(field).blur()
+    page.click("#done")
+    for attempt, result in [("1", "bad"), ("11", "good"), ("١١", "good")]:
+        page.fill("#response", attempt)
+        page.click('[data-q="check"]')
+        assert page.locator(".fb." + result).is_visible()
+        page.click('[data-q="next"]')
+
+    page.click("#setup > summary")
+    page.click('[data-val="fractions"]')
+    page.click("#done")
+    fractions = {"nus": "1/2", "tlt": "1/3", "rub3": "1/4", "khums": "1/5", "tmn": "1/8"}
+    page.fill("#response", fractions[page.locator(".word .lat").inner_text()])
+    page.click('[data-q="check"]')
+    assert page.locator(".fb.good").is_visible()
+
+    for drill in ("match", "nouns", "verbs", "prepositions", "words", "adjectives", "blank", "questions", "order"):
+        page.goto(f"{base_url}/{drill}.html")
+        page.wait_for_selector("#response")
+        assert not page.locator(".opts").is_visible()
+        page.click("#setup > summary")
+        assert page.locator('[data-val="type"]').get_attribute("aria-pressed") == "true"
+        if drill == "match":
+            assert not page.locator("#choiceCount").is_visible()
+            page.click('[data-val="choose"]')
+            assert page.locator("#choiceCount").is_visible()
+            page.click('[data-val="type"]')
+        page.click("#done")
+        page.fill("#response", "test response")
+        page.click('[data-q="check"]')
+        assert page.locator('[data-q="next"]').is_visible()
+    page.close()

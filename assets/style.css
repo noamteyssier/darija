@@ -238,6 +238,7 @@ input:disabled{opacity:.75}
 .setlist .row .f{flex:none}
 
 /* Practice */
+.drill .setup:has([data-val="type"][aria-pressed="true"]) #choiceCount{display:none}
 .setup{border:1px solid var(--line); border-radius:14px; background:var(--surface); padding:0 14px}
 .setup>summary{position:relative; padding:12px 0; cursor:pointer; list-style:none}
 .setup>summary b{display:block; padding-right:95px}

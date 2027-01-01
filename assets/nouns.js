@@ -72,7 +72,9 @@ const MODULES = {
         return {
           chip: 'Gender', gloss: n.en, word: { lat: n.lat, ar: n.ar },
           ask: { lat: 'masculine or feminine?', ar: 'مذكر ولا مؤنث؟' },
-          answer: G[n.g], options: [G[n.g === 'm' ? 'f' : 'm']], chooseOnly: true, keepOrder: true, order: ['masculine', 'feminine'],
+          answer: G[n.g], options: [G[n.g === 'm' ? 'f' : 'm']], accept: [n.g],
+          typeLabel: 'Type masculine or feminine, m or f, or the Arabic label',
+          keepOrder: true, order: ['masculine', 'feminine'],
           why: genderWhy(n),
         };
       }
