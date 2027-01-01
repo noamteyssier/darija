@@ -47,7 +47,7 @@ export function matchesTyped(view, attempt) {
 
 // Only one drill runs on a page. Module switches replace the active clock.
 let clockListeners;
-export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, remember, retry = 0 }) {
+export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, remember, revisit, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -194,8 +194,26 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     slowest.clear();
     seen.clear();
     q('finish').hidden = true;
+    updateRevisit();
     next();
   }
+
+  // Offer a fresh session without interrupting an unfinished finite round.
+  function updateRevisit() {
+    if (!revisit) return;
+    const entries = revisit.read(saved);
+    const button = revisit.button;
+    button.hidden = !entries.length || (q('finish').hidden && limit > 0 && (review !== null || completed > 0));
+    button.textContent = 'Review saved mistakes (' + entries.length + ')'
+      + (entries.length > 5 ? ' · Start with 5' : '');
+  }
+  if (revisit) revisit.button.onclick = () => {
+    const entries = revisit.read(saved).slice(0, 5);
+    if (!entries.length) return;
+    $('setup').open = false;
+    startRound(entries);
+    focusQuestion();
+  };
 
   function updateRound() {
     q('round').hidden = !limit || !item;
@@ -236,6 +254,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       focusQuestion();
     };
     q('again').classList.toggle('ghost', !q('retry').hidden);
+    updateRevisit();
     q('score').focus();
   }
   q('again').onclick = () => { startRound(); focusQuestion(); };
@@ -400,6 +419,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       updateRound();
     }
     remember?.(saved, item, good, times.at(-1)?.ms);
+    updateRevisit();
     if (traits) {
       for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
     } else {
