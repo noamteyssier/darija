@@ -12,8 +12,9 @@ const CORE = [
 ];
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
+// cache: 'reload' skips the browser's own cache, so a new module is never stored next to an old one it imports from.
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

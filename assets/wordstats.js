@@ -33,6 +33,7 @@ export const pct = ([r, t]) => (t ? Math.round((100 * r) / t) + '%' : '–');
 export const tally = (word, exercise) => saved.words[word]?.[exercise] || [0, 0];
 
 export function record(exercise, words, good) {
+  saved.reload();
   for (const w of words) {
     const [r, t] = tally(w, exercise);
     (saved.words[w] ||= {})[exercise] = [r + (good ? 1 : 0), t + 1];
@@ -42,6 +43,7 @@ export function record(exercise, words, good) {
 
 // "Reset progress for this drill" also forgets its per-word results.
 export function forget(exercise) {
+  saved.reload();
   for (const [w, by] of Object.entries(saved.words)) {
     delete by[exercise];
     if (!Object.keys(by).length) delete saved.words[w];

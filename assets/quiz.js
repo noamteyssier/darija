@@ -92,6 +92,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   let attempt = '';
   let item = null, view = null, answered = false, ok = false, lastKey = '', tab = null;
 
+  // Resetting a mixed round leaves the progress of the drills it drew from.
+  const RESET = build ? 'Reset mixed round results' : 'Reset progress for this drill';
   const settingsBox = $('answerSettings');
   settingsBox.innerHTML = '<div class="settings"><div data-q="style" style="display:contents"><div class="seg" role="group" aria-label="Answer style" data-group="mode"><button type="button" data-val="choose">' + (modes?.[0] || 'Choose') + '</button><button type="button" data-val="type">' + (modes?.[1] || 'Type') + '</button></div>'
     + scriptSeg()
@@ -115,7 +117,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     + '<div class="fb" data-q="fb" hidden></div>'
     + '<button class="btn" type="button" data-q="next" hidden>Next →</button><div data-q="after" hidden></div></div></section>';
   $('progressHelp').innerHTML = '<div class="foot"><p class="note">Missed answers come back more often. Progress is saved in this browser only. Typed Darija answers ignore schwa (e), doubled letters and spaces, and accept the book letters š x ġ ع н.</p>'
-    + '<button class="btn ghost" type="button" data-q="reset">Reset progress for this drill</button></div>';
+    + '<button class="btn ghost" type="button" data-q="reset">' + RESET + '</button></div>';
 
   const q = k => root.querySelector('[data-q="' + k + '"]');
   const s = k => root.querySelector('[data-s="' + k + '"]');
@@ -123,7 +125,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   const show = (lat, ar) => (view.plain ? '<span class="lat">' + esc(lat) + '</span>' : disp(lat, ar));
   // With traits, "Weak" counts weak traits (pronouns, tenses, verb types) in the set, not items.
   const weight = c => weigh(self, c);
-  s('weak').parentElement.hidden = s('pool').hidden = !!build;
+  for (const el of [s('weak').parentElement, s('all').parentElement, s('pool')]) el.hidden = !!build;
 
   // A trait is weak when it is high and clearly above the rest of its kind (the first letter of its name),
   // so a weak pronoun that drags every tense up with it does not flag all the tenses too.
@@ -453,6 +455,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   }
 
   function grade(good) {
+    for (const x of new Set([drill().saved, saved, history])) x.reload();
     if (limit) {
       recordTime(good);
       completed++;
@@ -611,12 +614,13 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   $('progressHelp').querySelector('button').addEventListener('click', e => {
     const b = e.currentTarget;
     if (!armed) {
-      b.textContent = 'Tap again to erase this drill’s history';
-      armed = setTimeout(() => { armed = null; b.textContent = 'Reset progress for this drill'; }, 4000);
+      b.textContent = build ? 'Tap again to erase mixed round results' : 'Tap again to erase this drill’s history';
+      armed = setTimeout(() => { armed = null; b.textContent = RESET; }, 4000);
       return;
     }
     clearTimeout(armed); armed = null;
-    b.textContent = 'Reset progress for this drill';
+    b.textContent = RESET;
+    history.reload();
     saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; saved.rounds = []; sess.streak = 0;
     delete saved.savedMisses;
     for (const d of Object.values(history.days)) delete d[name];

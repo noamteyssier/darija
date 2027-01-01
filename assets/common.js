@@ -183,16 +183,25 @@ function migrate(p) {
 
 export function load(name, defaults) {
   const key = 'darija:' + name;
-  let data = structuredClone(defaults);
-  try {
-    const raw = localStorage.getItem(key);
-    if (raw) {
-      const p = JSON.parse(raw);
-      if (p && typeof p === 'object') { migrate(p); data = Object.assign(data, p); }
-    }
-  } catch (e) { /* private mode or blocked storage: start fresh */ }
+  const data = structuredClone(defaults);
+  const read = () => {
+    const p = JSON.parse(localStorage.getItem(key));
+    if (p && typeof p === 'object') migrate(p);
+    return p;
+  };
+  try { Object.assign(data, read()); } catch (e) { /* private mode or blocked storage: start fresh */ }
+  let stored = true;
   data.save = () => {
-    try { localStorage.setItem(key, JSON.stringify(data)); } catch (e) { /* ignore */ }
+    try { localStorage.setItem(key, JSON.stringify(data)); stored = true; } catch (e) { stored = false; }
+  };
+  // Take in what another tab or page has saved (or reset) since. Call it before changing a record that others also write.
+  data.reload = () => {
+    if (!stored) return; // storage is blocked or full: what is in memory is all there is
+    try {
+      const p = read();
+      for (const k of Object.keys(data)) if (typeof data[k] !== 'function') delete data[k];
+      Object.assign(data, structuredClone(defaults), p);
+    } catch (e) { /* keep what is in memory */ }
   };
   return data;
 }

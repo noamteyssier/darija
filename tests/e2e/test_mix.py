@@ -124,3 +124,54 @@ def test_mix_follows_progress_and_settings(base_url):
         labels, _ = run_round(page, 25, lambda i: True)
         assert labels.count("Numbers") > labels.count("Verbs")
         browser.close()
+
+
+def test_mix_keeps_other_tabs_and_waits_for_loading(base_url):
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        context = browser.new_context(service_workers="block")  # so the held request below is the page's own
+        context.route(lambda url: not url.startswith(base_url), lambda r: r.fulfill(body=""))
+        mix, verbs = context.new_page(), context.new_page()
+        mix.goto(base_url)
+        mix.evaluate("""() => localStorage.setItem('darija:mix-set', JSON.stringify({ roundSize: '5',
+          off: ['match', 'blank', 'nouns', 'adjectives', 'prepositions', 'numbers', 'words', 'questions', 'order'] }))""")
+        mix.goto(base_url + "/mix.html")
+        mix.wait_for_selector(".opt")
+
+        # Answers given in another tab since the mix was opened are kept.
+        verbs.goto(base_url + "/verbs.html")
+        for _ in range(3):
+            verbs.click('.opt[data-ok="1"]')
+            verbs.click('[data-q="next"]')
+        mix.click('.opt[data-ok="1"]')
+        store = mix.evaluate(STORE)
+        assert store["verbs"]["all"] == [4, 4]
+        assert next(iter(store["history"]["days"].values())) == {"verbs": [4, 4]}
+        assert sum(w["verbs"][1] for w in store["wordstats"]["words"].values()) == 4
+        # So is a reset.
+        verbs.evaluate("localStorage.removeItem('darija:verbs')")
+        mix.click('[data-q="next"]')
+        mix.click('.opt[data-ok="1"]')
+        assert mix.evaluate(STORE)["verbs"]["all"] == [1, 1]
+        mix.click('[data-q="next"]')
+
+        # While an exercise loads the old round is locked; switching it off again starts without it.
+        held = []
+        mix.route("**/data/sentences.json", lambda r: held.append(r))
+        mix.click("#setup > summary")
+        mix.click("#kinds button:has-text('Word order')")
+        expect(mix.locator("#selection")).to_have_text("Loading exercises…")
+        expect(mix.locator("#done")).to_be_disabled()
+        assert mix.locator("#quiz").evaluate("el => el.inert")
+        while not held:
+            mix.wait_for_timeout(50)
+        mix.click("#kinds button:has-text('Word order')")
+        expect(mix.locator("#done")).to_be_enabled()
+        mix.click("#done")
+        mix.click('.opt[data-ok="1"]')
+        mix.click('[data-q="next"]')
+        with mix.expect_response("**/data/sentences.json"):
+            held[0].continue_()
+        mix.wait_for_timeout(500)
+        expect(mix.locator('[data-q="step"]')).to_have_text("Question 2 of 5 · Verbs")
+        browser.close()
