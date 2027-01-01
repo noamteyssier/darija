@@ -348,3 +348,21 @@ export function md(src) {
     return '<p>' + inline(lines.join(' ')) + '</p>';
   }).join('');
 }
+
+// Shared by the round summary and saved rounds on Progress.
+export function duration(ms) {
+  const tenths = Math.round(ms / 100);
+  if (tenths === 0) return '<0.1s';
+  if (tenths < 600) return (tenths / 10).toFixed(1) + 's';
+  return Math.floor(tenths / 600) + 'm ' + ((tenths % 600) / 10).toFixed(1) + 's';
+}
+
+export function timingTable(rows) {
+  const longest = Math.max(1, ...rows.map(r => r.ms));
+  return '<ol class="times" aria-label="Answer times">' + rows.map((r, i) =>
+    '<li class="' + (r.good ? 'hit-time' : 'miss-time') + '">'
+    + '<span class="ordinal">' + (i + 1) + '</span><span class="timed-prompt" dir="auto">' + esc(r.prompt) + '</span>'
+    + '<span class="elapsed"><span role="img" aria-label="' + (r.good ? 'Correct' : 'Incorrect') + '">' + (r.good ? '✓' : '×') + '</span> ' + esc(duration(r.ms)) + '</span>'
+    + '<span class="track" aria-hidden="true"><i style="width:' + Math.max(1, 100 * r.ms / longest) + '%"></i></span></li>'
+  ).join('') + '</ol>';
+}

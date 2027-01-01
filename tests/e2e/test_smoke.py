@@ -248,3 +248,56 @@ def test_round_and_review(browser, base_url):
     assert page.locator(".round").inner_text() == "Question 1 of 5"
     assert page.locator('[data-s="total"]').inner_text() == "6"
     page.close()
+
+
+def test_round_active_time(browser, base_url):
+    page = browser.new_page(viewport=VIEWPORTS["mobile"])
+    page.route(lambda url: not url.startswith(base_url), lambda route: route.fulfill(status=200, body=""))
+    # Separate the question clock from real browser/network delays.
+    page.add_init_script("""window.ms = 0; performance.now = () => window.ms;
+        document.addEventListener('toggle', e => {
+          if (e.target.id === 'setup') window.settingsOpen = e.target.open;
+        }, true);
+        window.background = hidden => {
+          Object.defineProperty(document, 'hidden', {value: hidden, configurable: true});
+          document.dispatchEvent(new Event('visibilitychange'));
+        };""")
+    page.goto(f"{base_url}/numbers.html")
+    page.click("#setup > summary")
+    page.click('[data-group="roundSize"] [data-val="5"]')
+    page.click("#done")
+    page.wait_for_function("window.settingsOpen === false")
+    first = page.locator(".word").inner_text()
+    page.evaluate("ms += 800")
+    page.click("#setup > summary")
+    page.wait_for_function("window.settingsOpen === true")
+    page.evaluate("ms += 6000")
+    page.click('[data-val="latin"]')
+    page.click("#done")
+    page.wait_for_function("window.settingsOpen === false")
+    page.evaluate("ms += 200; background(true); ms += 9000; background(false)")
+    for i in range(5):
+        page.evaluate("ms += 1000")
+        page.locator(f'.opt[data-ok="{int(i != 1)}"]').first.click()
+        elapsed = page.locator('[data-q="duration"]')
+        assert elapsed.inner_text() == ("2.0s" if i == 0 else "1.0s")
+        page.evaluate("ms += 30000")
+        page.click('[data-q="next"]')
+    assert page.locator('[data-q="pace"]').inner_text() == "6.0s total · 1.2s average"
+    assert page.locator(".times li").count() == 5
+    assert page.locator(".timed-prompt").first.inner_text() == first
+    assert page.locator(".miss-time").count() == 1
+    assert page.evaluate("document.body.scrollWidth <= innerWidth")
+    page.click('[data-q="retry"]')
+    page.evaluate("ms += 3500")
+    page.click('.opt[data-ok="1"]')
+    page.click('[data-q="next"]')
+    assert page.locator('[data-q="pace"]').inner_text() == "3.5s total · 3.5s average"
+    page.goto(f"{base_url}/progress.html")
+    page.wait_for_selector("#roundTimes summary")
+    assert page.locator("#roundTimes summary").count() == 2
+    assert "Review" in page.locator("#roundTimes summary").first.inner_text()
+    page.locator("#roundTimes summary").last.click()
+    assert page.locator("#roundTimes details[open] li").count() == 5
+    assert page.evaluate("document.body.scrollWidth <= innerWidth")
+    page.close()
