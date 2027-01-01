@@ -69,7 +69,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     + '<section class="breakdown"><h3>Answer times</h3><div data-q="pace"></div><div data-q="times"></div></section></div>'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
     + '<div class="chips"><span class="chip" data-q="chip"></span><span class="gloss" data-q="gloss"></span></div>'
-    + '<div class="word" data-q="word"></div><p class="ask" data-q="ask"></p>'
+    + '<div class="word" tabindex="-1" data-q="word"></div><p class="ask" data-q="ask"></p>'
     + '<div class="opts" data-q="opts"></div>'
     + '<form class="type" data-q="form" autocomplete="off" hidden><label for="response" data-q="typelbl">Type it in arabizi or Arabic script</label>'
     + '<input type="text" id="response" dir="auto" data-q="answer" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'
@@ -217,7 +217,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('times').innerHTML = timingTable(times);
     const slow = [...slowest.values()].sort((a, b) => b.ms - a.ms).slice(0, 3);
     const count = slow.length;
-    const label = count === 1 ? 'the slowest correct answer' : 'the ' + count + ' slowest correct answers';
+    const label = count === 1 ? '1 slow correct answer' : 'the ' + count + ' slowest correct answers';
     q('include').hidden = !count || !misses.size;
     q('includeLabel').textContent = 'Include ' + label;
     q('slow').checked = false;
@@ -233,11 +233,19 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('retry').onclick = () => {
       const extras = q('slow').checked || !misses.size ? slow : [];
       startRound([...misses.values(), ...extras]);
+      focusQuestion();
     };
     q('again').classList.toggle('ghost', !q('retry').hidden);
     q('score').focus();
   }
-  q('again').onclick = () => startRound();
+  q('again').onclick = () => { startRound(); focusQuestion(); };
+
+  function focusQuestion() {
+    if (!item || $('setup').open) return;
+    const target = prefs.mode === 'type' ? q('answer') : q('word');
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'nearest' });
+  }
 
   function pick() {
     if (review) return review[completed].item;
@@ -426,7 +434,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     const whyContent = tip ? esc(tip) : view.whyHtml || (view.why ? esc(view.why) : '');
     const time = times.at(-1);
     const before = time?.previous == null ? '' : ' · was ' + duration(time.previous);
-    fb.innerHTML = '<div class="verdict"><strong>' + (good ? 'Correct' : 'Correct answer') + '</strong>'
+    fb.innerHTML = '<div class="verdict"><strong>' + (good ? 'Correct' : 'Incorrect · Correct answer') + '</strong>'
       + (limit ? '<span data-q="duration">' + esc(duration(time.ms) + before) + '</span>' : '') + '</div>'
       + '<div class="ans">' + show(view.answer.lat, view.answer.ar) + '</div>'
       + (whyContent ? '<div class="why">' + whyContent + '</div>' : '');
@@ -484,7 +492,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     if (limit && completed === limit) return finishRound();
     next();
     if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start' });
-    if (prefs.mode === 'type') { try { q('answer').focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+    focusQuestion();
   }
   q('next').onclick = advance;
 
