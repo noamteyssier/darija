@@ -357,13 +357,31 @@ export function duration(ms) {
   return Math.floor(tenths / 600) + 'm ' + ((tenths % 600) / 10).toFixed(1) + 's';
 }
 
+// Older reviews only saved the previous time, so leave their results unclassified.
+function reviewResults(rows) {
+  const missed = rows.filter(r => r.previousGood === false);
+  const correct = rows.filter(r => r.previousGood === true);
+  const results = [];
+  if (missed.length) results.push(['Mistakes corrected', missed.filter(r => r.good).length, missed.length]);
+  if (correct.length) {
+    // Compare at the precision shown in the table.
+    const faster = correct.filter(r => r.good && Math.round(r.ms / 100) < Math.round(r.previous / 100));
+    results.push(['Faster and still correct', faster.length, correct.length]);
+  }
+  if (!results.length) return '';
+  return '<dl class="review-results">' + results.map(([label, count, total]) =>
+    '<div><dt>' + label + '</dt><dd>' + count + ' of ' + total + '</dd></div>'
+  ).join('') + '</dl>';
+}
+
 export function timingTable(rows) {
   const longest = Math.max(1, ...rows.map(r => r.ms));
-  return '<ol class="times" aria-label="Answer times">' + rows.map((r, i) =>
+  return reviewResults(rows) + '<ol class="times" aria-label="Answer times">' + rows.map((r, i) =>
     '<li class="' + (r.good ? 'hit-time' : 'miss-time') + '">'
     + '<span class="ordinal">' + (i + 1) + '</span><span class="timed-prompt" dir="auto">' + esc(r.prompt) + '</span>'
     + '<span class="elapsed"><span role="img" aria-label="' + (r.good ? 'Correct' : 'Incorrect') + '">' + (r.good ? '✓' : '×') + '</span> ' + esc(duration(r.ms)) + '</span>'
-    + (r.previous == null ? '' : '<small class="prior">Previous attempt · ' + esc(duration(r.previous)) + '</small>')
+    + (r.previous == null ? '' : '<small class="prior">Previous attempt · '
+      + (r.previousGood == null ? '' : r.previousGood ? 'Correct · ' : 'Incorrect · ') + esc(duration(r.previous)) + '</small>')
     + '<span class="track" aria-hidden="true"><i style="width:' + Math.max(1, 100 * r.ms / longest) + '%"></i></span></li>'
   ).join('') + '</ol>';
 }

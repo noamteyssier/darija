@@ -166,10 +166,13 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     if (name === 'verbs') prompt.push(q('chip').firstChild.textContent);
     const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(elapsed), good };
     const previous = review?.[completed];
-    if (previous) row.previous = previous.ms;
+    if (previous) {
+      row.previous = previous.ms;
+      row.previousGood = previous.good;
+    }
     times.push(row);
     // Keep the question itself in memory only. A miss takes priority if a small set repeats.
-    const entry = { item, ms: row.ms };
+    const entry = { item, ms: row.ms, good };
     if (!good) {
       misses.set(item.key, entry);
       slowest.delete(item.key);

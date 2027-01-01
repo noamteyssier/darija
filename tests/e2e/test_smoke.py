@@ -329,10 +329,17 @@ def test_slowest_review(browser, base_url, perfect):
     order = [1, 3, 4] if perfect else [1, 3, 4, 2]
     for i in order:
         assert page.locator(".word").inner_text() == prompts[i]
-        page.evaluate("ms += 500")
-        page.click('.opt[data-ok="1"]')
+        page.evaluate("n => ms += n", 4500 if i == 3 else 500)
+        page.locator(f'.opt[data-ok="{int(perfect or i != 4)}"]').first.click()
         page.click('[data-q="next"]')
     assert page.locator(".prior").count() == len(order)
     assert "5.0s" in page.locator(".prior").first.inner_text()
-    assert page.locator('[data-q="retry"]').is_hidden()
+    assert page.locator('[data-q="retry"]').is_hidden() == perfect
+    expected = ["2 of 3"] if perfect else ["1 of 1", "1 of 3"]
+    assert page.locator(".review-results dd").all_text_contents() == expected
+    assert page.evaluate("document.body.scrollWidth <= innerWidth")
+    page.goto(f"{base_url}/progress.html")
+    page.locator("#roundTimes summary").first.click()
+    assert page.locator("#roundTimes .review-results dd").all_text_contents() == expected
+    assert page.evaluate("document.body.scrollWidth <= innerWidth")
     page.close()
