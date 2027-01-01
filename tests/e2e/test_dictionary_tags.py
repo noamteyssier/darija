@@ -1,6 +1,6 @@
 """The dictionary is one list of every word: type is a filter and a tag, and words carry their topic tags."""
 import pytest
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 # search term -> tags shown on the first hit
 CASES = {"hot": ["word", "weather"], "Monday": ["word", "calendar", "week"], "next month": ["word", "calendar", "month"],
@@ -90,6 +90,9 @@ def test_old_saved_type_is_dropped(browser, base_url):
     """Saves from when verbs, nouns... were separate lists do not hide the rest of the dictionary."""
     page = open_dictionary(browser, base_url)
     page.evaluate("() => localStorage.setItem('darija:dict', JSON.stringify({ what: 'verbs', level: 'all', tense: 'past', tag: '' }))")
-    page.reload(wait_until="networkidle")
-    assert page.locator('[data-group="type"] [data-val="all"]').get_attribute("aria-pressed") == "true"
+    # The filter buttons exist before the dictionary data finishes loading.
+    page.reload()
+    expect(page.locator('[data-group="type"] [data-val="all"]')).to_have_attribute(
+        "aria-pressed", "true"
+    )
     page.close()

@@ -342,8 +342,8 @@ input:disabled{opacity:.75}
 .drill .setbox{margin:0}
 .round{display:flex; align-items:center; gap:14px; font-size:.9rem; color:var(--fg); font-weight:700}
 .round progress{flex:1; min-width:0; height:8px; accent-color:var(--accent)}
-.finish{display:grid; gap:12px; text-align:center; padding:12px 2px}
-.finish h2{margin:0; font:700 1.6rem var(--display); outline:none}
+.finish{display:grid; grid-template-columns:minmax(0,1fr); gap:12px; text-align:center; padding:12px 2px}
+.finish h2{margin:0; font:700 1.6rem var(--display)}
 .finish p{font:700 1.15rem var(--body); color:var(--accent); margin:0 0 10px}
 
 .verdict{display:flex; justify-content:space-between; gap:8px; align-items:center}
@@ -366,3 +366,7 @@ input:disabled{opacity:.75}
 .include-slow input{width:20px; height:20px; margin:0; accent-color:var(--accent); flex:none}
 .times .prior{grid-column:2/-1; color:var(--muted); font-size:.82rem}
 .verdict{flex-wrap:wrap}
+
+.review-results{margin:12px 0 4px; padding:10px 12px; border:1px solid var(--line); border-radius:12px; display:grid; gap:6px; font-size:.9rem}
+.review-results div{display:flex; justify-content:space-between; gap:8px}
+.review-results dd{margin:0; flex:none; font-weight:700; font-variant-numeric:tabular-nums}

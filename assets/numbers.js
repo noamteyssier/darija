@@ -1,6 +1,6 @@
 import { $, header, load, esc, shuffle, bindSeg } from './common.js';
 import { quiz } from './quiz.js';
-import { say, FRACTIONS, ROUND } from './numbers-data.js';
+import { say, FRACTIONS, ROUND, savedNumbers } from './numbers-data.js';
 
 header();
 const set = load('numbers-set', { dir: 'en-ar', kind: 'whole', min: 1, max: 100 });
@@ -10,8 +10,8 @@ const pool = () => (cache ||= set.kind === 'fractions'
   ? FRACTIONS.map(f => ({ f, key: 'f|' + f.sym + '|' + set.dir }))
   : Array.from({ length: set.max - set.min + 1 }, (_, i) => ({ n: set.min + i, key: (set.min + i) + '|' + set.dir })));
 
-function renderFraction({ f }) {
-  const toAr = set.dir === 'en-ar';
+function renderFraction(f, dir) {
+  const toAr = dir === 'en-ar';
   const label = x => x.sym + ' (' + x.en + ')';
   const others = shuffle(FRACTIONS.filter(o => o !== f)).slice(0, 3);
   return {
@@ -28,9 +28,17 @@ function renderFraction({ f }) {
   };
 }
 
-function render({ n, f }) {
-  if (f) return renderFraction({ f });
-  const toAr = set.dir === 'en-ar';
+function render(question) {
+  const { n, f, dir = set.dir } = question;
+  const view = f ? renderFraction(f, dir) : renderWhole(n, dir);
+  if (dir !== set.dir || (f ? set.kind !== 'fractions' : set.kind !== 'whole' || n < set.min || n > set.max)) {
+    view.gloss = 'Saved mistake from another set';
+  }
+  return view;
+}
+
+function renderWhole(n, dir) {
+  const toAr = dir === 'en-ar';
   // Wrong choices are the closest numbers, the likeliest mix-ups.
   const around = Array.from({ length: 20 }, (_, i) => n + (i < 10 ? i + 1 : 9 - i));
   let near = around.filter(m => m >= set.min && m <= set.max);
@@ -52,7 +60,16 @@ function render({ n, f }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'numbers',
+function remember(saved, question, good, ms, style) {
+  const items = savedNumbers(saved)
+    .filter(({ item }) => item.key !== question.key)
+    .map(({ item, ms, style }) => ({ key: item.key, ms, style }));
+  if (!good) items.unshift({ key: question.key, ms, style: ms == null ? undefined : style });
+  saved.savedMisses = { version: 1, items: items.slice(0, 20) };
+}
+
+const q = quiz($('quiz'), { name: 'numbers', remember,
+  revisit: { read: savedNumbers, button: $('saved-mistakes') },
   describe: () => [set.kind === 'fractions' ? 'Fractions' : set.min + '–' + set.max, set.dir === 'en-ar' ? 'English → Darija' : 'Darija → English'],
    pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []) });
 bindSeg($('numSettings'), set, () => { set.save(); cache = null; $('rangeBox').hidden = set.kind === 'fractions'; q.next(); });

@@ -47,7 +47,7 @@ export function matchesTyped(view, attempt) {
 
 // Only one drill runs on a page. Module switches replace the active clock.
 let clockListeners;
-export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, retry = 0 }) {
+export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, remember, revisit, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -69,7 +69,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     + '<section class="breakdown"><h3>Answer times</h3><div data-q="pace"></div><div data-q="times"></div></section></div>'
     + '<p class="note" data-q="empty" hidden>Nothing in this set yet. Pick at least one group above.</p><div data-q="main" style="display:contents">'
     + '<div class="chips"><span class="chip" data-q="chip"></span><span class="gloss" data-q="gloss"></span></div>'
-    + '<div class="word" data-q="word"></div><p class="ask" data-q="ask"></p>'
+    + '<div class="word" tabindex="-1" data-q="word"></div><p class="ask" tabindex="-1" data-q="ask"></p>'
     + '<div class="opts" data-q="opts"></div>'
     + '<form class="type" data-q="form" autocomplete="off" hidden><label for="response" data-q="typelbl">Type it in arabizi or Arabic script</label>'
     + '<input type="text" id="response" dir="auto" data-q="answer" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">'
@@ -159,6 +159,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
   document.addEventListener('visibilitychange', syncClock, { signal });
   $('setup').addEventListener('toggle', syncClock, { signal });
 
+  const answerStyle = () => prefs.mode + '/' + prefs.script;
+
   function recordTime(good) {
     syncClock(); // All answer paths set answered before grading.
     const word = q('word').querySelector('.lat')?.textContent || q('word').textContent;
@@ -166,10 +168,14 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     if (name === 'verbs') prompt.push(q('chip').firstChild.textContent);
     const row = { prompt: [...new Set(prompt)].join(' · '), ms: Math.round(elapsed), good };
     const previous = review?.[completed];
-    if (previous) row.previous = previous.ms;
+    if (previous) {
+      // Changing input mode or script makes the times hard to compare.
+      if (previous.style === answerStyle()) row.previous = previous.ms;
+      row.previousGood = previous.good;
+    }
     times.push(row);
     // Keep the question itself in memory only. A miss takes priority if a small set repeats.
-    const entry = { item, ms: row.ms };
+    const entry = { item, ms: row.ms, style: answerStyle(), good };
     if (!good) {
       misses.set(item.key, entry);
       slowest.delete(item.key);
@@ -191,8 +197,26 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     slowest.clear();
     seen.clear();
     q('finish').hidden = true;
+    updateRevisit();
     next();
   }
+
+  // Offer a fresh session without interrupting an unfinished finite round.
+  function updateRevisit() {
+    if (!revisit) return;
+    const entries = revisit.read(saved);
+    const button = revisit.button;
+    button.hidden = !entries.length || (q('finish').hidden && limit > 0 && (review !== null || completed > 0));
+    button.textContent = 'Review saved mistakes (' + entries.length + ')'
+      + (entries.length > 5 ? ' · Start with 5' : '');
+  }
+  if (revisit) revisit.button.onclick = () => {
+    const entries = revisit.read(saved).slice(0, 5);
+    if (!entries.length) return;
+    $('setup').open = false;
+    startRound(entries);
+    focusQuestion();
+  };
 
   function updateRound() {
     q('round').hidden = !limit || !item;
@@ -214,7 +238,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('times').innerHTML = timingTable(times);
     const slow = [...slowest.values()].sort((a, b) => b.ms - a.ms).slice(0, 3);
     const count = slow.length;
-    const label = count === 1 ? 'the slowest correct answer' : 'the ' + count + ' slowest correct answers';
+    const label = count === 1 ? '1 slow correct answer' : 'the ' + count + ' slowest correct answers';
     q('include').hidden = !count || !misses.size;
     q('includeLabel').textContent = 'Include ' + label;
     q('slow').checked = false;
@@ -230,11 +254,21 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     q('retry').onclick = () => {
       const extras = q('slow').checked || !misses.size ? slow : [];
       startRound([...misses.values(), ...extras]);
+      focusQuestion();
     };
     q('again').classList.toggle('ghost', !q('retry').hidden);
+    updateRevisit();
     q('score').focus();
   }
-  q('again').onclick = () => startRound();
+  q('again').onclick = () => { startRound(); focusQuestion(); };
+
+  function focusQuestion() {
+    if (!item || $('setup').open) return;
+    const prompt = q('word').textContent.trim() ? q('word') : q('ask');
+    const target = prefs.mode === 'type' ? q('answer') : prompt;
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'nearest' });
+  }
 
   function pick() {
     if (review) return review[completed].item;
@@ -388,6 +422,8 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       if (good) right++;
       updateRound();
     }
+    remember?.(saved, item, good, times.at(-1)?.ms, answerStyle());
+    updateRevisit();
     if (traits) {
       for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
     } else {
@@ -423,7 +459,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     const whyContent = tip ? esc(tip) : view.whyHtml || (view.why ? esc(view.why) : '');
     const time = times.at(-1);
     const before = time?.previous == null ? '' : ' · was ' + duration(time.previous);
-    fb.innerHTML = '<div class="verdict"><strong>' + (good ? 'Correct' : 'Correct answer') + '</strong>'
+    fb.innerHTML = '<div class="verdict"><strong>' + (good ? 'Correct' : 'Incorrect · Correct answer') + '</strong>'
       + (limit ? '<span data-q="duration">' + esc(duration(time.ms) + before) + '</span>' : '') + '</div>'
       + '<div class="ans">' + show(view.answer.lat, view.answer.ar) + '</div>'
       + (whyContent ? '<div class="why">' + whyContent + '</div>' : '');
@@ -481,7 +517,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     if (limit && completed === limit) return finishRound();
     next();
     if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start' });
-    if (prefs.mode === 'type') { try { q('answer').focus({ preventScroll: true }); } catch (e) { /* ignore */ } }
+    focusQuestion();
   }
   q('next').onclick = advance;
 
@@ -539,6 +575,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     clearTimeout(armed); armed = null;
     b.textContent = 'Reset progress for this drill';
     saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; saved.rounds = []; sess.streak = 0;
+    delete saved.savedMisses;
     for (const d of Object.values(history.days)) delete d[name];
     saved.save(); history.save(); forget(name); startRound();
   });

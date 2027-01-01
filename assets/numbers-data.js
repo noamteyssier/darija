@@ -62,3 +62,33 @@ export function clock(h, m) {
     en: h12 + ':' + String(m).padStart(2, '0') + (h < 12 ? ' am' : ' pm'),
   };
 }
+
+// darija:numbers.savedMisses = { version: 1, items: [{ key: '42|en-ar', ms: 1750, style: 'choose/both' },
+// { key: 'f|1/2|ar-en' }] }. Endless answers have no time. The key holds the
+// full value and direction. Resolve fractions against the current vocabulary.
+export function savedNumbers(saved) {
+  const queue = saved?.savedMisses;
+  if (queue?.version !== 1 || !Array.isArray(queue.items)) return [];
+  const seen = new Set(), entries = [];
+  for (const row of queue.items) {
+    const key = row?.key;
+    if (typeof key !== 'string' || seen.has(key)) continue;
+    const parts = key.split('|'), dir = parts.pop();
+    if (dir !== 'ar-en' && dir !== 'en-ar') continue;
+    const item = { key, dir };
+    if (parts.length === 2 && parts[0] === 'f') {
+      item.f = FRACTIONS.find(f => f.sym === parts[1]);
+      if (!item.f) continue;
+    } else {
+      if (parts.length !== 1 || !/^(0|[1-9]\d{0,3}|10000)$/.test(parts[0])) continue;
+      item.n = Number(parts[0]);
+    }
+    const ms = Number.isSafeInteger(row.ms) && row.ms >= 0 ? row.ms : undefined;
+    const style = typeof row.style === 'string' && /^(choose|type)\/(both|latin|arabic)$/.test(row.style)
+      ? row.style : undefined;
+    entries.push({ item, ms, style, good: false });
+    seen.add(key);
+    if (entries.length === 20) break;
+  }
+  return entries;
+}

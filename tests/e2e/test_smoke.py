@@ -329,10 +329,44 @@ def test_slowest_review(browser, base_url, perfect):
     order = [1, 3, 4] if perfect else [1, 3, 4, 2]
     for i in order:
         assert page.locator(".word").inner_text() == prompts[i]
-        page.evaluate("ms += 500")
-        page.click('.opt[data-ok="1"]')
+        page.evaluate("n => ms += n", {1: 6000 if not perfect else 500, 3: 3960}.get(i, 500))
+        page.locator(f'.opt[data-ok="{int(perfect or i != 4)}"]').first.click()
         page.click('[data-q="next"]')
     assert page.locator(".prior").count() == len(order)
     assert "5.0s" in page.locator(".prior").first.inner_text()
-    assert page.locator('[data-q="retry"]').is_hidden()
+    assert page.locator('[data-q="retry"]').is_hidden() == perfect
+    expected = ["2 of 3"] if perfect else ["1 of 1", "1 of 3"]
+    assert page.locator(".review-results dd").all_text_contents() == expected
+    assert page.evaluate("document.body.scrollWidth <= innerWidth")
+    # 3.96s displays as 4.0s. The slower correction counts, the faster miss doesn't.
+    if not perfect:
+        page.click('[data-q="retry"]')
+        assert page.locator(".word").inner_text() == prompts[4]
+        page.evaluate("ms += 800")
+        page.click('.opt[data-ok="1"]')
+        page.click('[data-q="next"]')
+        assert page.locator(".prior").inner_text() == "Previous attempt · Incorrect · 0.5s"
+        assert page.locator(".review-results dd").all_text_contents() == ["1 of 1"]
+
+    page.goto(f"{base_url}/progress.html")
+    page.reload()
+    entries = page.locator("#roundTimes details")
+    for i, counts in enumerate([expected] if perfect else [["1 of 1"], expected]):
+        entry = entries.nth(i)
+        entry.locator("summary").click()
+        assert entry.locator(".review-results dd").all_text_contents() == counts
+    assert page.evaluate("document.body.scrollWidth <= innerWidth")
+
+    # Simulate a review saved before previous correctness was recorded.
+    page.evaluate("""() => {
+        const data = JSON.parse(localStorage['darija:numbers']);
+        data.rounds[0].times.forEach(row => delete row.previousGood);
+        localStorage['darija:numbers'] = JSON.stringify(data);
+    }""")
+    page.reload()
+    entries.first.locator("summary").click()
+    assert entries.first.locator(".review-results").count() == 0
+    assert entries.first.locator(".prior").first.inner_text() == (
+        "Previous attempt · 5.0s" if perfect else "Previous attempt · 0.5s"
+    )
     page.close()
