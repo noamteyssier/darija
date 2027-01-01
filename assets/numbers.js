@@ -1,6 +1,6 @@
 import { $, header, load, esc, shuffle, bindSeg } from './common.js';
 import { quiz } from './quiz.js';
-import { say, FRACTIONS, ROUND } from './numbers-data.js';
+import { say, FRACTIONS, ROUND, savedNumbers } from './numbers-data.js';
 
 header();
 const set = load('numbers-set', { dir: 'en-ar', kind: 'whole', min: 1, max: 100 });
@@ -52,7 +52,15 @@ function render({ n, f }) {
   };
 }
 
-const q = quiz($('quiz'), { name: 'numbers',
+function remember(saved, question, good, ms) {
+  const items = savedNumbers(saved)
+    .filter(({ item }) => item.key !== question.key)
+    .map(({ item, ms }) => ({ key: item.key, ms }));
+  if (!good) items.unshift({ key: question.key, ms });
+  saved.savedMisses = { version: 1, items: items.slice(0, 20) };
+}
+
+const q = quiz($('quiz'), { name: 'numbers', remember,
   describe: () => [set.kind === 'fractions' ? 'Fractions' : set.min + '–' + set.max, set.dir === 'en-ar' ? 'English → Darija' : 'Darija → English'],
    pool, render, words: ({ n, f }) => (f ? ['nums/num-' + f.sym] : ROUND.includes(n) ? ['nums/num-' + n] : []) });
 bindSeg($('numSettings'), set, () => { set.save(); cache = null; $('rangeBox').hidden = set.kind === 'fractions'; q.next(); });

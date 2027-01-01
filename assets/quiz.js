@@ -47,7 +47,7 @@ export function matchesTyped(view, attempt) {
 
 // Only one drill runs on a page. Module switches replace the active clock.
 let clockListeners;
-export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, retry = 0 }) {
+export function quiz(root, { name, pool, render, describe, words = () => [], onSettings, traits, modes, remember, retry = 0 }) {
   const saved = load(name, { weights: {}, traits: {}, best: 0, all: [0, 0], misses: [] });
   const sess = { streak: 0 };
   const day = () => history.days[today()]?.[name] || [0, 0];
@@ -399,6 +399,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
       if (good) right++;
       updateRound();
     }
+    remember?.(saved, item, good, times.at(-1)?.ms);
     if (traits) {
       for (const t of traits(item)) { const w = w1(saved.traits, t); saved.traits[t] = good ? Math.max(0.3, w * 0.9) : Math.min(8, w + 1); }
     } else {
@@ -550,6 +551,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     clearTimeout(armed); armed = null;
     b.textContent = 'Reset progress for this drill';
     saved.weights = {}; saved.traits = {}; saved.best = 0; saved.all = [0, 0]; saved.misses = []; saved.rounds = []; sess.streak = 0;
+    delete saved.savedMisses;
     for (const d of Object.values(history.days)) delete d[name];
     saved.save(); history.save(); forget(name); startRound();
   });
