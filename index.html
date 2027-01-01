@@ -16,37 +16,106 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Darija">
 </head>
-<body>
+<body class="dashboard">
 <div class="wrap">
   <header id="top"></header>
-  <p class="lead">Short drills for Moroccan Arabic as spoken in Casablanca and Rabat, in arabizi and Arabic script.</p>
-  <div class="home">
-    <a class="tile" href="verbs.html"><b>Verbs</b><span id="vcount">Past, present and future. Start with the Starter set and add more as you learn them.</span></a>
-    <a class="tile" href="match.html"><b>Match</b><span>Pick the Arabic for an English verb, noun or adjective, or the English for an Arabic one.</span></a>
-    <a class="tile" href="blank.html"><b>Fill in the blank</b><span>Pick the verb and conjugation that complete a sentence.</span></a>
-    <a class="tile" href="nouns.html"><b>Nouns</b><span>Four modules: my book, dyal, gender and agreement, plurals.</span></a>
-    <a class="tile" href="adjectives.html"><b>Adjectives</b><span>Fill in the adjective that fits the noun: dar kbira, d-dar l-kbira, dyur kbar.</span></a>
-    <a class="tile" href="prepositions.html"><b>Prepositions</b><span>Four modules: meanings, pronoun endings, verb collocations, idioms.</span></a>
-    <a class="tile" href="numbers.html"><b>Numbers</b><span>Random numbers from 1 to 10,000, and fractions, in either direction.</span></a>
-    <a class="tile" href="words.html"><b>Time &amp; place</b><span>Five modules: today and tomorrow, week, month and year, left, right and the compass, telling the time, seasons and weather.</span></a>
-    <a class="tile" href="questions.html"><b>Question words</b><span>Where, when, why, how, who, what: meanings and fill in the blank.</span></a>
-    <a class="tile" href="order.html"><b>Word order</b><span>Build a Darija sentence from the English by tapping the words in order. One word is extra.</span></a>
-    <a class="tile" href="sentences.html"><b>Sentences</b><span>Every example sentence, searchable in English, arabizi or Arabic.</span></a>
-    <a class="tile" href="dictionary.html"><b>Dictionary</b><span>Every word in one list: search it, filter by type, level and topic, see full tables, star verbs to drill.</span></a>
-    <a class="tile" href="rules.html"><b>Rules</b><span>How the endings work, verb types, the article, agreement.</span></a>
-    <a class="tile" href="progress.html"><b>Progress</b><span>Answers per day, your day streak, accuracy per drill and recent misses.</span></a>
+  <section class="welcome">
+    <svg class="mosaic" aria-hidden="true" viewBox="-130 -130 260 260">
+      <defs>
+        <g id="petal">
+          <path d="M0-25 -15-39 0-76 15-39Z" fill="#41736b"/>
+          <path d="M0-76 -14-101 0-115 14-101Z" fill="#b58538"/>
+          <path d="M0-76 15-39 38-92Z" fill="#30524d"/>
+          <path d="M15-39 38-92 54-54Z" fill="#639084"/>
+          <path d="M0-76 14-101 38-92Z" fill="#e5c385"/>
+          <path d="M0-25 -10-10 0-14 10-10Z" fill="#f0bc53"/>
+        </g>
+      </defs>
+      <g stroke="#232f2c" stroke-width="2.5" stroke-linejoin="round">
+        <use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/>
+      </g>
+    </svg>
+    <p id="eyebrow">Moroccan Arabic · Casablanca &amp; Rabat</p>
+    <h2 id="lesson">Salam! <span lang="ar" dir="rtl">سلام</span></h2>
+    <p id="topic">Start with everyday verbs. Match English words to Darija in arabizi or Arabic script.</p>
+    <a class="btn" id="resume" href="match.html">Start matching</a>
+  </section>
+  <h2>Practice</h2>
+  <div class="home" id="practice">
+    <a class="tile" href="verbs.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h17m-4-4 4 4-4 4M21 18H4l4-4m-4 4 4 4"/></svg>
+      <span><b>Verbs</b><small>Conjugate across three tenses</small></span>
+    </a>
+    <a class="tile" href="match.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h12v12H3zM9 16v4h12V8h-6M6 10l2 2 4-4"/></svg>
+      <span><b>Match</b><small>Match verbs, nouns and adjectives</small></span>
+    </a>
+    <a class="tile" href="nouns.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 2.8 7v10L12 22l9.2-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>
+      <span><b>Nouns</b><small>Possession, gender and plurals</small></span>
+    </a>
+    <a class="tile" href="prepositions.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>
+      <span><b>Prepositions</b><small>Position, direction and idioms</small></span>
+    </a>
+    <a class="tile" href="numbers.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3 6 21M18 3l-4 18M4 9h17M3 15h17"/></svg>
+      <span><b>Numbers</b><small>Count and read fractions</small></span>
+    </a>
+    <a class="tile" href="words.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM12 6v6l4 2"/></svg>
+      <span><b>Time &amp; place</b><small>Dates, directions and weather</small></span>
+    </a>
+    <a class="tile" href="adjectives.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 19 8 4l6 15M4 14h8M21 12v7M21 16a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0"/></svg>
+      <span><b>Adjectives</b><small>Make adjectives agree</small></span>
+    </a>
+    <a class="tile" href="questions.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 8a5 5 0 1 1 7 4.6Q12 13 12 16M12 20v1"/></svg>
+      <span><b>Question words</b><small>Ask who, what, when and why</small></span>
+    </a>
+    <a class="tile" href="blank.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h20M2 12h4m12 0h4M9 10v4h6v-4M2 19h20"/></svg>
+      <span><b>Fill in the blank</b><small>Find the missing verb form</small></span>
+    </a>
+    <a class="tile" href="order.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h8v5H2zM14 5h8v5h-8zM2 14h13v5H2zM19 14h3v5h-3z"/></svg>
+      <span><b>Word order</b><small>Build a sentence from tiles or type it out</small></span>
+    </a>
   </div>
-  <details class="about"><summary>About</summary><div id="about"></div></details>
-  <details class="about"><summary>Install the app</summary><div id="installing"></div></details>
+  <h2>Reference</h2>
+  <div class="home reference">
+    <a class="tile" href="sentences.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg>
+      <span><b>Sentences</b><small>Search examples</small></span>
+    </a>
+    <a class="tile" href="dictionary.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 7 7"/></svg>
+      <span><b>Dictionary</b><small>Look up a word</small></span>
+    </a>
+    <a class="tile" href="rules.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+      <span><b>Rules</b><small>Explore grammar</small></span>
+    </a>
+    <a class="tile" href="progress.html">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-4M13 16V5M18 16V9"/></svg>
+      <span><b>Progress</b><small>Review results</small></span>
+    </a>
+  </div>
+  <details class="about" id="backup">
+    <summary>Save or restore progress</summary>
   <p class="note">Progress is saved on this device only. Export it to back it up or move it to another device.</p>
   <div class="seg" role="group" aria-label="Progress backup">
     <button type="button" id="export">Export progress</button>
     <button type="button" id="import">Import progress</button>
   </div>
   <input type="file" id="importfile" accept="application/json" hidden>
+  </details>
+  <details class="about"><summary>About</summary><div id="about"></div></details>
+  <details class="about"><summary>Install the app</summary><div id="installing"></div></details>
 </div>
 <script type="module">
-import { header, getJSON, md, exportProgress, importProgress } from './assets/common.js';
+import { header, $, md, exportProgress, importProgress } from './assets/common.js';
 header();
 for (const [id, f] of [['about', 'about'], ['installing', 'install']]) {
   fetch('content/' + f + '.md').then(r => r.ok ? r.text() : '').then(t => { document.getElementById(id).innerHTML = md(t); }).catch(() => {});
@@ -55,9 +124,38 @@ const file = document.getElementById('importfile');
 document.getElementById('export').onclick = exportProgress;
 document.getElementById('import').onclick = () => file.click();
 file.onchange = () => importProgress(file.files[0]).then(() => location.reload(), () => alert('That file is not a progress export.'));
-getJSON('data/verbs.json').then(d => {
-  document.getElementById('vcount').textContent = d.verbs.length + ' verbs in past, present and future. Start with the Starter set and add more as you learn them.';
-}).catch(() => {});
+// Only resume destinations that appear in the practice grid.
+const welcome = document.querySelector('.welcome');
+const initial = welcome.innerHTML;
+function latestPractice() {
+  let last = {};
+  try {
+    for (const key of Object.keys(localStorage)) {
+      if (!key.startsWith('darija:') || key.endsWith('-set') || key === 'darija:wordstats') continue;
+      try {
+        const drill = JSON.parse(localStorage.getItem(key));
+        if (drill?.all?.[1] && drill.last > (last.last || 0) && drill.page) last = drill;
+      } catch { /* ignore invalid entries */ }
+    }
+  } catch { /* storage unavailable */ }
+  return last;
+}
+function refreshPractice() {
+  const last = latestPractice();
+  const tile = [...$('practice').children].find(a => a.getAttribute('href') === last.page);
+  if (!tile) {
+    welcome.innerHTML = initial;
+    return;
+  }
+  $('eyebrow').textContent = 'Last practiced';
+  $('lesson').textContent = tile.querySelector('b').textContent;
+  $('topic').textContent = last.topic || tile.querySelector('small').textContent;
+  $('resume').href = tile.href;
+  $('resume').textContent = 'Continue practice';
+}
+refreshPractice();
+window.addEventListener('pageshow', e => { if (e.persisted) refreshPractice(); });
+window.addEventListener('storage', refreshPractice);
 </script>
 </body>
 </html>

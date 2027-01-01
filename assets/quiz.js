@@ -268,6 +268,7 @@ export function quiz(root, { name, pool, render, describe, words = () => [], onS
     else sess.streak = 0;
     saved.all = [saved.all[0] + (good ? 1 : 0), saved.all[1] + 1];
     saved.last = Date.now();
+    saved.topic = describe().filter(Boolean).join(' · ');
     saved.page = location.pathname.split('/').pop() || 'index.html';
     // Pages with modules (Nouns, Prepositions...) name the drill after the module that is on.
     const mod = document.querySelector('.module[aria-pressed="true"] b');

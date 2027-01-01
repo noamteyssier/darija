@@ -270,10 +270,11 @@ export function header() {
   const here = location.pathname.split('/').pop() || 'index.html';
   const el = $('top');
   el.className = 'top';
-  el.innerHTML = '<a class="brand" href="./">' + LOGO + '<h1>Darija Drills</h1></a>'
-    + '<nav class="tabs" aria-label="Pages">'
+  el.innerHTML = '<a class="brand" href="./">' + LOGO + '<h1>Darija Drills</h1></a>';
+  if (here === 'index.html') return;
+  el.insertAdjacentHTML('beforeend', '<nav class="tabs" aria-label="Pages">'
     + PAGES.map(([href, name]) => '<a href="' + href + '"' + (href === here ? ' aria-current="page"' : '') + '>' + name + '</a>').join('')
-    + '</nav>';
+    + '</nav>');
   const cur = el.querySelector('nav.tabs a[aria-current="page"]');
   if (cur && cur.offsetLeft > 0) {
     const nav = el.querySelector('nav.tabs');
