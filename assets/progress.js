@@ -1,5 +1,6 @@
 // Progress: answers per day (the shared history from common.js) and each drill's all-time totals and recent misses.
-import { header, history, today, disp, esc, prefs, bindSeg, duration, timingTable } from './common.js';
+import { savedNumbers } from './numbers-data.js';
+import { header, load, history, today, disp, esc, prefs, bindSeg, duration, timingTable } from './common.js';
 
 header();
 const DAYS = 30;
@@ -168,6 +169,19 @@ if (!rounds.length) {
   filters.hidden = false;
   showRounds();
 }
+
+// The saved queue can change while Progress is in the back/forward cache.
+function refreshSavedNumbers() {
+  const count = savedNumbers(load('numbers', {})).length;
+  const link = document.getElementById('savedNumbers');
+  link.hidden = !count;
+  link.textContent = 'Review saved mistakes in Numbers (' + count + ')';
+}
+refreshSavedNumbers();
+window.addEventListener('pageshow', e => { if (e.persisted) refreshSavedNumbers(); });
+window.addEventListener('storage', e => {
+  if (e.key === 'darija:numbers' || !e.key) refreshSavedNumbers();
+});
 
 // Recent misses across drills: what was asked and the right answer.
 const misses = drills.flatMap(d => (d.misses || []).map(m => ({ ...m, d }))).sort((a, b) => b.t - a.t).slice(0, 15);
